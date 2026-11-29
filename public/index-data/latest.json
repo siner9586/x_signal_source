@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "issue_date": "2026-11-28",
-    "generated_at": "2026-11-27T16:30:50.547Z",
+    "issue_date": "2026-11-29",
+    "generated_at": "2026-11-29T01:53:25.318Z",
     "timezone": "Asia/Shanghai",
     "source_mode": "live_fetch_only",
     "strict_new_only": true,
     "sources_scanned": 118,
     "fetch_jobs": 224,
-    "candidates_count": 1152,
-    "selected_count": 2,
+    "candidates_count": 1153,
+    "selected_count": 3,
     "duplicates_blocked": 1150,
     "stale_candidates_blocked": 0,
     "fetch_failures": 80,
@@ -35,39 +35,38 @@
   "worth_reading": [],
   "signal_watch": [
     {
-      "id": "cand_2f202abe6920b7ce",
-      "canonical_url": "https://huggingface.co/blog/video-trainium3",
-      "source_url": "https://huggingface.co/blog/feed.xml",
-      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "id": "cand_dc62896d9ae549f4",
+      "canonical_url": "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
       "source_platform": "web",
-      "source_domain": "huggingface.co",
-      "source_name": "Hugging Face",
-      "source_file": "external_sources.yaml",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
       "source_mode": "live_fetch",
       "content_type": "company_blog",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "title": "Agent-to-agent communication: How AI agents work together",
       "subtitle": "",
-      "author": "Hugging Face",
+      "author": "ElevenLabs",
       "author_handle": "",
       "author_role": "",
-      "organization": "Hugging Face",
+      "organization": "ElevenLabs",
       "language": "unknown",
-      "published_at": "Fri, 27 Nov 2026 00:00:00 GMT",
-      "captured_at": "2026-11-27T16:30:42.597Z",
-      "captured_issue": "2026-11-28",
-      "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5 是 Hugging Face 当日抓取到的公开新增条目。",
-      "excerpt": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5 是 Hugging Face 当日抓取到的公开新增条目。",
+      "published_at": "Fri, 27 Nov 2026 12:00:00 GMT",
+      "captured_at": "2026-11-29T01:53:12.586Z",
+      "captured_issue": "2026-11-29",
+      "summary": "Learn how agent-to-agent communication works, how the A2A protocol compares with MCP, and how AI agents delegate tasks and share context across systems.",
+      "excerpt": "Learn how agent-to-agent communication works, how the A2A protocol compares with MCP, and how AI agents delegate tasks and share context across systems.",
       "raw_text_available": false,
       "topics": [
-        "AI Signal"
+        "AI Agent"
       ],
       "tags": [
-        "open_source",
-        "papers",
-        "models"
+        "voice_ai",
+        "audio"
       ],
       "entities": [
-        "Hugging Face"
+        "ElevenLabs"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
@@ -75,11 +74,11 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://huggingface.co/blog/video-trainium3",
-        "https://huggingface.co/blog/feed.xml",
-        "https://huggingface.co",
-        "https://huggingface.co/blog",
-        "https://x.com/huggingface"
+        "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
       ],
       "engagement": {
         "likes": 0,
@@ -91,29 +90,104 @@
         "stars": 0,
         "score": 0
       },
-      "source_score": 100,
-      "information_density_score": 54,
+      "source_score": 95,
+      "information_density_score": 42,
       "originality_score": 38,
-      "trend_score": 45,
+      "trend_score": 69,
       "evidence_score": 93,
       "heat_score": 40,
-      "site_fit_score": 62,
-      "total_score": 63,
-      "rank": 653,
-      "cluster_id": "huggingface_co_fa3c7b35",
-      "dedupe_key": "c40ac2794c4465c8",
+      "site_fit_score": 74,
+      "total_score": 64,
+      "rank": 554,
+      "cluster_id": "elevenlabs_io_6798e3c1",
+      "dedupe_key": "150a1b4b75a7aae3",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Taking Trainium3 to the Track: Generating Videos with LTX-2.5 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Agent-to-agent communication: How AI agents work together 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-11-28",
-      "last_seen_issue": "2026-11-28",
-      "used_in_issue": "2026-11-28"
+      "first_seen_issue": "2026-11-29",
+      "last_seen_issue": "2026-11-29",
+      "used_in_issue": "2026-11-29"
     },
     {
-      "id": "cand_5541f3e0fbbfe991",
-      "canonical_url": "https://elevenlabs.io/blog/what-is-ai-transcription",
+      "id": "cand_2b98cff98106967f",
+      "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Sat, 28 Nov 2026 21:00:32 GMT",
+      "captured_at": "2026-11-29T01:53:24.064Z",
+      "captured_issue": "2026-11-29",
+      "summary": "Community Wisdom 307",
+      "excerpt": "Community Wisdom 307",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 64,
+      "rank": 618,
+      "cluster_id": "lennysnewsletter_com_d3fcdde3",
+      "dedupe_key": "0ce1aa07728c7936",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-11-29",
+      "last_seen_issue": "2026-11-29",
+      "used_in_issue": "2026-11-29"
+    },
+    {
+      "id": "cand_718ff74160834ffb",
+      "canonical_url": "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
       "source_url": "https://elevenlabs.io/blog/rss.xml",
       "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
       "source_platform": "web",
@@ -122,18 +196,18 @@
       "source_file": "ai_apps_infra_vc_extra.yaml",
       "source_mode": "live_fetch",
       "content_type": "company_blog",
-      "title": "What is AI transcription: The complete guide",
+      "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative",
       "subtitle": "",
       "author": "ElevenLabs",
       "author_handle": "",
       "author_role": "",
       "organization": "ElevenLabs",
       "language": "unknown",
-      "published_at": "Thu, 26 Nov 2026 12:00:00 GMT",
-      "captured_at": "2026-11-27T16:30:35.640Z",
-      "captured_issue": "2026-11-28",
-      "summary": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support. Plus legal and privacy basics.",
-      "excerpt": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support. Plus legal and privacy basics.",
+      "published_at": "Fri, 27 Nov 2026 12:00:00 GMT",
+      "captured_at": "2026-11-29T01:53:12.586Z",
+      "captured_issue": "2026-11-29",
+      "summary": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January.",
+      "excerpt": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January.",
       "raw_text_available": false,
       "topics": [
         "AI Signal"
@@ -151,7 +225,7 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://elevenlabs.io/blog/what-is-ai-transcription",
+        "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
         "https://elevenlabs.io/blog/rss.xml",
         "https://elevenlabs.io",
         "https://elevenlabs.io/blog",
@@ -175,54 +249,53 @@
       "heat_score": 40,
       "site_fit_score": 62,
       "total_score": 59,
-      "rank": 1105,
-      "cluster_id": "elevenlabs_io_e112a0d6",
-      "dedupe_key": "856e9a31f2feb68d",
+      "rank": 1106,
+      "cluster_id": "elevenlabs_io_80c383bd",
+      "dedupe_key": "8b80fb8985da6715",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：What is AI transcription: The complete guide 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Webinar recap: Refresh your Black Friday ads with ElevenCreative 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-11-28",
-      "last_seen_issue": "2026-11-28",
-      "used_in_issue": "2026-11-28"
+      "first_seen_issue": "2026-11-29",
+      "last_seen_issue": "2026-11-29",
+      "used_in_issue": "2026-11-29"
     }
   ],
   "hot_rank": [
     {
-      "id": "cand_2f202abe6920b7ce",
-      "canonical_url": "https://huggingface.co/blog/video-trainium3",
-      "source_url": "https://huggingface.co/blog/feed.xml",
-      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "id": "cand_dc62896d9ae549f4",
+      "canonical_url": "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
       "source_platform": "web",
-      "source_domain": "huggingface.co",
-      "source_name": "Hugging Face",
-      "source_file": "external_sources.yaml",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
       "source_mode": "live_fetch",
       "content_type": "company_blog",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "title": "Agent-to-agent communication: How AI agents work together",
       "subtitle": "",
-      "author": "Hugging Face",
+      "author": "ElevenLabs",
       "author_handle": "",
       "author_role": "",
-      "organization": "Hugging Face",
+      "organization": "ElevenLabs",
       "language": "unknown",
-      "published_at": "Fri, 27 Nov 2026 00:00:00 GMT",
-      "captured_at": "2026-11-27T16:30:42.597Z",
-      "captured_issue": "2026-11-28",
-      "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5 是 Hugging Face 当日抓取到的公开新增条目。",
-      "excerpt": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5 是 Hugging Face 当日抓取到的公开新增条目。",
+      "published_at": "Fri, 27 Nov 2026 12:00:00 GMT",
+      "captured_at": "2026-11-29T01:53:12.586Z",
+      "captured_issue": "2026-11-29",
+      "summary": "Learn how agent-to-agent communication works, how the A2A protocol compares with MCP, and how AI agents delegate tasks and share context across systems.",
+      "excerpt": "Learn how agent-to-agent communication works, how the A2A protocol compares with MCP, and how AI agents delegate tasks and share context across systems.",
       "raw_text_available": false,
       "topics": [
-        "AI Signal"
+        "AI Agent"
       ],
       "tags": [
-        "open_source",
-        "papers",
-        "models"
+        "voice_ai",
+        "audio"
       ],
       "entities": [
-        "Hugging Face"
+        "ElevenLabs"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
@@ -230,11 +303,11 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://huggingface.co/blog/video-trainium3",
-        "https://huggingface.co/blog/feed.xml",
-        "https://huggingface.co",
-        "https://huggingface.co/blog",
-        "https://x.com/huggingface"
+        "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
       ],
       "engagement": {
         "likes": 0,
@@ -246,29 +319,104 @@
         "stars": 0,
         "score": 0
       },
-      "source_score": 100,
-      "information_density_score": 54,
+      "source_score": 95,
+      "information_density_score": 42,
       "originality_score": 38,
-      "trend_score": 45,
+      "trend_score": 69,
       "evidence_score": 93,
       "heat_score": 40,
-      "site_fit_score": 62,
-      "total_score": 63,
-      "rank": 653,
-      "cluster_id": "huggingface_co_fa3c7b35",
-      "dedupe_key": "c40ac2794c4465c8",
+      "site_fit_score": 74,
+      "total_score": 64,
+      "rank": 554,
+      "cluster_id": "elevenlabs_io_6798e3c1",
+      "dedupe_key": "150a1b4b75a7aae3",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Taking Trainium3 to the Track: Generating Videos with LTX-2.5 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Agent-to-agent communication: How AI agents work together 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-11-28",
-      "last_seen_issue": "2026-11-28",
-      "used_in_issue": "2026-11-28"
+      "first_seen_issue": "2026-11-29",
+      "last_seen_issue": "2026-11-29",
+      "used_in_issue": "2026-11-29"
     },
     {
-      "id": "cand_5541f3e0fbbfe991",
-      "canonical_url": "https://elevenlabs.io/blog/what-is-ai-transcription",
+      "id": "cand_2b98cff98106967f",
+      "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Sat, 28 Nov 2026 21:00:32 GMT",
+      "captured_at": "2026-11-29T01:53:24.064Z",
+      "captured_issue": "2026-11-29",
+      "summary": "Community Wisdom 307",
+      "excerpt": "Community Wisdom 307",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 64,
+      "rank": 618,
+      "cluster_id": "lennysnewsletter_com_d3fcdde3",
+      "dedupe_key": "0ce1aa07728c7936",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-11-29",
+      "last_seen_issue": "2026-11-29",
+      "used_in_issue": "2026-11-29"
+    },
+    {
+      "id": "cand_718ff74160834ffb",
+      "canonical_url": "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
       "source_url": "https://elevenlabs.io/blog/rss.xml",
       "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
       "source_platform": "web",
@@ -277,18 +425,18 @@
       "source_file": "ai_apps_infra_vc_extra.yaml",
       "source_mode": "live_fetch",
       "content_type": "company_blog",
-      "title": "What is AI transcription: The complete guide",
+      "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative",
       "subtitle": "",
       "author": "ElevenLabs",
       "author_handle": "",
       "author_role": "",
       "organization": "ElevenLabs",
       "language": "unknown",
-      "published_at": "Thu, 26 Nov 2026 12:00:00 GMT",
-      "captured_at": "2026-11-27T16:30:35.640Z",
-      "captured_issue": "2026-11-28",
-      "summary": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support. Plus legal and privacy basics.",
-      "excerpt": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support. Plus legal and privacy basics.",
+      "published_at": "Fri, 27 Nov 2026 12:00:00 GMT",
+      "captured_at": "2026-11-29T01:53:12.586Z",
+      "captured_issue": "2026-11-29",
+      "summary": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January.",
+      "excerpt": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January.",
       "raw_text_available": false,
       "topics": [
         "AI Signal"
@@ -306,7 +454,7 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://elevenlabs.io/blog/what-is-ai-transcription",
+        "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
         "https://elevenlabs.io/blog/rss.xml",
         "https://elevenlabs.io",
         "https://elevenlabs.io/blog",
@@ -330,59 +478,27 @@
       "heat_score": 40,
       "site_fit_score": 62,
       "total_score": 59,
-      "rank": 1105,
-      "cluster_id": "elevenlabs_io_e112a0d6",
-      "dedupe_key": "856e9a31f2feb68d",
+      "rank": 1106,
+      "cluster_id": "elevenlabs_io_80c383bd",
+      "dedupe_key": "8b80fb8985da6715",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：What is AI transcription: The complete guide 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Webinar recap: Refresh your Black Friday ads with ElevenCreative 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-11-28",
-      "last_seen_issue": "2026-11-28",
-      "used_in_issue": "2026-11-28"
+      "first_seen_issue": "2026-11-29",
+      "last_seen_issue": "2026-11-29",
+      "used_in_issue": "2026-11-29"
     }
   ],
   "clusters": [
     {
-      "cluster_id": "huggingface_co_fa3c7b35",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5 是 Hugging Face 当日抓取到的公开新增条目。",
-      "primary_source": "https://huggingface.co/blog/video-trainium3",
+      "cluster_id": "elevenlabs_io_6798e3c1",
+      "title": "Agent-to-agent communication: How AI agents work together",
+      "summary": "Learn how agent-to-agent communication works, how the A2A protocol compares with MCP, and how AI agents delegate tasks and share context across systems.",
+      "primary_source": "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
       "supporting_sources": [
-        "https://huggingface.co/blog/video-trainium3",
-        "https://huggingface.co/blog/feed.xml",
-        "https://huggingface.co",
-        "https://huggingface.co/blog",
-        "https://x.com/huggingface"
-      ],
-      "related_x_posts": [
-        "https://x.com/huggingface"
-      ],
-      "related_articles": [
-        "https://huggingface.co/blog/video-trainium3",
-        "https://huggingface.co/blog/feed.xml",
-        "https://huggingface.co",
-        "https://huggingface.co/blog"
-      ],
-      "entities": [
-        "Hugging Face"
-      ],
-      "tags": [
-        "open_source",
-        "papers",
-        "models"
-      ],
-      "score": 63,
-      "selected_item_id": "cand_2f202abe6920b7ce"
-    },
-    {
-      "cluster_id": "elevenlabs_io_e112a0d6",
-      "title": "What is AI transcription: The complete guide",
-      "summary": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support. Plus legal and privacy basics.",
-      "primary_source": "https://elevenlabs.io/blog/what-is-ai-transcription",
-      "supporting_sources": [
-        "https://elevenlabs.io/blog/what-is-ai-transcription",
+        "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
         "https://elevenlabs.io/blog/rss.xml",
         "https://elevenlabs.io",
         "https://elevenlabs.io/blog",
@@ -392,7 +508,65 @@
         "https://x.com/elevenlabsio"
       ],
       "related_articles": [
-        "https://elevenlabs.io/blog/what-is-ai-transcription",
+        "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "score": 64,
+      "selected_item_id": "cand_dc62896d9ae549f4"
+    },
+    {
+      "cluster_id": "lennysnewsletter_com_d3fcdde3",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "summary": "Community Wisdom 307",
+      "primary_source": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "supporting_sources": [
+        "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "score": 64,
+      "selected_item_id": "cand_2b98cff98106967f"
+    },
+    {
+      "cluster_id": "elevenlabs_io_80c383bd",
+      "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative",
+      "summary": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January.",
+      "primary_source": "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
+      "supporting_sources": [
+        "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "related_x_posts": [
+        "https://x.com/elevenlabsio"
+      ],
+      "related_articles": [
+        "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
         "https://elevenlabs.io/blog/rss.xml",
         "https://elevenlabs.io",
         "https://elevenlabs.io/blog"
@@ -405,11 +579,11 @@
         "audio"
       ],
       "score": 59,
-      "selected_item_id": "cand_5541f3e0fbbfe991"
+      "selected_item_id": "cand_718ff74160834ffb"
     }
   ],
   "sources": [
-    "huggingface.co",
-    "elevenlabs.io"
+    "elevenlabs.io",
+    "lennysnewsletter.com"
   ]
 }

@@ -1,29 +1,42 @@
 [
   {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-11-28",
-    "score": 63
-  },
-  {
-    "title": "What is AI transcription: The complete guide",
-    "url": "https://elevenlabs.io/blog/what-is-ai-transcription",
-    "summary": "Learn what is AI transcription and how it works, which features to look for, and how teams use it for meetings and support. Plus legal and privacy basics.",
+    "title": "Agent-to-agent communication: How AI agents work together",
+    "url": "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+    "summary": "Learn how agent-to-agent communication works, how the A2A protocol compares with MCP, and how AI agents delegate tasks and share context across systems.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
+    "score": 64
+  },
+  {
+    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "summary": "Community Wisdom 307",
+    "tags": [
+      "product",
+      "growth",
+      "startup"
+    ],
+    "author": "Lenny's Newsletter",
+    "source": "lennysnewsletter.com",
+    "date": "2026-11-29",
+    "score": 64
+  },
+  {
+    "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative",
+    "url": "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
+    "summary": "Ad platforms now use your creative to find buyers. Here's how teams refresh, test, and localize ads every week through January.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-11-29",
     "score": 59
   }
 ]

@@ -33116,5 +33116,35 @@
     "cluster_id": "elevenlabs_io_e112a0d6",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_dc62896d9ae549f4",
+    "canonical_url": "https://elevenlabs.io/blog/what-is-agent-to-agent-communication",
+    "dedupe_key": "150a1b4b75a7aae3",
+    "title": "Agent-to-agent communication: How AI agents work together",
+    "issue_date": "2026-11-29",
+    "cluster_id": "elevenlabs_io_6798e3c1",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2b98cff98106967f",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "dedupe_key": "0ce1aa07728c7936",
+    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+    "issue_date": "2026-11-29",
+    "cluster_id": "lennysnewsletter_com_d3fcdde3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_718ff74160834ffb",
+    "canonical_url": "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative",
+    "dedupe_key": "8b80fb8985da6715",
+    "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative",
+    "issue_date": "2026-11-29",
+    "cluster_id": "elevenlabs_io_80c383bd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
