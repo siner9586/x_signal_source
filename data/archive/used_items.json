@@ -33156,5 +33156,205 @@
     "cluster_id": "lennysnewsletter_com_c8508ed4",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_586f04fec75de043",
+    "canonical_url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+    "dedupe_key": "2569ccb0d00ef546",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "issue_date": "2026-12-01",
+    "cluster_id": "github_blog_4a2e2644",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7569011175fd5ee1",
+    "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
+    "dedupe_key": "252fff87e8cf1764",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "issue_date": "2026-12-01",
+    "cluster_id": "openai_com_784d5aef",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_faecf2529a8c36c6",
+    "canonical_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+    "dedupe_key": "7263b0f71e3dad1c",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "issue_date": "2026-12-01",
+    "cluster_id": "github_blog_09131d20",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_390c5a7a70034475",
+    "canonical_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "dedupe_key": "c1c65ac9a8410fd6",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "issue_date": "2026-12-01",
+    "cluster_id": "openai_com_90593716",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_01358a8ad1add50f",
+    "canonical_url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+    "dedupe_key": "f49a5fec2a23f9d5",
+    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "issue_date": "2026-12-01",
+    "cluster_id": "developer_nvidia_com_7c620377",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6fa36ec3df78ba45",
+    "canonical_url": "https://vercel.com/changelog/eve-is-now-generally-available",
+    "dedupe_key": "41918b2958280c0e",
+    "title": "eve is now generally available",
+    "issue_date": "2026-12-01",
+    "cluster_id": "vercel_com_b27b3976",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d31806b2f5947c76",
+    "canonical_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+    "dedupe_key": "8e29394ff14136e1",
+    "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+    "issue_date": "2026-12-01",
+    "cluster_id": "vercel_com_052c11d8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_57087df40d1ef733",
+    "canonical_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+    "dedupe_key": "ffc1af862f465ce1",
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "issue_date": "2026-12-01",
+    "cluster_id": "technologyreview_com_ccdb26a5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ec4a5a629db0a338",
+    "canonical_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+    "dedupe_key": "684179cda3763029",
+    "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+    "issue_date": "2026-12-01",
+    "cluster_id": "lennysnewsletter_com_59b51482",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_89aaa0a936a1c813",
+    "canonical_url": "https://huggingface.co/blog/nvidia/autofa",
+    "dedupe_key": "9855dfb3298b7a22",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "issue_date": "2026-12-01",
+    "cluster_id": "huggingface_co_b9be85fc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fb49b346151c60c6",
+    "canonical_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "dedupe_key": "f93e099339f76826",
+    "title": "Edge AI in wonderland",
+    "issue_date": "2026-12-01",
+    "cluster_id": "huggingface_co_d11a86e2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_15be5a5a4621dcd4",
+    "canonical_url": "https://mistral.ai/news/mistral-multimodal-embed",
+    "dedupe_key": "23d44925da9a8516",
+    "title": "Introducing Mistral Multimodal Embed",
+    "issue_date": "2026-12-01",
+    "cluster_id": "mistral_ai_39ae89c0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_78cf8d57e3bf5454",
+    "canonical_url": "https://huggingface.co/blog/allenai/olmicro",
+    "dedupe_key": "34df2af1683ad42d",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "issue_date": "2026-12-01",
+    "cluster_id": "huggingface_co_d85f67d2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_13355710a1a8ed87",
+    "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "dedupe_key": "074b2b9a548fc4d6",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "issue_date": "2026-12-01",
+    "cluster_id": "huggingface_co_b45e9635",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_970a23a710843e84",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+    "dedupe_key": "602a0f092821055e",
+    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+    "issue_date": "2026-12-01",
+    "cluster_id": "lennysnewsletter_com_cd2af5b5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_73ef5135cfbbe7ec",
+    "canonical_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+    "dedupe_key": "ef931104bb2060ee",
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "issue_date": "2026-12-01",
+    "cluster_id": "technologyreview_com_42760036",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_837505afc9dc87b1",
+    "canonical_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+    "dedupe_key": "79680920e1a8d611",
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "issue_date": "2026-12-01",
+    "cluster_id": "technologyreview_com_6990739a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6c6024f033c6a0f6",
+    "canonical_url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+    "dedupe_key": "ba10cfc7b86e4038",
+    "title": "AI learns from us. How can we learn from AI?",
+    "issue_date": "2026-12-01",
+    "cluster_id": "technologyreview_com_65b25685",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b3f31d2e63e86d35",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=400&amp%3Bshow=50",
+    "dedupe_key": "e5ec672fa26a436e",
+    "title": "Thu, 26 Nov 2026",
+    "issue_date": "2026-12-01",
+    "cluster_id": "arxiv_org_6e3e08c2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6da4f311649e6af7",
+    "canonical_url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction",
+    "dedupe_key": "b446db24bc488e77",
+    "title": "Agentic Commerce and Cart Construction",
+    "issue_date": "2026-12-01",
+    "cluster_id": "stratechery_com_68f4951a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
