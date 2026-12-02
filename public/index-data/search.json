@@ -1,8 +1,8 @@
 [
   {
-    "title": "Ergo 1.0 now available on AI Gateway",
-    "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
-    "summary": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support ",
+    "title": "GLM 5.4 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+    "summary": "GLM 5.4 from Z.ai is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture. GLM 5.4 is available on AI Gateway with Zero Data Retention . Use the team-wide ZDR setting to route requests only to ZDR providers. The Loop Transformer runs a shared block of layers twice per forward pass, so the model reasons more deeply without adding parameters. Z.ai reports that part of the reaso",
     "tags": [
       "sdk",
       "ai_infra",
@@ -10,42 +10,28 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-02",
-    "score": 71
+    "date": "2026-12-03",
+    "score": 69
   },
   {
-    "title": "Step 5 now available on AI Gateway",
-    "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-    "summary": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Cod",
+    "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "summary": "OpenAI News | OpenAI · Bringing dots to more people in ChatGPT Product Dec 2, 2026",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-02",
-    "score": 70
-  },
-  {
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "tags": [
+      "ai_models",
+      "official",
       "research",
-      "multimodal",
-      "science",
-      "official"
+      "developer"
     ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-02",
-    "score": 69
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-03",
+    "score": 68
   },
   {
-    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
-    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
-    "summary": "NVIDIA Technical Blog · NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+    "summary": "NVIDIA Technical Blog · Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
     "tags": [
       "gpu",
       "inference",
@@ -53,41 +39,13 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-02",
-    "score": 69
+    "date": "2026-12-03",
+    "score": 66
   },
   {
-    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
-    "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
-    "summary": "NVIDIA Technical Blog · Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
-    "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
-    ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-02",
-    "score": 69
-  },
-  {
-    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-    "summary": "NVIDIA Technical Blog · Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-    "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
-    ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-02",
-    "score": 69
-  },
-  {
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
       "open_source",
       "papers",
@@ -95,96 +53,65 @@
     ],
     "author": "Hugging Face",
     "source": "huggingface.co",
-    "date": "2026-12-02",
-    "score": 69
+    "date": "2026-12-03",
+    "score": 65
   },
   {
-    "title": "Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
-    "url": "https://www.cursor.com/blog/composer-2-technical-report",
-    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+    "title": "Oct 20, 2026 Agent SDK",
+    "url": "https://www.cursor.com/changelog/agent-sdk",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Oct 20, 2026 Agent SDK",
     "tags": [
       "ai_coding",
       "developer_tools"
     ],
     "author": "Cursor",
     "source": "cursor.com",
-    "date": "2026-12-02",
-    "score": 68
+    "date": "2026-12-03",
+    "score": 64
   },
   {
-    "title": "Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
-    "url": "https://www.cursor.com/blog/git-at-any-scale",
-    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+    "title": "Oct 16, 2026 Cloud Agent Canvases and Environment Improvements",
+    "url": "https://www.cursor.com/changelog/cloud-agent-canvases-and-environments",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Oct 16, 2026 Cloud Agent Canvases and Environment Improvements",
     "tags": [
       "ai_coding",
       "developer_tools"
     ],
     "author": "Cursor",
     "source": "cursor.com",
-    "date": "2026-12-02",
-    "score": 68
+    "date": "2026-12-03",
+    "score": 64
   },
   {
-    "title": "Vercel Egress Firewall is available in private beta",
-    "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
-    "summary": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-02",
-    "score": 68
-  },
-  {
-    "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "summary": "OpenAI News | OpenAI · OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-02",
-    "score": 67
-  },
-  {
-    "title": "People must remain in control of the future Company Nov 30, 2026",
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "summary": "OpenAI News | OpenAI · People must remain in control of the future Company Nov 30, 2026",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-02",
-    "score": 67
-  },
-  {
-    "title": "View all blog posts →",
-    "url": "https://www.cursor.com/blog",
-    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · View all blog posts →",
+    "title": "Aug 14, 2026 · Company Cursor is now a part of SpaceX Cursor Team · 2 min read",
+    "url": "https://www.cursor.com/blog/joining-spacex",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 14, 2026 · Company Cursor is now a part of SpaceX Cursor Team · 2 min read",
     "tags": [
       "ai_coding",
       "developer_tools"
     ],
     "author": "Cursor",
     "source": "cursor.com",
-    "date": "2026-12-02",
-    "score": 67
+    "date": "2026-12-03",
+    "score": 64
   },
   {
-    "title": "Securing the enterprise with AI detection and response",
-    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
-    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+    "title": "SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified",
+    "url": "https://www.cursor.com/en-US/security",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "Cursor",
+    "source": "cursor.com",
+    "date": "2026-12-03",
+    "score": 64
+  },
+  {
+    "title": "Building the next cognitive network",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
     "tags": [
       "ai",
       "research",
@@ -192,118 +119,156 @@
     ],
     "author": "MIT Technology Review AI",
     "source": "technologyreview.com",
-    "date": "2026-12-02",
-    "score": 67
+    "date": "2026-12-03",
+    "score": 64
   },
   {
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-    "summary": "CellGemma: Predicting cell responses to help accelerate cancer research 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "title": "Making AI fluent in Cretan",
+    "url": "https://elevenlabs.io/blog/cretan-language",
+    "summary": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
     "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-03",
+    "score": 63
+  },
+  {
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+    "summary": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding 是 Mistral AI 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_model",
+      "european_ai"
+    ],
+    "author": "Mistral AI",
+    "source": "mistral.ai",
+    "date": "2026-12-03",
+    "score": 63
+  },
+  {
+    "title": "Streamlined domain setup and overview page",
+    "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+    "summary": "When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider. Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected projects. DNS records, certificates, and nameservers now each have their own tab. Ad",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-03",
+    "score": 63
+  },
+  {
+    "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+    "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+    "summary": "Teams that bring their own provider keys (BYOK) on AI Gateway can now fall back to their own keys instead of Vercel keys. By default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on your own keys. You can now choose to use your own keys for fallback requests. For teams with strict compliance requirements, such as HIPAA, or provider agreements that keep all usage ",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-03",
+    "score": 63
+  },
+  {
+    "title": "Security Review now supports Deep Scans",
+    "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+    "summary": "Vercel Security Review can now run Deep Scans, which review your entire codebase for vulnerabilities. Scans can be run on a repository or project. For projects, a Deep Scan reviews the root directory and the local packages it depends on in the same repository. For repositories, a Deep Scan reviews all of the code in a repository, including code not deployed by projects. How Deep Scans work A Deep Scan snapshots your default branch, splits the code that can run into partitions",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-03",
+    "score": 63
+  },
+  {
+    "title": "Bring your own backend for Vercel Board",
+    "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+    "summary": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK. Mount the board on an API route with postgres() . It requires a blob store for files. vercelBlob() keeps files in a private Vercel Blob store, up to 100 MB each. vercelQueues() runs the board's timers, like scheduled messages, on Vercel Queues. Mount",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-03",
+    "score": 63
+  },
+  {
+    "title": "Centralized firewall management now in public beta",
+    "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+    "summary": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. How it works Centralized configuration adds a layer of team-level rule management on top of project-level r",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-03",
+    "score": 63
+  },
+  {
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
+    "tags": [
+      "ai",
       "research",
-      "multimodal",
-      "science",
-      "official"
+      "society"
     ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-02",
-    "score": 66
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-03",
+    "score": 63
   },
   {
-    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
-    "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
-    "summary": "NVIDIA Technical Blog · NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+    "title": "What is a knowledge base?",
+    "url": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
+    "summary": "Learn what is a knowledge base, the types (internal, external, AI-powered), examples, and how ElevenAgents uses knowledge bases with RAG to provide context",
     "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
+      "voice_ai",
+      "audio"
     ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-02",
-    "score": 66
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-03",
+    "score": 62
   },
   {
-    "title": "Vercel CI now supports public GitHub repositories",
-    "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
-    "summary": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise ",
+    "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
+    "url": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+    "summary": "Japanese dance team CyberAgent Legit used ElevenMusic to create three original tracks for its solo show at Toyosu PIT in Tokyo.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-02",
-    "score": 66
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-03",
+    "score": 62
   },
   {
-    "title": "Stream a Vercel Sandbox desktop to your browser",
-    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
-    "summary": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can st",
+    "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
+    "url": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
+    "summary": "Connect an AI phone agent to a phone number with Twilio import, a register call endpoint, or SIP trunking. Compare options, transfers, and testing.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-02",
-    "score": 66
-  },
-  {
-    "title": "Vercel Connect adds a managed AWS connector",
-    "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
-    "summary": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events.",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-02",
-    "score": 66
-  },
-  {
-    "title": "Vercel Sandbox adds session lifecycle webhooks",
-    "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
-    "summary": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-02",
-    "score": 66
-  },
-  {
-    "title": "Nov 6, 2026 Voice Chat with Agents",
-    "url": "https://www.cursor.com/changelog/voice-chat",
-    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 6, 2026 Voice Chat with Agents",
-    "tags": [
-      "ai_coding",
-      "developer_tools"
-    ],
-    "author": "Cursor",
-    "source": "cursor.com",
-    "date": "2026-12-02",
-    "score": 64
-  },
-  {
-    "title": "Nov 5, 2026 Build Live Apps in Cursor",
-    "url": "https://www.cursor.com/changelog/build-live-apps",
-    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 5, 2026 Build Live Apps in Cursor",
-    "tags": [
-      "ai_coding",
-      "developer_tools"
-    ],
-    "author": "Cursor",
-    "source": "cursor.com",
-    "date": "2026-12-02",
-    "score": 64
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-03",
+    "score": 62
   }
 ]

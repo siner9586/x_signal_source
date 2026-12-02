@@ -33576,5 +33576,205 @@
     "cluster_id": "cursor_com_13f13807",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e21696586c77c8c1",
+    "canonical_url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+    "dedupe_key": "456b02dfd4984bfb",
+    "title": "GLM 5.4 now available on AI Gateway",
+    "issue_date": "2026-12-03",
+    "cluster_id": "vercel_com_94f2182c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b6a45a832fd95c44",
+    "canonical_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "dedupe_key": "3b26ae58ed216ad1",
+    "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
+    "issue_date": "2026-12-03",
+    "cluster_id": "openai_com_2baf8085",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_dd7f8262e064ccc4",
+    "canonical_url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+    "dedupe_key": "d3a7fef0f0dc9bdb",
+    "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+    "issue_date": "2026-12-03",
+    "cluster_id": "developer_nvidia_com_fab4a97c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b603f3a98a72fdf5",
+    "canonical_url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "dedupe_key": "3d178bfa907706b8",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "issue_date": "2026-12-03",
+    "cluster_id": "huggingface_co_d9751d92",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_55abc7152d66a829",
+    "canonical_url": "https://www.cursor.com/changelog/agent-sdk",
+    "dedupe_key": "5b193659db492b98",
+    "title": "Oct 20, 2026 Agent SDK",
+    "issue_date": "2026-12-03",
+    "cluster_id": "cursor_com_e0f354ec",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_67155126fbc3ecdc",
+    "canonical_url": "https://www.cursor.com/changelog/cloud-agent-canvases-and-environments",
+    "dedupe_key": "ea173d4e423585a9",
+    "title": "Oct 16, 2026 Cloud Agent Canvases and Environment Improvements",
+    "issue_date": "2026-12-03",
+    "cluster_id": "cursor_com_d27eb9fe",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6a3faedf6a63090f",
+    "canonical_url": "https://www.cursor.com/blog/joining-spacex",
+    "dedupe_key": "5ed2c7cd9e85c537",
+    "title": "Aug 14, 2026 · Company Cursor is now a part of SpaceX Cursor Team · 2 min read",
+    "issue_date": "2026-12-03",
+    "cluster_id": "cursor_com_371df57d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2d8f58e5d2fc4fdd",
+    "canonical_url": "https://www.cursor.com/en-US/security",
+    "dedupe_key": "3d01488ebd776b9a",
+    "title": "SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified",
+    "issue_date": "2026-12-03",
+    "cluster_id": "cursor_com_5ce8fff8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d5d930baa0904082",
+    "canonical_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+    "dedupe_key": "1c60a9e9c7ddf093",
+    "title": "Building the next cognitive network",
+    "issue_date": "2026-12-03",
+    "cluster_id": "technologyreview_com_4576e083",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_602b77eca2f93a0c",
+    "canonical_url": "https://elevenlabs.io/blog/cretan-language",
+    "dedupe_key": "6b8f9fc8a40a8fe4",
+    "title": "Making AI fluent in Cretan",
+    "issue_date": "2026-12-03",
+    "cluster_id": "elevenlabs_io_2923b6e0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1115d7dc75820e9c",
+    "canonical_url": "https://mistral.ai/news/keyrings-textorca-watermark",
+    "dedupe_key": "2cfc599c14385466",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "issue_date": "2026-12-03",
+    "cluster_id": "mistral_ai_ae6a1ac5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b19e1d575fe3fdaf",
+    "canonical_url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+    "dedupe_key": "fbf1239266c00b22",
+    "title": "Streamlined domain setup and overview page",
+    "issue_date": "2026-12-03",
+    "cluster_id": "vercel_com_352a39ba",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5607b103c7a71f6b",
+    "canonical_url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+    "dedupe_key": "0bbd78352de61a66",
+    "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+    "issue_date": "2026-12-03",
+    "cluster_id": "vercel_com_97666b8d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1f2a307aa392ee70",
+    "canonical_url": "https://vercel.com/changelog/vercel-security-deep-scans",
+    "dedupe_key": "30e1336846aaaca2",
+    "title": "Security Review now supports Deep Scans",
+    "issue_date": "2026-12-03",
+    "cluster_id": "vercel_com_fb318768",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_eae8e0246b78f294",
+    "canonical_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+    "dedupe_key": "7bd2051442c1617b",
+    "title": "Bring your own backend for Vercel Board",
+    "issue_date": "2026-12-03",
+    "cluster_id": "vercel_com_98be5deb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_29fc7f4f01bfd22e",
+    "canonical_url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+    "dedupe_key": "83e5d574a2d33a07",
+    "title": "Centralized firewall management now in public beta",
+    "issue_date": "2026-12-03",
+    "cluster_id": "vercel_com_caa264f9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1ec8db0aebb8fd42",
+    "canonical_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+    "dedupe_key": "0daaf200f7b5c5f7",
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "issue_date": "2026-12-03",
+    "cluster_id": "technologyreview_com_69f84e51",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d0d332fc8ff11b3e",
+    "canonical_url": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
+    "dedupe_key": "5516622713ba3624",
+    "title": "What is a knowledge base?",
+    "issue_date": "2026-12-03",
+    "cluster_id": "elevenlabs_io_dbdcf13c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e037ed3496e1c564",
+    "canonical_url": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+    "dedupe_key": "3b2337c65fabcc01",
+    "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
+    "issue_date": "2026-12-03",
+    "cluster_id": "elevenlabs_io_badc85c5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cae808c6741ed83c",
+    "canonical_url": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
+    "dedupe_key": "24994f56bca30c86",
+    "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
+    "issue_date": "2026-12-03",
+    "cluster_id": "elevenlabs_io_0dfe7f6e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
