@@ -1,64 +1,51 @@
 [
   {
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-    "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
+    "title": "Ergo 1.0 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+    "summary": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support ",
     "tags": [
-      "ai_coding",
-      "developer_tools"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "GitHub Copilot",
-    "source": "github.blog",
-    "date": "2026-12-01",
-    "score": 73
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-02",
+    "score": 71
   },
   {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
-    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "title": "Step 5 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+    "summary": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Cod",
     "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-01",
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-02",
     "score": 70
   },
   {
-    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
     "tags": [
-      "ai_coding",
-      "developer_tools"
-    ],
-    "author": "GitHub Copilot",
-    "source": "github.blog",
-    "date": "2026-12-01",
-    "score": 70
-  },
-  {
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "tags": [
-      "ai_models",
-      "official",
       "research",
-      "developer"
+      "multimodal",
+      "science",
+      "official"
     ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-01",
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-02",
     "score": 69
   },
   {
-    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
-    "summary": "NVIDIA Technical Blog · Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+    "summary": "NVIDIA Technical Blog · NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
     "tags": [
       "gpu",
       "inference",
@@ -66,13 +53,81 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "score": 69
   },
   {
-    "title": "eve is now generally available",
-    "url": "https://vercel.com/changelog/eve-is-now-generally-available",
-    "summary": "eve is now Generally Available with the release of version 1.0 . Performance and cost efficiency have improved, you can use eve with more web frameworks and messaging platforms, and you can now share tools and skills across agents through extensions. What's new in eve 1.0 Turn latency is 4.8x faster than the September 2026 baseline . Workflow costs decreased from 5.4¢ to an estimated 1.3¢, about 76% lower, for a 50-turn documentation-agent session. Prompt efficiency improved ",
+    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+    "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+    "summary": "NVIDIA Technical Blog · Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-02",
+    "score": 69
+  },
+  {
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+    "summary": "NVIDIA Technical Blog · Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-02",
+    "score": 69
+  },
+  {
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-02",
+    "score": 69
+  },
+  {
+    "title": "Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+    "url": "https://www.cursor.com/blog/composer-2-technical-report",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "Cursor",
+    "source": "cursor.com",
+    "date": "2026-12-02",
+    "score": 68
+  },
+  {
+    "title": "Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+    "url": "https://www.cursor.com/blog/git-at-any-scale",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "Cursor",
+    "source": "cursor.com",
+    "date": "2026-12-02",
+    "score": 68
+  },
+  {
+    "title": "Vercel Egress Firewall is available in private beta",
+    "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+    "summary": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define",
     "tags": [
       "sdk",
       "ai_infra",
@@ -80,27 +135,56 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-01",
-    "score": 69
+    "date": "2026-12-02",
+    "score": 68
   },
   {
-    "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
-    "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-    "summary": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured output. Configure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Rul",
+    "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "summary": "OpenAI News | OpenAI · OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "ai_models",
+      "official",
+      "research",
+      "developer"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-01",
-    "score": 66
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-02",
+    "score": 67
   },
   {
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
-    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
+    "title": "People must remain in control of the future Company Nov 30, 2026",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "summary": "OpenAI News | OpenAI · People must remain in control of the future Company Nov 30, 2026",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-02",
+    "score": 67
+  },
+  {
+    "title": "View all blog posts →",
+    "url": "https://www.cursor.com/blog",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · View all blog posts →",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "Cursor",
+    "source": "cursor.com",
+    "date": "2026-12-02",
+    "score": 67
+  },
+  {
+    "title": "Securing the enterprise with AI detection and response",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
     "tags": [
       "ai",
       "research",
@@ -108,174 +192,118 @@
     ],
     "author": "MIT Technology Review AI",
     "source": "technologyreview.com",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
+    "score": 67
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "summary": "CellGemma: Predicting cell responses to help accelerate cancer research 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "tags": [
+      "research",
+      "multimodal",
+      "science",
+      "official"
+    ],
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-02",
     "score": 66
   },
   {
-    "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-    "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-    "summary": "Listen now | &#127897;&#65039; Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
+    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+    "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+    "summary": "NVIDIA Technical Blog · NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
     "tags": [
-      "product",
-      "growth",
-      "startup"
+      "gpu",
+      "inference",
+      "ai_infra"
     ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-01",
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-02",
+    "score": 66
+  },
+  {
+    "title": "Vercel CI now supports public GitHub repositories",
+    "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+    "summary": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise ",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-02",
+    "score": 66
+  },
+  {
+    "title": "Stream a Vercel Sandbox desktop to your browser",
+    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+    "summary": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can st",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-02",
+    "score": 66
+  },
+  {
+    "title": "Vercel Connect adds a managed AWS connector",
+    "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+    "summary": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events.",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-02",
+    "score": 66
+  },
+  {
+    "title": "Vercel Sandbox adds session lifecycle webhooks",
+    "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+    "summary": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-02",
+    "score": 66
+  },
+  {
+    "title": "Nov 6, 2026 Voice Chat with Agents",
+    "url": "https://www.cursor.com/changelog/voice-chat",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 6, 2026 Voice Chat with Agents",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "Cursor",
+    "source": "cursor.com",
+    "date": "2026-12-02",
     "score": 64
   },
   {
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "url": "https://huggingface.co/blog/nvidia/autofa",
-    "summary": "AutoFA: Towards Targeted AI Improvement 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Nov 5, 2026 Build Live Apps in Cursor",
+    "url": "https://www.cursor.com/changelog/build-live-apps",
+    "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 5, 2026 Build Live Apps in Cursor",
     "tags": [
-      "open_source",
-      "papers",
-      "models"
+      "ai_coding",
+      "developer_tools"
     ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-01",
-    "score": 63
-  },
-  {
-    "title": "Edge AI in wonderland",
-    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "summary": "Edge AI in wonderland 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-01",
-    "score": 63
-  },
-  {
-    "title": "Introducing Mistral Multimodal Embed",
-    "url": "https://mistral.ai/news/mistral-multimodal-embed",
-    "summary": "Clipstral is Mistral&apos;s 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-    "tags": [
-      "open_model",
-      "european_ai"
-    ],
-    "author": "Mistral AI",
-    "source": "mistral.ai",
-    "date": "2026-12-01",
-    "score": 62
-  },
-  {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-01",
-    "score": 62
-  },
-  {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-01",
-    "score": 62
-  },
-  {
-    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-    "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-    "tags": [
-      "product",
-      "growth",
-      "startup"
-    ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-01",
-    "score": 62
-  },
-  {
-    "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
-    "tags": [
-      "ai",
-      "research",
-      "society"
-    ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-01",
-    "score": 61
-  },
-  {
-    "title": "Here’s what you need to know about AI’s potential threat to encryption",
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
-    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
-    "tags": [
-      "ai",
-      "research",
-      "society"
-    ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-01",
-    "score": 61
-  },
-  {
-    "title": "AI learns from us. How can we learn from AI?",
-    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
-    "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
-    "tags": [
-      "ai",
-      "research",
-      "society"
-    ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-01",
-    "score": 61
-  },
-  {
-    "title": "Thu, 26 Nov 2026",
-    "url": "https://arxiv.org/list/cs.AI/recent?skip=400&amp%3Bshow=50",
-    "summary": "Artificial Intelligence · Thu, 26 Nov 2026",
-    "tags": [
-      "paper",
-      "ai",
-      "arxiv"
-    ],
-    "author": "arXiv CS AI",
-    "source": "arxiv.org",
-    "date": "2026-12-01",
-    "score": 60
-  },
-  {
-    "title": "Agentic Commerce and Cart Construction",
-    "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction",
-    "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-01",
-    "score": 59
+    "author": "Cursor",
+    "source": "cursor.com",
+    "date": "2026-12-02",
+    "score": 64
   }
 ]

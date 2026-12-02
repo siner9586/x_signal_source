@@ -1,0 +1,3932 @@
+{
+  "metadata": {
+    "issue_date": "2026-12-02",
+    "generated_at": "2026-12-02T02:02:08.845Z",
+    "timezone": "Asia/Shanghai",
+    "source_mode": "live_fetch_only",
+    "strict_new_only": true,
+    "sources_scanned": 118,
+    "fetch_jobs": 224,
+    "candidates_count": 1160,
+    "selected_count": 22,
+    "duplicates_blocked": 1117,
+    "stale_candidates_blocked": 0,
+    "fetch_failures": 80,
+    "no_new_content": false,
+    "initial_source_index": false
+  },
+  "summary": {
+    "one_liner": "本期由每日自动流水线生成：仅展示当日 live fetch 抓取、且未在历史期展示过的新内容。",
+    "trends": [
+      "AI Agent",
+      "AI Coding",
+      "AI Infra",
+      "Research",
+      "Startup / Investment"
+    ],
+    "watch_next": [
+      "公开 RSS / Atom / HTML 新条目",
+      "GitHub releases 与技术博客",
+      "人工维护 X Article / Thread seed list",
+      "播客长访谈中的一手判断"
+    ]
+  },
+  "must_read": [],
+  "worth_reading": [
+    {
+      "id": "cand_ba1c4e4958bf6f27",
+      "canonical_url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support ",
+      "excerpt": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support ",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 93,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 71,
+      "rank": 24,
+      "cluster_id": "vercel_com_0fa74eb9",
+      "dedupe_key": "76a6873a49d78802",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Ergo 1.0 now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_c14a706848e7ab51",
+      "canonical_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Step 5 now available on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Cod",
+      "excerpt": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Cod",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 70,
+      "rank": 62,
+      "cluster_id": "vercel_com_f2db7975",
+      "dedupe_key": "435ea68c8e7f7f7e",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Step 5 now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    }
+  ],
+  "signal_watch": [
+    {
+      "id": "cand_dd3c02799f8d1716",
+      "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "source_url": "https://deepmind.google/discover/blog/feed",
+      "source_fetch_url": "https://deepmind.google/discover/blog/feed",
+      "source_platform": "web",
+      "source_domain": "deepmind.google",
+      "source_name": "Google DeepMind",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "subtitle": "",
+      "author": "Google DeepMind",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Google DeepMind",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 16:58:29 +0000",
+      "captured_at": "2026-12-02T02:01:48.901Z",
+      "captured_issue": "2026-12-02",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "raw_text_available": false,
+      "topics": [
+        "Multimodal",
+        "Research"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 66,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 69,
+      "rank": 86,
+      "cluster_id": "deepmind_google_5f1ae3aa",
+      "dedupe_key": "9c144c2da6c557e7",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Accurate scientific data curation and citation verification with Google Antigravity 来自 Google DeepMind 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_fbe720d6a734228d",
+      "canonical_url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "excerpt": "NVIDIA Technical Blog · NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 94,
+      "cluster_id": "developer_nvidia_com_5ef4eeb5",
+      "dedupe_key": "14736ed95ec8d1b2",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_004caae794cc1b30",
+      "canonical_url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "excerpt": "NVIDIA Technical Blog · Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 95,
+      "cluster_id": "developer_nvidia_com_b376925f",
+      "dedupe_key": "aa88018f69c366cd",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_4c8f59ebacbbc870",
+      "canonical_url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "excerpt": "NVIDIA Technical Blog · Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 97,
+      "cluster_id": "developer_nvidia_com_bf974e5d",
+      "dedupe_key": "ddcd19acd4a254d9",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_aac367b68c9d36a0",
+      "canonical_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 15:56:55 GMT",
+      "captured_at": "2026-12-02T02:02:01.660Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/allenai/dr-tulu2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 101,
+      "cluster_id": "huggingface_co_8ccc7a03",
+      "dedupe_key": "7b8e19bd193b735a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_18d2d06d18600d82",
+      "canonical_url": "https://www.cursor.com/blog/composer-2-technical-report",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.520Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding",
+        "Research"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/blog/composer-2-technical-report",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 68,
+      "rank": 154,
+      "cluster_id": "cursor_com_56776bca",
+      "dedupe_key": "51679a89e93fdc58",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_fef83cce64b05fa5",
+      "canonical_url": "https://www.cursor.com/blog/git-at-any-scale",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.520Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding",
+        "Research"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/blog/git-at-any-scale",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 68,
+      "rank": 155,
+      "cluster_id": "cursor_com_76acb589",
+      "dedupe_key": "867346683b4a67e6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_cf7be5dbbfda6be2",
+      "canonical_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Egress Firewall is available in private beta",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define",
+      "excerpt": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define",
+      "raw_text_available": false,
+      "topics": [
+        "AI Agent"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 81,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 68,
+      "rank": 156,
+      "cluster_id": "vercel_com_06124fc9",
+      "dedupe_key": "f217fe9fd048d4ae",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Egress Firewall is available in private beta 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_b781f281c7a14729",
+      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:48.013Z",
+      "captured_issue": "2026-12-02",
+      "summary": "OpenAI News | OpenAI · OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "excerpt": "OpenAI News | OpenAI · OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/openai-aws-reinvent-2026",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 182,
+      "cluster_id": "openai_com_5923b820",
+      "dedupe_key": "a980e200208b9cdf",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_94ec9b06ba20ea8c",
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "People must remain in control of the future Company Nov 30, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:48.013Z",
+      "captured_issue": "2026-12-02",
+      "summary": "OpenAI News | OpenAI · People must remain in control of the future Company Nov 30, 2026",
+      "excerpt": "OpenAI News | OpenAI · People must remain in control of the future Company Nov 30, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 183,
+      "cluster_id": "openai_com_029ff390",
+      "dedupe_key": "5b0209f392fc1e30",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：People must remain in control of the future Company Nov 30, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_65eacb83aa59ca37",
+      "canonical_url": "https://www.cursor.com/blog",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "View all blog posts →",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.520Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · View all blog posts →",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · View all blog posts →",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/blog",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 312,
+      "cluster_id": "cursor_com_ab4e0d74",
+      "dedupe_key": "66c08b7e1c5d1dcf",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：View all blog posts → 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_ff9b8d44fec1c854",
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_fetch_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_platform": "web",
+      "source_domain": "technologyreview.com",
+      "source_name": "MIT Technology Review AI",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "media_report",
+      "title": "Securing the enterprise with AI detection and response",
+      "subtitle": "",
+      "author": "MIT Technology Review AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "MIT Technology Review AI",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "captured_at": "2026-12-02T02:02:04.249Z",
+      "captured_issue": "2026-12-02",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "raw_text_available": false,
+      "topics": [
+        "AI Agent",
+        "Product",
+        "Research"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 67,
+      "rank": 343,
+      "cluster_id": "technologyreview_com_d4a7e4b0",
+      "dedupe_key": "22178a4e68242f41",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Securing the enterprise with AI detection and response 来自 MIT Technology Review AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_3c617df38cc47a13",
+      "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "source_url": "https://deepmind.google/discover/blog/feed",
+      "source_fetch_url": "https://deepmind.google/discover/blog/feed",
+      "source_platform": "web",
+      "source_domain": "deepmind.google",
+      "source_name": "Google DeepMind",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "subtitle": "",
+      "author": "Google DeepMind",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Google DeepMind",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "captured_at": "2026-12-02T02:01:48.900Z",
+      "captured_issue": "2026-12-02",
+      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research 是 Google DeepMind 当日抓取到的公开新增条目。",
+      "excerpt": "CellGemma: Predicting cell responses to help accelerate cancer research 是 Google DeepMind 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "Multimodal",
+        "Research"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 66,
+      "rank": 345,
+      "cluster_id": "deepmind_google_fc653b1f",
+      "dedupe_key": "ab00c459d4790ce0",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：CellGemma: Predicting cell responses to help accelerate cancer research 来自 Google DeepMind 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_9d5fc60b34a85cd6",
+      "canonical_url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "excerpt": "NVIDIA Technical Blog · NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 404,
+      "cluster_id": "developer_nvidia_com_8595bec7",
+      "dedupe_key": "722822c11f95fc81",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_96ebe6b4ae3615de",
+      "canonical_url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-01T20:13:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.007Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise ",
+      "excerpt": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise ",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 408,
+      "cluster_id": "vercel_com_6a9a2c96",
+      "dedupe_key": "02d9a1a69e644f7a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel CI now supports public GitHub repositories 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_3cc11277be3898eb",
+      "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Stream a Vercel Sandbox desktop to your browser",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T05:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can st",
+      "excerpt": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can st",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 410,
+      "cluster_id": "vercel_com_4a0c1e05",
+      "dedupe_key": "f269fc12e06823e2",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Stream a Vercel Sandbox desktop to your browser 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_00e3506eaf266c3c",
+      "canonical_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Connect adds a managed AWS connector",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events.",
+      "excerpt": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 411,
+      "cluster_id": "vercel_com_66239f34",
+      "dedupe_key": "65846910f8d2cf0b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Connect adds a managed AWS connector 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_94b4cdade5b2ccf1",
+      "canonical_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the",
+      "excerpt": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 412,
+      "cluster_id": "vercel_com_79285fe8",
+      "dedupe_key": "3ee742f1acb5b529",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Sandbox adds session lifecycle webhooks 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_b1a4370a71520a7d",
+      "canonical_url": "https://www.cursor.com/changelog/voice-chat",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Nov 6, 2026 Voice Chat with Agents",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.519Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 6, 2026 Voice Chat with Agents",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 6, 2026 Voice Chat with Agents",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/changelog/voice-chat",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 64,
+      "rank": 564,
+      "cluster_id": "cursor_com_6e832dcc",
+      "dedupe_key": "f0bc40415c70a8be",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Nov 6, 2026 Voice Chat with Agents 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_c3b7b4b17dda1564",
+      "canonical_url": "https://www.cursor.com/changelog/build-live-apps",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Nov 5, 2026 Build Live Apps in Cursor",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.519Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 5, 2026 Build Live Apps in Cursor",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 5, 2026 Build Live Apps in Cursor",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/changelog/build-live-apps",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 64,
+      "rank": 565,
+      "cluster_id": "cursor_com_13f13807",
+      "dedupe_key": "1e962920f62b5fa3",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Nov 5, 2026 Build Live Apps in Cursor 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    }
+  ],
+  "hot_rank": [
+    {
+      "id": "cand_ba1c4e4958bf6f27",
+      "canonical_url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support ",
+      "excerpt": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support ",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 93,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 71,
+      "rank": 24,
+      "cluster_id": "vercel_com_0fa74eb9",
+      "dedupe_key": "76a6873a49d78802",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Ergo 1.0 now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_c14a706848e7ab51",
+      "canonical_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Step 5 now available on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Cod",
+      "excerpt": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Cod",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 70,
+      "rank": 62,
+      "cluster_id": "vercel_com_f2db7975",
+      "dedupe_key": "435ea68c8e7f7f7e",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Step 5 now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_dd3c02799f8d1716",
+      "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "source_url": "https://deepmind.google/discover/blog/feed",
+      "source_fetch_url": "https://deepmind.google/discover/blog/feed",
+      "source_platform": "web",
+      "source_domain": "deepmind.google",
+      "source_name": "Google DeepMind",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "subtitle": "",
+      "author": "Google DeepMind",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Google DeepMind",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 16:58:29 +0000",
+      "captured_at": "2026-12-02T02:01:48.901Z",
+      "captured_issue": "2026-12-02",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "raw_text_available": false,
+      "topics": [
+        "Multimodal",
+        "Research"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 66,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 69,
+      "rank": 86,
+      "cluster_id": "deepmind_google_5f1ae3aa",
+      "dedupe_key": "9c144c2da6c557e7",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Accurate scientific data curation and citation verification with Google Antigravity 来自 Google DeepMind 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_fbe720d6a734228d",
+      "canonical_url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "excerpt": "NVIDIA Technical Blog · NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 94,
+      "cluster_id": "developer_nvidia_com_5ef4eeb5",
+      "dedupe_key": "14736ed95ec8d1b2",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_004caae794cc1b30",
+      "canonical_url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "excerpt": "NVIDIA Technical Blog · Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 95,
+      "cluster_id": "developer_nvidia_com_b376925f",
+      "dedupe_key": "aa88018f69c366cd",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_4c8f59ebacbbc870",
+      "canonical_url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "excerpt": "NVIDIA Technical Blog · Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 97,
+      "cluster_id": "developer_nvidia_com_bf974e5d",
+      "dedupe_key": "ddcd19acd4a254d9",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_aac367b68c9d36a0",
+      "canonical_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 15:56:55 GMT",
+      "captured_at": "2026-12-02T02:02:01.660Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/allenai/dr-tulu2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 69,
+      "rank": 101,
+      "cluster_id": "huggingface_co_8ccc7a03",
+      "dedupe_key": "7b8e19bd193b735a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_18d2d06d18600d82",
+      "canonical_url": "https://www.cursor.com/blog/composer-2-technical-report",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.520Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding",
+        "Research"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/blog/composer-2-technical-report",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 68,
+      "rank": 154,
+      "cluster_id": "cursor_com_56776bca",
+      "dedupe_key": "51679a89e93fdc58",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_fef83cce64b05fa5",
+      "canonical_url": "https://www.cursor.com/blog/git-at-any-scale",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.520Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding",
+        "Research"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/blog/git-at-any-scale",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 68,
+      "rank": 155,
+      "cluster_id": "cursor_com_76acb589",
+      "dedupe_key": "867346683b4a67e6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_cf7be5dbbfda6be2",
+      "canonical_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Egress Firewall is available in private beta",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define",
+      "excerpt": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define",
+      "raw_text_available": false,
+      "topics": [
+        "AI Agent"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 81,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 68,
+      "rank": 156,
+      "cluster_id": "vercel_com_06124fc9",
+      "dedupe_key": "f217fe9fd048d4ae",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Egress Firewall is available in private beta 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_b781f281c7a14729",
+      "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:48.013Z",
+      "captured_issue": "2026-12-02",
+      "summary": "OpenAI News | OpenAI · OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "excerpt": "OpenAI News | OpenAI · OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/openai-aws-reinvent-2026",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 182,
+      "cluster_id": "openai_com_5923b820",
+      "dedupe_key": "a980e200208b9cdf",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_94ec9b06ba20ea8c",
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "People must remain in control of the future Company Nov 30, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:48.013Z",
+      "captured_issue": "2026-12-02",
+      "summary": "OpenAI News | OpenAI · People must remain in control of the future Company Nov 30, 2026",
+      "excerpt": "OpenAI News | OpenAI · People must remain in control of the future Company Nov 30, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 183,
+      "cluster_id": "openai_com_029ff390",
+      "dedupe_key": "5b0209f392fc1e30",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：People must remain in control of the future Company Nov 30, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_65eacb83aa59ca37",
+      "canonical_url": "https://www.cursor.com/blog",
+      "source_url": "https://www.cursor.com",
+      "source_fetch_url": "https://www.cursor.com",
+      "source_platform": "web",
+      "source_domain": "cursor.com",
+      "source_name": "Cursor",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "View all blog posts →",
+      "subtitle": "",
+      "author": "Cursor",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Cursor",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:54.520Z",
+      "captured_issue": "2026-12-02",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · View all blog posts →",
+      "excerpt": "AI Coding Agent for Building Ambitious Software | Cursor · View all blog posts →",
+      "raw_text_available": false,
+      "topics": [
+        "AI Coding"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.cursor.com/blog",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 312,
+      "cluster_id": "cursor_com_ab4e0d74",
+      "dedupe_key": "66c08b7e1c5d1dcf",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：View all blog posts → 来自 Cursor 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_ff9b8d44fec1c854",
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_fetch_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_platform": "web",
+      "source_domain": "technologyreview.com",
+      "source_name": "MIT Technology Review AI",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "media_report",
+      "title": "Securing the enterprise with AI detection and response",
+      "subtitle": "",
+      "author": "MIT Technology Review AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "MIT Technology Review AI",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "captured_at": "2026-12-02T02:02:04.249Z",
+      "captured_issue": "2026-12-02",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "raw_text_available": false,
+      "topics": [
+        "AI Agent",
+        "Product",
+        "Research"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 67,
+      "rank": 343,
+      "cluster_id": "technologyreview_com_d4a7e4b0",
+      "dedupe_key": "22178a4e68242f41",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Securing the enterprise with AI detection and response 来自 MIT Technology Review AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_3c617df38cc47a13",
+      "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "source_url": "https://deepmind.google/discover/blog/feed",
+      "source_fetch_url": "https://deepmind.google/discover/blog/feed",
+      "source_platform": "web",
+      "source_domain": "deepmind.google",
+      "source_name": "Google DeepMind",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "subtitle": "",
+      "author": "Google DeepMind",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Google DeepMind",
+      "language": "unknown",
+      "published_at": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "captured_at": "2026-12-02T02:01:48.900Z",
+      "captured_issue": "2026-12-02",
+      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research 是 Google DeepMind 当日抓取到的公开新增条目。",
+      "excerpt": "CellGemma: Predicting cell responses to help accelerate cancer research 是 Google DeepMind 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "Multimodal",
+        "Research"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 66,
+      "rank": 345,
+      "cluster_id": "deepmind_google_fc653b1f",
+      "dedupe_key": "ab00c459d4790ce0",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：CellGemma: Predicting cell responses to help accelerate cancer research 来自 Google DeepMind 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_9d5fc60b34a85cd6",
+      "canonical_url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-02T02:01:53.198Z",
+      "captured_issue": "2026-12-02",
+      "summary": "NVIDIA Technical Blog · NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "excerpt": "NVIDIA Technical Blog · NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 404,
+      "cluster_id": "developer_nvidia_com_8595bec7",
+      "dedupe_key": "722822c11f95fc81",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_96ebe6b4ae3615de",
+      "canonical_url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-01T20:13:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.007Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise ",
+      "excerpt": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise ",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 408,
+      "cluster_id": "vercel_com_6a9a2c96",
+      "dedupe_key": "02d9a1a69e644f7a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel CI now supports public GitHub repositories 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_3cc11277be3898eb",
+      "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Stream a Vercel Sandbox desktop to your browser",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T05:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can st",
+      "excerpt": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can st",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 410,
+      "cluster_id": "vercel_com_4a0c1e05",
+      "dedupe_key": "f269fc12e06823e2",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Stream a Vercel Sandbox desktop to your browser 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_00e3506eaf266c3c",
+      "canonical_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Connect adds a managed AWS connector",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events.",
+      "excerpt": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 411,
+      "cluster_id": "vercel_com_66239f34",
+      "dedupe_key": "65846910f8d2cf0b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Connect adds a managed AWS connector 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    },
+    {
+      "id": "cand_94b4cdade5b2ccf1",
+      "canonical_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "captured_at": "2026-12-02T02:02:01.008Z",
+      "captured_issue": "2026-12-02",
+      "summary": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the",
+      "excerpt": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 412,
+      "cluster_id": "vercel_com_79285fe8",
+      "dedupe_key": "3ee742f1acb5b529",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Sandbox adds session lifecycle webhooks 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-02",
+      "last_seen_issue": "2026-12-02",
+      "used_in_issue": "2026-12-02"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "vercel_com_0fa74eb9",
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "summary": "Ergo 1.0 from Amazon is now available on AI Gateway. Ergo 1.0 is an open-weight mixture-of-experts reasoning model with 1.1T total parameters and 55B active per token, built for agentic coding and long-running professional work where an agent plans steps, calls tools, and verifies its own results. It handles multi-step software engineering tasks, such as implementing a feature from a design doc, as well as structured document workflows like invoice reconciliation and support ",
+      "primary_source": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "supporting_sources": [
+        "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 71,
+      "selected_item_id": "cand_ba1c4e4958bf6f27"
+    },
+    {
+      "cluster_id": "vercel_com_f2db7975",
+      "title": "Step 5 now available on AI Gateway",
+      "summary": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Cod",
+      "primary_source": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "supporting_sources": [
+        "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 70,
+      "selected_item_id": "cand_c14a706848e7ab51"
+    },
+    {
+      "cluster_id": "deepmind_google_5f1ae3aa",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "primary_source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "supporting_sources": [
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "related_x_posts": [
+        "https://x.com/GoogleDeepMind"
+      ],
+      "related_articles": [
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "score": 69,
+      "selected_item_id": "cand_dd3c02799f8d1716"
+    },
+    {
+      "cluster_id": "developer_nvidia_com_5ef4eeb5",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "summary": "NVIDIA Technical Blog · NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "primary_source": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+      "supporting_sources": [
+        "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_articles": [
+        "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "score": 69,
+      "selected_item_id": "cand_fbe720d6a734228d"
+    },
+    {
+      "cluster_id": "developer_nvidia_com_b376925f",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "summary": "NVIDIA Technical Blog · Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "primary_source": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+      "supporting_sources": [
+        "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_articles": [
+        "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "score": 69,
+      "selected_item_id": "cand_004caae794cc1b30"
+    },
+    {
+      "cluster_id": "developer_nvidia_com_bf974e5d",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "summary": "NVIDIA Technical Blog · Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "primary_source": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+      "supporting_sources": [
+        "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_articles": [
+        "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "score": 69,
+      "selected_item_id": "cand_4c8f59ebacbbc870"
+    },
+    {
+      "cluster_id": "huggingface_co_8ccc7a03",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 是 Hugging Face 当日抓取到的公开新增条目。",
+      "primary_source": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "supporting_sources": [
+        "https://huggingface.co/blog/allenai/dr-tulu2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "related_x_posts": [
+        "https://x.com/huggingface"
+      ],
+      "related_articles": [
+        "https://huggingface.co/blog/allenai/dr-tulu2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "score": 69,
+      "selected_item_id": "cand_aac367b68c9d36a0"
+    },
+    {
+      "cluster_id": "cursor_com_56776bca",
+      "title": "Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+      "primary_source": "https://www.cursor.com/blog/composer-2-technical-report",
+      "supporting_sources": [
+        "https://www.cursor.com/blog/composer-2-technical-report",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "related_x_posts": [
+        "https://x.com/cursor_ai"
+      ],
+      "related_articles": [
+        "https://www.cursor.com/blog/composer-2-technical-report",
+        "https://www.cursor.com"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 68,
+      "selected_item_id": "cand_18d2d06d18600d82"
+    },
+    {
+      "cluster_id": "cursor_com_76acb589",
+      "title": "Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+      "primary_source": "https://www.cursor.com/blog/git-at-any-scale",
+      "supporting_sources": [
+        "https://www.cursor.com/blog/git-at-any-scale",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "related_x_posts": [
+        "https://x.com/cursor_ai"
+      ],
+      "related_articles": [
+        "https://www.cursor.com/blog/git-at-any-scale",
+        "https://www.cursor.com"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 68,
+      "selected_item_id": "cand_fef83cce64b05fa5"
+    },
+    {
+      "cluster_id": "vercel_com_06124fc9",
+      "title": "Vercel Egress Firewall is available in private beta",
+      "summary": "Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can: Control outbound traffic: Allow or block connections to specific domains and IP addresses to prevent data from reaching unintended destinations. Centralize security policies: Define",
+      "primary_source": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "supporting_sources": [
+        "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 68,
+      "selected_item_id": "cand_cf7be5dbbfda6be2"
+    },
+    {
+      "cluster_id": "openai_com_5923b820",
+      "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "summary": "OpenAI News | OpenAI · OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+      "primary_source": "https://openai.com/index/openai-aws-reinvent-2026",
+      "supporting_sources": [
+        "https://openai.com/index/openai-aws-reinvent-2026",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/openai-aws-reinvent-2026",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_b781f281c7a14729"
+    },
+    {
+      "cluster_id": "openai_com_029ff390",
+      "title": "People must remain in control of the future Company Nov 30, 2026",
+      "summary": "OpenAI News | OpenAI · People must remain in control of the future Company Nov 30, 2026",
+      "primary_source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "supporting_sources": [
+        "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_94ec9b06ba20ea8c"
+    },
+    {
+      "cluster_id": "cursor_com_ab4e0d74",
+      "title": "View all blog posts →",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · View all blog posts →",
+      "primary_source": "https://www.cursor.com/blog",
+      "supporting_sources": [
+        "https://www.cursor.com/blog",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "related_x_posts": [
+        "https://x.com/cursor_ai"
+      ],
+      "related_articles": [
+        "https://www.cursor.com/blog",
+        "https://www.cursor.com"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_65eacb83aa59ca37"
+    },
+    {
+      "cluster_id": "technologyreview_com_d4a7e4b0",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "primary_source": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "supporting_sources": [
+        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_ff9b8d44fec1c854"
+    },
+    {
+      "cluster_id": "deepmind_google_fc653b1f",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research 是 Google DeepMind 当日抓取到的公开新增条目。",
+      "primary_source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "supporting_sources": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "related_x_posts": [
+        "https://x.com/GoogleDeepMind"
+      ],
+      "related_articles": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_3c617df38cc47a13"
+    },
+    {
+      "cluster_id": "developer_nvidia_com_8595bec7",
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "summary": "NVIDIA Technical Blog · NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "primary_source": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+      "supporting_sources": [
+        "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_articles": [
+        "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_9d5fc60b34a85cd6"
+    },
+    {
+      "cluster_id": "vercel_com_6a9a2c96",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "summary": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories. From a local clone of your repository, run: In turbo.json , tag the tasks you want to run in Vercel CI: On each push, Vercel CI runs affected, uncached tasks tagged ci and any dependencies they need. It reuses cached results and skips unaffected tasks. For pull requests from forks, Vercel CI does not run automatically, since fork code would otherwise ",
+      "primary_source": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "supporting_sources": [
+        "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_96ebe6b4ae3615de"
+    },
+    {
+      "cluster_id": "vercel_com_4a0c1e05",
+      "title": "Stream a Vercel Sandbox desktop to your browser",
+      "summary": "You can now stream the desktop of a Vercel Sandbox to your browser with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control it in your browser, or watch your agent control the same desktop with the screen-relay CLI. To try it from your terminal, install and sign in to Sandbox CLI 4.12.0 or later. The prebuilt image includes screen-relay and a desktop, so you can st",
+      "primary_source": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "supporting_sources": [
+        "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_3cc11277be3898eb"
+    },
+    {
+      "cluster_id": "vercel_com_66239f34",
+      "title": "Vercel Connect adds a managed AWS connector",
+      "summary": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events.",
+      "primary_source": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "supporting_sources": [
+        "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_00e3506eaf266c3c"
+    },
+    {
+      "cluster_id": "vercel_com_79285fe8",
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "summary": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the",
+      "primary_source": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "supporting_sources": [
+        "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_94b4cdade5b2ccf1"
+    },
+    {
+      "cluster_id": "cursor_com_6e832dcc",
+      "title": "Nov 6, 2026 Voice Chat with Agents",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 6, 2026 Voice Chat with Agents",
+      "primary_source": "https://www.cursor.com/changelog/voice-chat",
+      "supporting_sources": [
+        "https://www.cursor.com/changelog/voice-chat",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "related_x_posts": [
+        "https://x.com/cursor_ai"
+      ],
+      "related_articles": [
+        "https://www.cursor.com/changelog/voice-chat",
+        "https://www.cursor.com"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 64,
+      "selected_item_id": "cand_b1a4370a71520a7d"
+    },
+    {
+      "cluster_id": "cursor_com_13f13807",
+      "title": "Nov 5, 2026 Build Live Apps in Cursor",
+      "summary": "AI Coding Agent for Building Ambitious Software | Cursor · Nov 5, 2026 Build Live Apps in Cursor",
+      "primary_source": "https://www.cursor.com/changelog/build-live-apps",
+      "supporting_sources": [
+        "https://www.cursor.com/changelog/build-live-apps",
+        "https://www.cursor.com",
+        "https://x.com/cursor_ai"
+      ],
+      "related_x_posts": [
+        "https://x.com/cursor_ai"
+      ],
+      "related_articles": [
+        "https://www.cursor.com/changelog/build-live-apps",
+        "https://www.cursor.com"
+      ],
+      "entities": [
+        "Cursor"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 64,
+      "selected_item_id": "cand_c3b7b4b17dda1564"
+    }
+  ],
+  "sources": [
+    "vercel.com",
+    "deepmind.google",
+    "developer.nvidia.com",
+    "huggingface.co",
+    "cursor.com",
+    "openai.com",
+    "technologyreview.com"
+  ]
+}

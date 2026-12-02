@@ -33356,5 +33356,225 @@
     "cluster_id": "stratechery_com_68f4951a",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ba1c4e4958bf6f27",
+    "canonical_url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+    "dedupe_key": "76a6873a49d78802",
+    "title": "Ergo 1.0 now available on AI Gateway",
+    "issue_date": "2026-12-02",
+    "cluster_id": "vercel_com_0fa74eb9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c14a706848e7ab51",
+    "canonical_url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+    "dedupe_key": "435ea68c8e7f7f7e",
+    "title": "Step 5 now available on AI Gateway",
+    "issue_date": "2026-12-02",
+    "cluster_id": "vercel_com_f2db7975",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_dd3c02799f8d1716",
+    "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "dedupe_key": "9c144c2da6c557e7",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "issue_date": "2026-12-02",
+    "cluster_id": "deepmind_google_5f1ae3aa",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fbe720d6a734228d",
+    "canonical_url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+    "dedupe_key": "14736ed95ec8d1b2",
+    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+    "issue_date": "2026-12-02",
+    "cluster_id": "developer_nvidia_com_5ef4eeb5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_004caae794cc1b30",
+    "canonical_url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+    "dedupe_key": "aa88018f69c366cd",
+    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+    "issue_date": "2026-12-02",
+    "cluster_id": "developer_nvidia_com_b376925f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4c8f59ebacbbc870",
+    "canonical_url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+    "dedupe_key": "ddcd19acd4a254d9",
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "issue_date": "2026-12-02",
+    "cluster_id": "developer_nvidia_com_bf974e5d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_aac367b68c9d36a0",
+    "canonical_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "dedupe_key": "7b8e19bd193b735a",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "issue_date": "2026-12-02",
+    "cluster_id": "huggingface_co_8ccc7a03",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_18d2d06d18600d82",
+    "canonical_url": "https://www.cursor.com/blog/composer-2-technical-report",
+    "dedupe_key": "51679a89e93fdc58",
+    "title": "Mar 27, 2026 · Research A technical report on Composer 2 Sasha Rush · 3 min read",
+    "issue_date": "2026-12-02",
+    "cluster_id": "cursor_com_56776bca",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fef83cce64b05fa5",
+    "canonical_url": "https://www.cursor.com/blog/git-at-any-scale",
+    "dedupe_key": "867346683b4a67e6",
+    "title": "Aug 18, 2026 · Research Git at any scale VM Vicent Martí · 27 min read",
+    "issue_date": "2026-12-02",
+    "cluster_id": "cursor_com_76acb589",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cf7be5dbbfda6be2",
+    "canonical_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+    "dedupe_key": "f217fe9fd048d4ae",
+    "title": "Vercel Egress Firewall is available in private beta",
+    "issue_date": "2026-12-02",
+    "cluster_id": "vercel_com_06124fc9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b781f281c7a14729",
+    "canonical_url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "dedupe_key": "a980e200208b9cdf",
+    "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+    "issue_date": "2026-12-02",
+    "cluster_id": "openai_com_5923b820",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_94ec9b06ba20ea8c",
+    "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "dedupe_key": "5b0209f392fc1e30",
+    "title": "People must remain in control of the future Company Nov 30, 2026",
+    "issue_date": "2026-12-02",
+    "cluster_id": "openai_com_029ff390",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_65eacb83aa59ca37",
+    "canonical_url": "https://www.cursor.com/blog",
+    "dedupe_key": "66c08b7e1c5d1dcf",
+    "title": "View all blog posts →",
+    "issue_date": "2026-12-02",
+    "cluster_id": "cursor_com_ab4e0d74",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ff9b8d44fec1c854",
+    "canonical_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+    "dedupe_key": "22178a4e68242f41",
+    "title": "Securing the enterprise with AI detection and response",
+    "issue_date": "2026-12-02",
+    "cluster_id": "technologyreview_com_d4a7e4b0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3c617df38cc47a13",
+    "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "dedupe_key": "ab00c459d4790ce0",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "issue_date": "2026-12-02",
+    "cluster_id": "deepmind_google_fc653b1f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9d5fc60b34a85cd6",
+    "canonical_url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks",
+    "dedupe_key": "722822c11f95fc81",
+    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+    "issue_date": "2026-12-02",
+    "cluster_id": "developer_nvidia_com_8595bec7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_96ebe6b4ae3615de",
+    "canonical_url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+    "dedupe_key": "02d9a1a69e644f7a",
+    "title": "Vercel CI now supports public GitHub repositories",
+    "issue_date": "2026-12-02",
+    "cluster_id": "vercel_com_6a9a2c96",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3cc11277be3898eb",
+    "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+    "dedupe_key": "f269fc12e06823e2",
+    "title": "Stream a Vercel Sandbox desktop to your browser",
+    "issue_date": "2026-12-02",
+    "cluster_id": "vercel_com_4a0c1e05",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_00e3506eaf266c3c",
+    "canonical_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+    "dedupe_key": "65846910f8d2cf0b",
+    "title": "Vercel Connect adds a managed AWS connector",
+    "issue_date": "2026-12-02",
+    "cluster_id": "vercel_com_66239f34",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_94b4cdade5b2ccf1",
+    "canonical_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+    "dedupe_key": "3ee742f1acb5b529",
+    "title": "Vercel Sandbox adds session lifecycle webhooks",
+    "issue_date": "2026-12-02",
+    "cluster_id": "vercel_com_79285fe8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b1a4370a71520a7d",
+    "canonical_url": "https://www.cursor.com/changelog/voice-chat",
+    "dedupe_key": "f0bc40415c70a8be",
+    "title": "Nov 6, 2026 Voice Chat with Agents",
+    "issue_date": "2026-12-02",
+    "cluster_id": "cursor_com_6e832dcc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c3b7b4b17dda1564",
+    "canonical_url": "https://www.cursor.com/changelog/build-live-apps",
+    "dedupe_key": "1e962920f62b5fa3",
+    "title": "Nov 5, 2026 Build Live Apps in Cursor",
+    "issue_date": "2026-12-02",
+    "cluster_id": "cursor_com_13f13807",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
