@@ -33776,5 +33776,245 @@
     "cluster_id": "elevenlabs_io_0dfe7f6e",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d8cf407d35804a74",
+    "canonical_url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+    "dedupe_key": "fdfbfd4b7aff0577",
+    "title": "MiniMax M4 now available on AI Gateway",
+    "issue_date": "2026-12-04",
+    "cluster_id": "vercel_com_eae9e43c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5b972323b8458588",
+    "canonical_url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+    "dedupe_key": "f2ef7d8088615f0c",
+    "title": "Fine-tuning an open model on our docs agent's traces",
+    "issue_date": "2026-12-04",
+    "cluster_id": "langchain_com_7d7a7161",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2da776f69d8de9c8",
+    "canonical_url": "https://openai.com/business/customer-stories/momentic",
+    "dedupe_key": "7ebfd2a1a17a1916",
+    "title": "Momentic builds software tests that adapt as products change",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_a5bd47e5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0999bcf546859350",
+    "canonical_url": "https://vercel.com/blog/ai-sdk-7-1",
+    "dedupe_key": "096a886dc502e73e",
+    "title": "AI SDK 7.1",
+    "issue_date": "2026-12-04",
+    "cluster_id": "vercel_com_63d8e880",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_655c68b0ac456e5c",
+    "canonical_url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+    "dedupe_key": "dc9b5c4c5856d2a3",
+    "title": "Flint v1.1 now available on AI Gateway for free",
+    "issue_date": "2026-12-04",
+    "cluster_id": "vercel_com_81bf905a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ec93d2b279a6f4b4",
+    "canonical_url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+    "dedupe_key": "3bfd63804e02402b",
+    "title": "SubQ Savant 1.4 now available on AI Gateway",
+    "issue_date": "2026-12-04",
+    "cluster_id": "vercel_com_13c09f69",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c49b421a7ce68da9",
+    "canonical_url": "https://openai.com/business/customer-stories/godaddy",
+    "dedupe_key": "c35262f566a2ec3e",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_fcaacf93",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_117db0a2b211ff4e",
+    "canonical_url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+    "dedupe_key": "3bc139805ecf688b",
+    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+    "issue_date": "2026-12-04",
+    "cluster_id": "developer_nvidia_com_f3969100",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4de2a9ed9cfe5734",
+    "canonical_url": "https://openai.com/news/safety-alignment",
+    "dedupe_key": "97c979a8b9f49988",
+    "title": "Safety and Alignment",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_5f8a255f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5e61e4f77e258b5e",
+    "canonical_url": "https://openai.com/index/how-we-measure-alignment",
+    "dedupe_key": "4cf9ae03879b5b8f",
+    "title": "How we measure alignment Safety and Alignment Dec 3, 2026",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_75094510",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_32acd0cccaa8cfc4",
+    "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "dedupe_key": "8197808f49f60be4",
+    "title": "The demand for frontier intelligence Research Dec 2, 2026",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_0b6b6ab3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_faacfc5d9409a29b",
+    "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "dedupe_key": "22defe83990f8c50",
+    "title": "OpenAI and Salesforce expand their partnership Company Dec 2, 2026",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_48a3a6a6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_777138e53b829a23",
+    "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "dedupe_key": "65a082867fe7e53a",
+    "title": "Joint statement on transition to post-quantum cryptography Security Dec 2, 2026",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_eb44e91e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7b016a437801a41a",
+    "canonical_url": "https://openai.com/business/customer-stories/intuit",
+    "dedupe_key": "acd8c6e99d0fa88d",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_eabcb2c7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1ebecd1cbab69cd5",
+    "canonical_url": "https://openai.com/business/customer-stories/pillsbury",
+    "dedupe_key": "17666e27299d8845",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_32b903a6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5df917a01bed09d0",
+    "canonical_url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "dedupe_key": "abf319e5189ec31c",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "issue_date": "2026-12-04",
+    "cluster_id": "openai_com_520b54a0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f08f727500f13543",
+    "canonical_url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+    "dedupe_key": "b787728209527299",
+    "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+    "issue_date": "2026-12-04",
+    "cluster_id": "vercel_com_5faa21ef",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b8e0d65f57612e5c",
+    "canonical_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+    "dedupe_key": "e8c94bba95f51cba",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "issue_date": "2026-12-04",
+    "cluster_id": "blog_github_com_ae197ebd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_18f85cb8594446f3",
+    "canonical_url": "https://www.llamaindex.ai/blog/the-frontier-of-document-parsing",
+    "dedupe_key": "a1545c59e86dc4ed",
+    "title": "Dec 3, 2026 Engineering The Frontier of Document Parsing: General VLMs vs. Specialized Parsers Read",
+    "issue_date": "2026-12-04",
+    "cluster_id": "llamaindex_ai_40c9b933",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_baadcc91aa623c6e",
+    "canonical_url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+    "dedupe_key": "fc649d9d61b58346",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "issue_date": "2026-12-04",
+    "cluster_id": "deepmind_google_c1337431",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e9edeb42147f6ccb",
+    "canonical_url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+    "dedupe_key": "7e8d79b537a42d3a",
+    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "issue_date": "2026-12-04",
+    "cluster_id": "developer_nvidia_com_cbcafc85",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0d708117feae0632",
+    "canonical_url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+    "dedupe_key": "0150eb8e49c53ac6",
+    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+    "issue_date": "2026-12-04",
+    "cluster_id": "developer_nvidia_com_ca704f24",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cb38f77167b07849",
+    "canonical_url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b",
+    "dedupe_key": "293eeb9de8d1570f",
+    "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+    "issue_date": "2026-12-04",
+    "cluster_id": "developer_nvidia_com_e5a0884b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_05b213ee4da5e2ce",
+    "canonical_url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+    "dedupe_key": "6cfd10c76d0e92c8",
+    "title": "Vercel CDN adds cache bypass rules for frameworks",
+    "issue_date": "2026-12-04",
+    "cluster_id": "vercel_com_30a73fa5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
