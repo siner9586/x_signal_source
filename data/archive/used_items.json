@@ -34216,5 +34216,215 @@
     "cluster_id": "vercel_com_a6dbfebe",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_022fbea290b50f63",
+    "canonical_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+    "dedupe_key": "4aca2874798dc455",
+    "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+    "issue_date": "2026-12-06",
+    "cluster_id": "vercel_com_9a3578e2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_99fc0f378d9b4ee2",
+    "canonical_url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+    "dedupe_key": "d8fd31f547a1a0b6",
+    "title": "Amazon Ergo 1.0 is now available in Token Pass",
+    "issue_date": "2026-12-06",
+    "cluster_id": "vercel_com_863eb339",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_29aae95d73294db6",
+    "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "dedupe_key": "898905f3833b9580",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
+    "issue_date": "2026-12-06",
+    "cluster_id": "openai_com_23ce10d8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3296c81216fcb33c",
+    "canonical_url": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+    "dedupe_key": "05e6944997399b25",
+    "title": "Qwen4-35B-A3B now available on AI Gateway",
+    "issue_date": "2026-12-06",
+    "cluster_id": "vercel_com_37ee173b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_77811c64544aee97",
+    "canonical_url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+    "dedupe_key": "53f3db4b9942812f",
+    "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+    "issue_date": "2026-12-06",
+    "cluster_id": "vercel_com_070d07df",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_34c12c2302cb5821",
+    "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "dedupe_key": "48bb9704c2cb93c4",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_4a354403",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3a416220f19bc6d4",
+    "canonical_url": "https://elevenlabs.io/blog/ai-in-fintech",
+    "dedupe_key": "6ba1575a7d23299c",
+    "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+    "issue_date": "2026-12-06",
+    "cluster_id": "elevenlabs_io_e0347330",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_464bdabfc871c6bc",
+    "canonical_url": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+    "dedupe_key": "6a23d1e653b39e01",
+    "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector",
+    "issue_date": "2026-12-06",
+    "cluster_id": "elevenlabs_io_a3490f47",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9510b20f604c9cdb",
+    "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "dedupe_key": "83713c686cfbd0a7",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "issue_date": "2026-12-06",
+    "cluster_id": "anthropic_com_e796129f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a9c3146f3424d51c",
+    "canonical_url": "https://mistral.ai/news/glm-5-4",
+    "dedupe_key": "7c287639cc347603",
+    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "issue_date": "2026-12-06",
+    "cluster_id": "mistral_ai_ac463fcb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_61359df28c28ea08",
+    "canonical_url": "https://huggingface.co/blog/qwen4",
+    "dedupe_key": "960a21699e7a967f",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_d210c83a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_970d2431c9125d21",
+    "canonical_url": "https://huggingface.co/blog/allenai/molmo3",
+    "dedupe_key": "68e1ba9f71dbc482",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_94fb7c6c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3750de9af44be1c2",
+    "canonical_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "dedupe_key": "b78bd5030cd87dfd",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_e5764178",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_883610fd246e8ca2",
+    "canonical_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "dedupe_key": "b501f6de8707294e",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_c1bf49df",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_42466743d16d7af5",
+    "canonical_url": "https://huggingface.co/blog/voice-code-bench",
+    "dedupe_key": "bb2032bd1fef30cb",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_e4829471",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2c95e8b6cf216a6c",
+    "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "dedupe_key": "f5a2e8b50d87e68b",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_41163ef0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_96ac83dc6de7eba4",
+    "canonical_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "dedupe_key": "474827104ecf0743",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "issue_date": "2026-12-06",
+    "cluster_id": "huggingface_co_5b269639",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e0d0c651f056ceb4",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "dedupe_key": "9b4c32c03aca91f0",
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "issue_date": "2026-12-06",
+    "cluster_id": "lennysnewsletter_com_afc1d31e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_08ae119f3491d2d6",
+    "canonical_url": "https://elevenlabs.io/blog/nothing-ear-note",
+    "dedupe_key": "dc0b91352b5e6033",
+    "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+    "issue_date": "2026-12-06",
+    "cluster_id": "elevenlabs_io_4547995a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d85d32caa7e40701",
+    "canonical_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+    "dedupe_key": "c4f919e64667f908",
+    "title": "Rethinking governance for AI at scale",
+    "issue_date": "2026-12-06",
+    "cluster_id": "technologyreview_com_c16c7c1d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_22c9bf8d06319a0d",
+    "canonical_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+    "dedupe_key": "0e196bd541581da3",
+    "title": "Building for two complementary modes of AI work",
+    "issue_date": "2026-12-06",
+    "cluster_id": "technologyreview_com_119d29af",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

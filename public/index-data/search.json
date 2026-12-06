@@ -1,8 +1,36 @@
 [
   {
-    "title": "Expanding AI access for California’s public servants",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+    "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+    "summary": "Tinsel Alpha is now available on AI Gateway as a stealth preview, free to use during the stealth period. It is a small and capable model built for scalable coding and agent workflows, focused on repeated coding subtasks and tool calling. For multi-model workflows, use a larger reasoning model to plan and handle complex work while Tinsel Alpha takes on focused edits, tool calls, and checks. Alongside coding and agent tasks, it also supports document summarization and extractio",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-06",
+    "score": 71
+  },
+  {
+    "title": "Amazon Ergo 1.0 is now available in Token Pass",
+    "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+    "summary": "Amazon Ergo 1.0 is a featured model in Vercel Token Pass . Use Amazon’s open-weight model for agentic coding with a 1M-token context window and tool calling, with Zero Data Retention. Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit to use in any coding agent or app connected to AI Gateway , including fx , Claude Code, Codex, Cline, and OpenCode, as well as apps you build with the AI SDK. Usage draws down cre",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-06",
+    "score": 69
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary": "OpenAI News | OpenAI · Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
     "tags": [
       "ai_models",
       "official",
@@ -11,56 +39,13 @@
     ],
     "author": "OpenAI",
     "source": "openai.com",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "score": 67
   },
   {
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-05",
-    "score": 67
-  },
-  {
-    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
-    "summary": "NVIDIA Technical Blog · How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-    "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
-    ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-05",
-    "score": 66
-  },
-  {
-    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
-    "summary": "NVIDIA Technical Blog · Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-    "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
-    ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-05",
-    "score": 66
-  },
-  {
-    "title": "Vercel CLI supports OIDC token exchange",
-    "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
-    "summary": "You can now exchange OIDC tokens from trusted workloads, including GitHub workflows , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs). Your team's OIDC policies control what these tokens can do, not a specific team member or their role, and each token grants only what its policy allows. We recommend migrating CI/CD workflows from PATs to OIDC. Some CLI",
+    "title": "Qwen4-35B-A3B now available on AI Gateway",
+    "url": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+    "summary": "Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The model takes text, image, and video input with a 1M-token context window. Its hybrid of linear and sparse attention keeps long inputs fast to process and their cache small, which suit",
     "tags": [
       "sdk",
       "ai_infra",
@@ -68,13 +53,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 66
+    "date": "2026-12-06",
+    "score": 63
   },
   {
-    "title": "Vercel MCP can now run AI Gateway models",
-    "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
-    "summary": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output format options. generate_ai_gateway_decision asks a decision model typed questions about one input and returns choices, scores, and boolean probabilities, for classification, r",
+    "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+    "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+    "summary": "Vercel MCP now supports Claude auto-connect via Claude-issued Enterprise-managed Authentication (EMA). Previously, Claude users were required to sign in and authenticate Vercel individually. Now an admin can connect Vercel once for an entire Claude organization, giving eligible members access to Vercel MCP automatically. How it works Once added, confirmed Vercel team members whose primary or verified secondary email matches their Claude account are connected to Vercel MCP aut",
     "tags": [
       "sdk",
       "ai_infra",
@@ -82,27 +67,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 66
+    "date": "2026-12-06",
+    "score": 63
   },
   {
-    "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
-    "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
-    "summary": "Fish Audio's S3 Pro text-to-speech model and Transcribe 2 Pro speech-to-text model are now available on AI Gateway. Both models are free through December 31. S3 Pro is Fish Audio's text-to-speech model for voice agents, with lower latency and more natural, accurate speech than its S2 models. It works with the same Fish Audio voices as earlier models. Text is measured in UTF-8 bytes, so characters outside ASCII, such as Japanese or accented letters, count as more than one char",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 66
-  },
-  {
-    "title": "Evaluating agents entirely on the Hub",
-    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "summary": "Evaluating agents entirely on the Hub 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "summary": "Ash: a leading Physical AI model built for the edge 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
       "open_source",
       "papers",
@@ -110,79 +81,66 @@
     ],
     "author": "Hugging Face",
     "source": "huggingface.co",
-    "date": "2026-12-05",
-    "score": 65
+    "date": "2026-12-06",
+    "score": 63
   },
   {
-    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
-    "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
-    "summary": "LangChain introduces Goals in LangSmith Engine. Users describe what they want to achieve in natural language, and Engine uses that objective to decide where to investigate and which improvements to pursue. Learn more.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-05",
-    "score": 65
-  },
-  {
-    "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
-    "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
-    "summary": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+    "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+    "url": "https://elevenlabs.io/blog/ai-in-fintech",
+    "summary": "Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents handle compliance on every call.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-05",
-    "score": 64
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "The agentic contact center",
-    "url": "https://elevenlabs.io/blog/agentic-contact-center-report",
-    "summary": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
+    "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector",
+    "url": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+    "summary": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-05",
-    "score": 64
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "NerdWallet now reaches new insurance leads in under a minute with ElevenAgents",
-    "url": "https://elevenlabs.io/blog/nerdwallet",
-    "summary": "NerdWallet's AI agent on ElevenAgents calls insurance shoppers within a minute of a quote request and hands qualified leads to licensed agents.",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "summary": "Newsroom \\ Anthropic · Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "tags": [
-      "voice_ai",
-      "audio"
+      "ai_models",
+      "safety",
+      "official"
     ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-05",
-    "score": 64
+    "author": "Anthropic",
+    "source": "anthropic.com",
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December 3, 2026 By Mistral",
-    "url": "https://mistral.ai/news/mistral-crash-dynamics",
-    "summary": "Latest news | Mistral · Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December 3, 2026 By Mistral",
+    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "url": "https://mistral.ai/news/glm-5-4",
+    "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
     "tags": [
       "open_model",
       "european_ai"
     ],
     "author": "Mistral AI",
     "source": "mistral.ai",
-    "date": "2026-12-05",
-    "score": 64
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "T-Decision-1: Open models for decisions in Russian and English t-tech • 4 days ago • 37",
-    "url": "https://huggingface.co/blog/t-tech/t-decision-1",
-    "summary": "Hugging Face – Blog · T-Decision-1: Open models for decisions in Russian and English t-tech • 4 days ago • 37",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
       "open_source",
       "papers",
@@ -190,91 +148,146 @@
     ],
     "author": "Hugging Face",
     "source": "huggingface.co",
-    "date": "2026-12-05",
-    "score": 64
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "Vercel Drives now supports named snapshots",
-    "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
-    "summary": "You can now create named snapshots of a Vercel Drive . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that point. Until now, a drive snapshot lasted only as long as the sandbox that mounted it. drive.snapshot() still works that way. With Vercel CLI 68.3.0 or later, run: Update @vercel/driv",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 63
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "Elastic build machines can now select a 14 vCPU machine",
-    "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
-    "summary": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types . Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to balance build performance and cost. No action is required. This size is automatically considered in your project's next Elastic decision. Build CPU-minute pricing is unchanged, s",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 63
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "Vercel Sandbox now supports Arm®",
-    "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
-    "summary": "Vercel Sandbox now supports arm64 in public beta in the iad1 region. You can use linux/arm64 container images without cross-building for amd64 , or run Arm-based binaries directly. Pass architecture: \"arm64\" when creating a sandbox. The default stays amd64 for compatibility. The universal , node , python , and ubuntu Vercel Managed Images now include arm64 builds. To use your own image, build it for linux/arm64 and push it to Vercel Container Registry . Update your Sandbox SD",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "summary": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 63
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "Vercel Connect adds Jira webhook events",
-    "url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
-    "summary": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days, but Connect uses your token to renew them automatically. To enable triggers from the CLI, pass your Jira site ID, JQL filter, and events in a file with --trigge",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "summary": "Voice Code Bench joins the Open ASR Leaderboard 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 63
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "Builds now initialize up to 14s faster",
-    "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
-    "summary": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 improving most at 14s faster. Two examples from real builds, measured before and after the change: A small Python backend: build initialization is now ~35% faster Th",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "summary": "Harness Engineering Through Configuration: What VAKRA Taught CUGA 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 63
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-06",
+    "score": 62
   },
   {
-    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
-    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-    "summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices: Domains hosted on Vercel already follow current TLS best practices using post-quantum cryptography by default C",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "summary": "State of Open Source on Hugging Face: Fall 2026 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-05",
-    "score": 63
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-06",
+    "score": 62
+  },
+  {
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "summary": "Community Wisdom 308",
+    "tags": [
+      "product",
+      "growth",
+      "startup"
+    ],
+    "author": "Lenny's Newsletter",
+    "source": "lennysnewsletter.com",
+    "date": "2026-12-06",
+    "score": 62
+  },
+  {
+    "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+    "url": "https://elevenlabs.io/blog/nothing-ear-note",
+    "summary": "Nothing's first AI hardware product, Ear (note), records conversations and uses ElevenLabs Scribe v3 to turn them into accurate transcripts.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-06",
+    "score": 61
+  },
+  {
+    "title": "Rethinking governance for AI at scale",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+    "tags": [
+      "ai",
+      "research",
+      "society"
+    ],
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-06",
+    "score": 61
+  },
+  {
+    "title": "Building for two complementary modes of AI work",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+    "tags": [
+      "ai",
+      "research",
+      "society"
+    ],
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-06",
+    "score": 61
   }
 ]
