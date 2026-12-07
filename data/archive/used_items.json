@@ -34426,5 +34426,205 @@
     "cluster_id": "technologyreview_com_119d29af",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2a6f12d6d32f0c73",
+    "canonical_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+    "dedupe_key": "72811ef17399b467",
+    "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 3 days ago • 45",
+    "issue_date": "2026-12-07",
+    "cluster_id": "huggingface_co_dd8ff21f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_88a87dd7449bfbc8",
+    "canonical_url": "https://www.cursor.com/changelog/multiplayer-slack",
+    "dedupe_key": "adcac1a1bf29a5e7",
+    "title": "Dec 7, 2026 Multiplayer Agents Everywhere you Work",
+    "issue_date": "2026-12-07",
+    "cluster_id": "cursor_com_142c01ca",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b49dd489fd8cacc8",
+    "canonical_url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "dedupe_key": "4b60f8dfdb080696",
+    "title": "The unreasonable effectiveness of ticketing systems for agents",
+    "issue_date": "2026-12-07",
+    "cluster_id": "langchain_com_f3c39e8c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7e3f83f1d14cd6fa",
+    "canonical_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "dedupe_key": "48fd4c166c1062ab",
+    "title": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+    "issue_date": "2026-12-07",
+    "cluster_id": "anthropic_com_7f203a3f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d7cc617112448075",
+    "canonical_url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+    "dedupe_key": "2578cb27502c8944",
+    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+    "issue_date": "2026-12-07",
+    "cluster_id": "lennysnewsletter_com_b1d91b1d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d69274c25b17394e",
+    "canonical_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+    "dedupe_key": "55dae74162870346",
+    "title": "Be brief. Be brilliant. Be gone.",
+    "issue_date": "2026-12-07",
+    "cluster_id": "lennysnewsletter_com_2db99ede",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_442d9558d8eb2846",
+    "canonical_url": "https://mistral.ai/news/content-authenticity",
+    "dedupe_key": "b93f25730fc8ad6c",
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "issue_date": "2026-12-07",
+    "cluster_id": "mistral_ai_301a9b06",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b5ec73395c47349d",
+    "canonical_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+    "dedupe_key": "148ce602d4693285",
+    "title": "Voxtral Transcribe 3: Under the hood.",
+    "issue_date": "2026-12-07",
+    "cluster_id": "mistral_ai_29690dc2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4c9209732c0455d9",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=250&amp%3Bshow=50",
+    "dedupe_key": "817d2d1e3da33960",
+    "title": "Thu, 3 Dec 2026",
+    "issue_date": "2026-12-07",
+    "cluster_id": "arxiv_org_5cd0d7ef",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2270f5fb703898b1",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=500&amp%3Bshow=50",
+    "dedupe_key": "3901cee6b381a475",
+    "title": "Wed, 2 Dec 2026",
+    "issue_date": "2026-12-07",
+    "cluster_id": "arxiv_org_e377403c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_887d71e80214cd38",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=850&amp%3Bshow=50",
+    "dedupe_key": "9ca4a453303fdbbe",
+    "title": "Tue, 1 Dec 2026",
+    "issue_date": "2026-12-07",
+    "cluster_id": "arxiv_org_4db48fa0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8c06fc93979469c9",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=1450&amp%3Bshow=50",
+    "dedupe_key": "1fd6b30043068be9",
+    "title": "Mon, 30 Nov 2026",
+    "issue_date": "2026-12-07",
+    "cluster_id": "arxiv_org_34e3b620",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_229a9127c457703b",
+    "canonical_url": "https://elevenlabs.io/blog/introducing-audio-effects",
+    "dedupe_key": "e26ca8c75934aba4",
+    "title": "Introducing Audio Effects in ElevenCreative",
+    "issue_date": "2026-12-07",
+    "cluster_id": "elevenlabs_io_1282ff20",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_13d2e186c1702b0a",
+    "canonical_url": "https://elevenlabs.io/blog/image-video-api",
+    "dedupe_key": "a5378f0ce0e0de8e",
+    "title": "Get more from the image and video API by running full content pipelines",
+    "issue_date": "2026-12-07",
+    "cluster_id": "elevenlabs_io_f8fa7486",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_77d70ed341ed2a68",
+    "canonical_url": "https://elevenlabs.io/blog/ai-sentiment-analysis",
+    "dedupe_key": "407b357b38bf5d1a",
+    "title": "What is AI sentiment analysis? How it works, types, and use cases",
+    "issue_date": "2026-12-07",
+    "cluster_id": "elevenlabs_io_fd3b3fd0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9b39c04479ac541d",
+    "canonical_url": "https://elevenlabs.io/blog/what-is-a-grapheme",
+    "dedupe_key": "77430ca1eb483a93",
+    "title": "What is a grapheme? Definition, examples, and how they work",
+    "issue_date": "2026-12-07",
+    "cluster_id": "elevenlabs_io_667907a1",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1eb2022222b5eb3f",
+    "canonical_url": "https://stratechery.com/2026/agent-questions",
+    "dedupe_key": "7fb5b49ac415b0e8",
+    "title": "2026.49: Agent Questions",
+    "issue_date": "2026-12-07",
+    "cluster_id": "stratechery_com_e1c54e88",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6a6e9645eecf20db",
+    "canonical_url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents",
+    "dedupe_key": "ae741073b35f2539",
+    "title": "AWS re:Invent, Structural Security, Ergo",
+    "issue_date": "2026-12-07",
+    "cluster_id": "stratechery_com_adea9f13",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_96c715b6a82e1e82",
+    "canonical_url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns",
+    "dedupe_key": "45b58585689a30b0",
+    "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+    "issue_date": "2026-12-07",
+    "cluster_id": "stratechery_com_c440dc85",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_534842e26aae63ed",
+    "canonical_url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future",
+    "dedupe_key": "84d296ebf81a9964",
+    "title": "An Interview With AWS CEO Matt Garman About AWS&#8217;s Past and Future",
+    "issue_date": "2026-12-07",
+    "cluster_id": "stratechery_com_944b5060",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
