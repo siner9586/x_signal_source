@@ -34626,5 +34626,165 @@
     "cluster_id": "stratechery_com_944b5060",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_af07a079845015c6",
+    "canonical_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+    "dedupe_key": "5887a1e5990668f6",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "issue_date": "2026-12-08",
+    "cluster_id": "blog_github_com_4278e6de",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_66bd979c15af98d7",
+    "canonical_url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse",
+    "dedupe_key": "c9974b9c9654fd7d",
+    "title": "Dec 7, 2026 Engineering Evaluation: How Good is a Parse? Read",
+    "issue_date": "2026-12-08",
+    "cluster_id": "llamaindex_ai_c0384395",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2f0a46ff953ba097",
+    "canonical_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+    "dedupe_key": "66aa8b3bd105bb98",
+    "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+    "issue_date": "2026-12-08",
+    "cluster_id": "vercel_com_686c8cf3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_98ba3fc00b290b60",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+    "dedupe_key": "7c48d830c88ebef6",
+    "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+    "issue_date": "2026-12-08",
+    "cluster_id": "lennysnewsletter_com_0df83245",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_49824412c333a650",
+    "canonical_url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+    "dedupe_key": "2a95ef2c1ba959b1",
+    "title": "Workflow SDK adds durable rate limits",
+    "issue_date": "2026-12-08",
+    "cluster_id": "vercel_com_da436297",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0341d4e4eca8ae8c",
+    "canonical_url": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+    "dedupe_key": "784744f2bd12e9d1",
+    "title": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+    "issue_date": "2026-12-08",
+    "cluster_id": "vercel_com_967aef6c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8fa0d55e9d399697",
+    "canonical_url": "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
+    "dedupe_key": "5d1c97e008ebf540",
+    "title": "Monitor MCP servers in Vercel Observability",
+    "issue_date": "2026-12-08",
+    "cluster_id": "vercel_com_caa3b423",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5ba20f48fcbe3ec0",
+    "canonical_url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "dedupe_key": "24d50560fa214516",
+    "title": "Harness Adapters for All, Now!",
+    "issue_date": "2026-12-08",
+    "cluster_id": "huggingface_co_c652d712",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_edc8f74d677f74ea",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+    "dedupe_key": "b1ebf489429f02b1",
+    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+    "issue_date": "2026-12-08",
+    "cluster_id": "lennysnewsletter_com_7a4a51b3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_68a13e69fe8c021c",
+    "canonical_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+    "dedupe_key": "ee511f5ac28207de",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "issue_date": "2026-12-08",
+    "cluster_id": "technologyreview_com_0a8fa232",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_035596eaa435f8fe",
+    "canonical_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+    "dedupe_key": "3023dda2e8a0f1a5",
+    "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+    "issue_date": "2026-12-08",
+    "cluster_id": "technologyreview_com_f8550e2e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2bb230a88b3b2296",
+    "canonical_url": "https://elevenlabs.io/blog/whats-new-in-flows",
+    "dedupe_key": "2307fac38cb2a36e",
+    "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
+    "issue_date": "2026-12-08",
+    "cluster_id": "elevenlabs_io_b56bab89",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6ce9dfb0dd6cf140",
+    "canonical_url": "https://arxiv.org/list/cs.CL/recent?skip=50&amp%3Bshow=50",
+    "dedupe_key": "31853f192d1471c8",
+    "title": "Fri, 4 Dec 2026",
+    "issue_date": "2026-12-08",
+    "cluster_id": "arxiv_org_fc26a681",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_45e38ee4adc7689c",
+    "canonical_url": "https://arxiv.org/abs/2611.26216",
+    "dedupe_key": "d2237fc1182732d8",
+    "title": "arXiv:2611.26216",
+    "issue_date": "2026-12-08",
+    "cluster_id": "arxiv_org_ca1f891c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a6180eb7f47dc515",
+    "canonical_url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization",
+    "dedupe_key": "778dbb631acf9630",
+    "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+    "issue_date": "2026-12-08",
+    "cluster_id": "stratechery_com_7b38f3da",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_33cecec768a0bd96",
+    "canonical_url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption",
+    "dedupe_key": "8d6058192806c674",
+    "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+    "issue_date": "2026-12-08",
+    "cluster_id": "stratechery_com_0385ef8c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
