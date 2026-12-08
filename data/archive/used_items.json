@@ -34786,5 +34786,155 @@
     "cluster_id": "stratechery_com_0385ef8c",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e90c80d6a39b9e1a",
+    "canonical_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "dedupe_key": "a7f0c4f38203a90f",
+    "title": "Muse Ember 1.1 now available on AI Gateway for free",
+    "issue_date": "2026-12-09",
+    "cluster_id": "vercel_com_01f37ad7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_bcdbe535876307fd",
+    "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
+    "dedupe_key": "c3a711615a391516",
+    "title": "Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
+    "issue_date": "2026-12-09",
+    "cluster_id": "openai_com_3ee93261",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_af9137bd6d74b4f2",
+    "canonical_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "dedupe_key": "ce8503fa6d684960",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "issue_date": "2026-12-09",
+    "cluster_id": "deepmind_google_3f3a7086",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c229c4ffd32c6c7b",
+    "canonical_url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap",
+    "dedupe_key": "1786045ad64b841a",
+    "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+    "issue_date": "2026-12-09",
+    "cluster_id": "developer_nvidia_com_3a4da6a8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8c0e0a60a79a8352",
+    "canonical_url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency",
+    "dedupe_key": "ab1a3f40c64c8a0e",
+    "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "issue_date": "2026-12-09",
+    "cluster_id": "developer_nvidia_com_9d4d3c09",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c73a88cff8144d33",
+    "canonical_url": "https://www.langchain.com/blog/building-persistent-agents",
+    "dedupe_key": "6b5d0455291fa76e",
+    "title": "Building Persistent Agents",
+    "issue_date": "2026-12-09",
+    "cluster_id": "langchain_com_51cfe695",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_25af4d9c739cb13b",
+    "canonical_url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+    "dedupe_key": "ede9101de817a3ca",
+    "title": "2027 YC Application and Demo Day Dates",
+    "issue_date": "2026-12-09",
+    "cluster_id": "ycombinator_com_26b70f7d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e95572b3becab1fc",
+    "canonical_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+    "dedupe_key": "559c90dac9ce7a2f",
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "issue_date": "2026-12-09",
+    "cluster_id": "technologyreview_com_472b7a84",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3e8a65a19bf6295d",
+    "canonical_url": "https://elevenlabs.io/blog/memory-and-routines",
+    "dedupe_key": "6f8cb7407e248157",
+    "title": "Introducing Memory and Routines in ElevenAgents",
+    "issue_date": "2026-12-09",
+    "cluster_id": "elevenlabs_io_9f7e4e71",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e64247c898425b44",
+    "canonical_url": "https://elevenlabs.io/blog/ai-in-payments",
+    "dedupe_key": "98e6405c3b9db4a4",
+    "title": "AI in payments: How voice agents support the merchant lifecycle",
+    "issue_date": "2026-12-09",
+    "cluster_id": "elevenlabs_io_83a1491a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5cd46e368af3d68d",
+    "canonical_url": "https://huggingface.co/blog/ssh-post-quantum",
+    "dedupe_key": "be72fdfe4efb32c2",
+    "title": "Post-quantum SSH on the Hub",
+    "issue_date": "2026-12-09",
+    "cluster_id": "huggingface_co_e35b0f39",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a5b76478e743c40b",
+    "canonical_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "dedupe_key": "78cdb9fc4d32fded",
+    "title": "The management training you never got",
+    "issue_date": "2026-12-09",
+    "cluster_id": "lennysnewsletter_com_b77e9f6a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4bfcef8334106b4e",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=550&amp%3Bshow=50",
+    "dedupe_key": "6f6c96f839772c45",
+    "title": "Mon, 7 Dec 2026",
+    "issue_date": "2026-12-09",
+    "cluster_id": "arxiv_org_25c1e4fd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7d2ac79add8d0a22",
+    "canonical_url": "https://elevenlabs.io/blog/ryanair",
+    "dedupe_key": "4bb12cbc523490d8",
+    "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
+    "issue_date": "2026-12-09",
+    "cluster_id": "elevenlabs_io_53d717e9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1ad115ed6675c547",
+    "canonical_url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd",
+    "dedupe_key": "74103a980b46cdac",
+    "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+    "issue_date": "2026-12-09",
+    "cluster_id": "stratechery_com_5f48320a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

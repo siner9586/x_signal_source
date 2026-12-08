@@ -1,105 +1,148 @@
 [
   {
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+    "title": "Muse Ember 1.1 now available on AI Gateway for free",
+    "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "summary": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents run throughout a session. Muse Ember 1.1 handles repeated coding subtasks and sequential tool calling , including CI triage, reading files, making targeted edits, running tests, and ",
     "tags": [
-      "ai_coding",
-      "developer_tools"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "GitHub Copilot",
-    "source": "blog.github.com",
-    "date": "2026-12-08",
-    "score": 72
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-09",
+    "score": 69
   },
   {
-    "title": "Dec 7, 2026 Engineering Evaluation: How Good is a Parse? Read",
-    "url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse",
-    "summary": "Blog – LlamaIndex · Dec 7, 2026 Engineering Evaluation: How Good is a Parse? Read",
+    "title": "Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "summary": "OpenAI News | OpenAI · Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
     "tags": [
-      "rag",
-      "agents",
-      "framework"
+      "ai_models",
+      "official",
+      "research",
+      "developer"
     ],
-    "author": "LlamaIndex",
-    "source": "llamaindex.ai",
-    "date": "2026-12-08",
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-09",
     "score": 67
   },
   {
-    "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
-    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
-    "summary": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox. Stream a Sandbox desktop to your browser Install the Sandbox CLI 4.12.0 or later and sign",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "summary": "Nano Banana 3 brings precise creative control to your images 是 Google DeepMind 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "research",
+      "multimodal",
+      "science",
+      "official"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-08",
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-09",
     "score": 66
   },
   {
-    "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-    "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-    "summary": "Watch now (41 mins) | &#127897;&#65039; Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+    "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+    "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap",
+    "summary": "NVIDIA Technical Blog · Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
     "tags": [
-      "product",
-      "growth",
-      "startup"
+      "gpu",
+      "inference",
+      "ai_infra"
     ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-08",
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-09",
+    "score": 66
+  },
+  {
+    "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency",
+    "summary": "NVIDIA Technical Blog · Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-09",
+    "score": 66
+  },
+  {
+    "title": "Building Persistent Agents",
+    "url": "https://www.langchain.com/blog/building-persistent-agents",
+    "summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-09",
     "score": 64
   },
   {
-    "title": "Workflow SDK adds durable rate limits",
-    "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
-    "summary": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The most common use case is keeping your calls to an API under that API's own rate limit. Call experimental_rateLimit() in a workflow before the step that makes the c",
+    "title": "2027 YC Application and Demo Day Dates",
+    "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+    "summary": "We’re excited to share our 2027 dates so founders, investors, and our broader community can plan ahead.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "startup",
+      "product",
+      "founder"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-08",
+    "author": "Y Combinator",
+    "source": "ycombinator.com",
+    "date": "2026-12-09",
+    "score": 64
+  },
+  {
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+    "tags": [
+      "ai",
+      "research",
+      "society"
+    ],
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-09",
     "score": 63
   },
   {
-    "title": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
-    "url": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
-    "summary": "Vercel Drains can now deliver all seven of its data types directly to Amazon S3 without an additional forwarder. Previously, only Audit Logs supported S3 as a destination. The seven data types are: Logs and Traces Web Analytics events and Speed Insights datapoints AI Gateway traces of model requests Connect events Audit Logs The setup is keyless: Vercel sends data to your S3 bucket by assuming a scoped IAM role through AWS STS, so you keep ownership of the bucket, grant write",
+    "title": "Introducing Memory and Routines in ElevenAgents",
+    "url": "https://elevenlabs.io/blog/memory-and-routines",
+    "summary": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-08",
-    "score": 63
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-09",
+    "score": 62
   },
   {
-    "title": "Monitor MCP servers in Vercel Observability",
-    "url": "https://vercel.com/changelog/monitor-mcp-servers-in-vercel-observability",
-    "summary": "You can now monitor Model Context Protocol (MCP) servers in Vercel Observability . This is available in public beta on Hobby, Pro, and Enterprise plans. Previously, traffic to an MCP route such as /mcp appeared only as standard HTTP requests, where a response can return HTTP 200 even when a tool call fails. The new MCP tab in project Observability tracks tool call volume, failure reasons, P50/P75/P95 latency, and client usage, with links from every chart and table row to the ",
+    "title": "AI in payments: How voice agents support the merchant lifecycle",
+    "url": "https://elevenlabs.io/blog/ai-in-payments",
+    "summary": "Learn how AI in payments works, from voice agents that take card payments and handle disputes to outbound calls that win back quiet merchants.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-08",
-    "score": 63
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-09",
+    "score": 62
   },
   {
-    "title": "Harness Adapters for All, Now!",
-    "url": "https://huggingface.co/blog/harness-adapters-for-all",
-    "summary": "Harness Adapters for All, Now! 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "summary": "Post-quantum SSH on the Hub 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
       "open_source",
       "papers",
@@ -107,13 +150,13 @@
     ],
     "author": "Hugging Face",
     "source": "huggingface.co",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "score": 62
   },
   {
-    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-    "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+    "title": "The management training you never got",
+    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
     "tags": [
       "product",
       "growth",
@@ -121,82 +164,40 @@
     ],
     "author": "Lenny's Newsletter",
     "source": "lennysnewsletter.com",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "score": 62
   },
   {
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+    "title": "Mon, 7 Dec 2026",
+    "url": "https://arxiv.org/list/cs.AI/recent?skip=550&amp%3Bshow=50",
+    "summary": "Artificial Intelligence · Mon, 7 Dec 2026",
     "tags": [
+      "paper",
       "ai",
-      "research",
-      "society"
+      "arxiv"
     ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-08",
-    "score": 61
+    "author": "arXiv CS AI",
+    "source": "arxiv.org",
+    "date": "2026-12-09",
+    "score": 60
   },
   {
-    "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
-    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
-    "tags": [
-      "ai",
-      "research",
-      "society"
-    ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-08",
-    "score": 61
-  },
-  {
-    "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
-    "url": "https://elevenlabs.io/blog/whats-new-in-flows",
-    "summary": "What's new in Flows December 2026 update.",
+    "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
+    "url": "https://elevenlabs.io/blog/ryanair",
+    "summary": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "score": 59
   },
   {
-    "title": "Fri, 4 Dec 2026",
-    "url": "https://arxiv.org/list/cs.CL/recent?skip=50&amp%3Bshow=50",
-    "summary": "Computation and Language · Fri, 4 Dec 2026",
-    "tags": [
-      "paper",
-      "nlp",
-      "arxiv"
-    ],
-    "author": "arXiv CS CL",
-    "source": "arxiv.org",
-    "date": "2026-12-08",
-    "score": 59
-  },
-  {
-    "title": "arXiv:2611.26216",
-    "url": "https://arxiv.org/abs/2611.26216",
-    "summary": "Computation and Language · arXiv:2611.26216",
-    "tags": [
-      "paper",
-      "nlp",
-      "arxiv"
-    ],
-    "author": "arXiv CS CL",
-    "source": "arxiv.org",
-    "date": "2026-12-08",
-    "score": 59
-  },
-  {
-    "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-    "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization",
-    "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+    "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+    "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd",
+    "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
     "tags": [
       "strategy",
       "tech",
@@ -204,21 +205,7 @@
     ],
     "author": "Stratechery",
     "source": "stratechery.com",
-    "date": "2026-12-08",
-    "score": 58
-  },
-  {
-    "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
-    "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption",
-    "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-08",
-    "score": 58
+    "date": "2026-12-09",
+    "score": 56
   }
 ]
