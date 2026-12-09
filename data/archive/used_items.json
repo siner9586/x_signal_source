@@ -34936,5 +34936,225 @@
     "cluster_id": "stratechery_com_5f48320a",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_15d94e11ca441211",
+    "canonical_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+    "dedupe_key": "9978335cc89c3f43",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "issue_date": "2026-12-10",
+    "cluster_id": "blog_github_com_39fad991",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_63720e29e78a1325",
+    "canonical_url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+    "dedupe_key": "8953d2c0dda428b7",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "issue_date": "2026-12-10",
+    "cluster_id": "developer_nvidia_com_467a9644",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_57a882df043b6949",
+    "canonical_url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+    "dedupe_key": "3652c95a0ab37eee",
+    "title": "Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+    "issue_date": "2026-12-10",
+    "cluster_id": "llamaindex_ai_c80402f2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_02ba2a9da5e81558",
+    "canonical_url": "https://elevenlabs.io/blog/elevenai",
+    "dedupe_key": "88d8387417065048",
+    "title": "Introducing ElevenAI: Building for the hybrid workforce",
+    "issue_date": "2026-12-10",
+    "cluster_id": "elevenlabs_io_059762f4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_61033943e593d649",
+    "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "dedupe_key": "918a4a88e25d389c",
+    "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+    "issue_date": "2026-12-10",
+    "cluster_id": "openai_com_d324277d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_890da39d62d0b6e1",
+    "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "dedupe_key": "9e5942acc1332dd7",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+    "issue_date": "2026-12-10",
+    "cluster_id": "openai_com_b982c43c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9deb772c63f61f9e",
+    "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+    "dedupe_key": "d7207beae1179e07",
+    "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+    "issue_date": "2026-12-10",
+    "cluster_id": "openai_com_f4da0c8f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_256bacd96a05b2fb",
+    "canonical_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "dedupe_key": "6c8be524aaf57d74",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "issue_date": "2026-12-10",
+    "cluster_id": "openai_com_7a7a8109",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1ffa4bb875eaa616",
+    "canonical_url": "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+    "dedupe_key": "f6f5f6a0e7be9174",
+    "title": "Creative coding from algoraves to quantum computing",
+    "issue_date": "2026-12-10",
+    "cluster_id": "github_blog_63938208",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c1492e2ebff81dee",
+    "canonical_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+    "dedupe_key": "5d04fa1eb3e0f2b6",
+    "title": "Secure your repository in two minutes with gh secure",
+    "issue_date": "2026-12-10",
+    "cluster_id": "blog_github_com_3ff1f654",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_74e84a38b3c21fb1",
+    "canonical_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+    "dedupe_key": "4aadb68cbbbc7380",
+    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+    "issue_date": "2026-12-10",
+    "cluster_id": "developer_nvidia_com_b6041f26",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_214a62b53e8b4194",
+    "canonical_url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+    "dedupe_key": "c38cc6f18aabc220",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "issue_date": "2026-12-10",
+    "cluster_id": "developer_nvidia_com_0ac63871",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0524e7a0f2f78b08",
+    "canonical_url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+    "dedupe_key": "a2f3718723a2228e",
+    "title": "Vercel Board now supports MCP Events",
+    "issue_date": "2026-12-10",
+    "cluster_id": "vercel_com_3cbbeb0e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2f69b73a5faa2aaf",
+    "canonical_url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+    "dedupe_key": "18982191f1ce624b",
+    "title": "Giving new grads tokens to build the future",
+    "issue_date": "2026-12-10",
+    "cluster_id": "vercel_com_af8b3cdc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4a7850234e5ecd76",
+    "canonical_url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+    "dedupe_key": "eb66d6d1cff59ad9",
+    "title": "Knowmad Institut brings audio to open science research",
+    "issue_date": "2026-12-10",
+    "cluster_id": "elevenlabs_io_871bf706",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c76a8f73fe8c5ae5",
+    "canonical_url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+    "dedupe_key": "d2fa4e2bbad04400",
+    "title": "The State of Production AI in 2026",
+    "issue_date": "2026-12-10",
+    "cluster_id": "vercel_com_dd35aa34",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_943b1915c6d40409",
+    "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "dedupe_key": "ade9ceb9419b59af",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "issue_date": "2026-12-10",
+    "cluster_id": "huggingface_co_8f5f0893",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_300f6840acc3d5a6",
+    "canonical_url": "https://huggingface.co/blog/recall-eval",
+    "dedupe_key": "7b0bfc6e5e532764",
+    "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+    "issue_date": "2026-12-10",
+    "cluster_id": "huggingface_co_0dcfc4c3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_58fb48c6ad3c6af6",
+    "canonical_url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+    "dedupe_key": "a1c26c236aadfa79",
+    "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+    "issue_date": "2026-12-10",
+    "cluster_id": "langchain_com_d6b1972d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c0c8fac5fb7d3fa4",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+    "dedupe_key": "85220a08933d5dc6",
+    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+    "issue_date": "2026-12-10",
+    "cluster_id": "lennysnewsletter_com_9bd5eec4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b757d9f90b3f1794",
+    "canonical_url": "https://www.langchain.com/blog/langsmith-managed-agents",
+    "dedupe_key": "bf692f9ba32461a4",
+    "title": "Build persistent agents with LangSmith Managed Agents",
+    "issue_date": "2026-12-10",
+    "cluster_id": "langchain_com_4741db9f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_39025072128056bd",
+    "canonical_url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+    "dedupe_key": "691129a4fe884145",
+    "title": "Create custom monitors for Speed Insights and Web Analytics",
+    "issue_date": "2026-12-10",
+    "cluster_id": "vercel_com_3f5bc6c6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

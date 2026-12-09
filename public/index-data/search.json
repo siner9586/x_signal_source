@@ -1,22 +1,62 @@
 [
   {
-    "title": "Muse Ember 1.1 now available on AI Gateway for free",
-    "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-    "summary": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents run throughout a session. Muse Ember 1.1 handles repeated coding subtasks and sequential tool calling , including CI triage, reading files, making targeted edits, running tests, and ",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+    "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "ai_coding",
+      "developer_tools"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-09",
-    "score": 69
+    "author": "GitHub Copilot",
+    "source": "blog.github.com",
+    "date": "2026-12-10",
+    "score": 73
   },
   {
-    "title": "Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "summary": "OpenAI News | OpenAI · Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+    "summary": "NVIDIA Technical Blog · Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-10",
+    "score": 72
+  },
+  {
+    "title": "Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+    "url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+    "summary": "Blog – LlamaIndex · Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+    "tags": [
+      "rag",
+      "agents",
+      "framework"
+    ],
+    "author": "LlamaIndex",
+    "source": "llamaindex.ai",
+    "date": "2026-12-10",
+    "score": 68
+  },
+  {
+    "title": "Introducing ElevenAI: Building for the hybrid workforce",
+    "url": "https://elevenlabs.io/blog/elevenai",
+    "summary": "ElevenLabs Blog - Company, Research & Product Updates · Introducing ElevenAI: Building for the hybrid workforce",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-10",
+    "score": 67
+  },
+  {
+    "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "summary": "OpenAI News | OpenAI · Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
     "tags": [
       "ai_models",
       "official",
@@ -25,28 +65,84 @@
     ],
     "author": "OpenAI",
     "source": "openai.com",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "score": 67
   },
   {
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-    "summary": "Nano Banana 3 brings precise creative control to your images 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "summary": "OpenAI News | OpenAI · How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
     "tags": [
+      "ai_models",
+      "official",
       "research",
-      "multimodal",
-      "science",
-      "official"
+      "developer"
     ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-09",
-    "score": 66
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-10",
+    "score": 67
   },
   {
-    "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
-    "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap",
-    "summary": "NVIDIA Technical Blog · Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+    "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "summary": "OpenAI News | OpenAI · Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-10",
+    "score": 67
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-10",
+    "score": 67
+  },
+  {
+    "title": "Creative coding from algoraves to quantum computing",
+    "url": "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+    "summary": "Home - The GitHub Blog · Creative coding from algoraves to quantum computing",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "GitHub Copilot",
+    "source": "github.blog",
+    "date": "2026-12-10",
+    "score": 67
+  },
+  {
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+    "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "GitHub Copilot",
+    "source": "blog.github.com",
+    "date": "2026-12-10",
+    "score": 67
+  },
+  {
+    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+    "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+    "summary": "NVIDIA Technical Blog · Solve NCCL Communication Issues Faster with Runtime Diagnostics",
     "tags": [
       "gpu",
       "inference",
@@ -54,13 +150,13 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "score": 66
   },
   {
-    "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
-    "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency",
-    "summary": "NVIDIA Technical Blog · Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+    "summary": "NVIDIA Technical Blog · Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
     "tags": [
       "gpu",
       "inference",
@@ -68,81 +164,68 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "score": 66
   },
   {
-    "title": "Building Persistent Agents",
-    "url": "https://www.langchain.com/blog/building-persistent-agents",
-    "summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+    "title": "Vercel Board now supports MCP Events",
+    "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+    "summary": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies. An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like #ci/builds , a signed webhook identifies the post without including its text or attachme",
     "tags": [
-      "agents",
-      "rag",
-      "framework"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-09",
-    "score": 64
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-10",
+    "score": 66
   },
   {
-    "title": "2027 YC Application and Demo Day Dates",
-    "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
-    "summary": "We’re excited to share our 2027 dates so founders, investors, and our broader community can plan ahead.",
+    "title": "Giving new grads tokens to build the future",
+    "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+    "summary": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at th",
     "tags": [
-      "startup",
-      "product",
-      "founder"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "Y Combinator",
-    "source": "ycombinator.com",
-    "date": "2026-12-09",
-    "score": 64
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-10",
+    "score": 66
   },
   {
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
-    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
-    "tags": [
-      "ai",
-      "research",
-      "society"
-    ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-09",
-    "score": 63
-  },
-  {
-    "title": "Introducing Memory and Routines in ElevenAgents",
-    "url": "https://elevenlabs.io/blog/memory-and-routines",
-    "summary": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents.",
+    "title": "Knowmad Institut brings audio to open science research",
+    "url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+    "summary": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-09",
-    "score": 62
+    "date": "2026-12-10",
+    "score": 65
   },
   {
-    "title": "AI in payments: How voice agents support the merchant lifecycle",
-    "url": "https://elevenlabs.io/blog/ai-in-payments",
-    "summary": "Learn how AI in payments works, from voice agents that take card payments and handle disputes to outbound calls that win back quiet merchants.",
+    "title": "The State of Production AI in 2026",
+    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+    "summary": "AI Gateway Production Index — 2026 Year in Review There is no single leader in AI because there is no longer one race In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic's lead in spend shrank by half. Anthropic led every mont",
     "tags": [
-      "voice_ai",
-      "audio"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-09",
-    "score": 62
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-10",
+    "score": 65
   },
   {
-    "title": "Post-quantum SSH on the Hub",
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
-    "summary": "Post-quantum SSH on the Hub 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
       "open_source",
       "papers",
@@ -150,13 +233,41 @@
     ],
     "author": "Hugging Face",
     "source": "huggingface.co",
-    "date": "2026-12-09",
-    "score": 62
+    "date": "2026-12-10",
+    "score": 65
   },
   {
-    "title": "The management training you never got",
-    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-    "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+    "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "summary": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-10",
+    "score": 65
+  },
+  {
+    "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+    "url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+    "summary": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-10",
+    "score": 65
+  },
+  {
+    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+    "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+    "summary": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
     "tags": [
       "product",
       "growth",
@@ -164,48 +275,35 @@
     ],
     "author": "Lenny's Newsletter",
     "source": "lennysnewsletter.com",
-    "date": "2026-12-09",
-    "score": 62
+    "date": "2026-12-10",
+    "score": 65
   },
   {
-    "title": "Mon, 7 Dec 2026",
-    "url": "https://arxiv.org/list/cs.AI/recent?skip=550&amp%3Bshow=50",
-    "summary": "Artificial Intelligence · Mon, 7 Dec 2026",
+    "title": "Build persistent agents with LangSmith Managed Agents",
+    "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+    "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
     "tags": [
-      "paper",
-      "ai",
-      "arxiv"
+      "agents",
+      "rag",
+      "framework"
     ],
-    "author": "arXiv CS AI",
-    "source": "arxiv.org",
-    "date": "2026-12-09",
-    "score": 60
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-10",
+    "score": 64
   },
   {
-    "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
-    "url": "https://elevenlabs.io/blog/ryanair",
-    "summary": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative.",
+    "title": "Create custom monitors for Speed Insights and Web Analytics",
+    "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+    "summary": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline. Get started In the dashboard, navigate to Settings > Alerts , click Add Monitor , choose Custom , an",
     "tags": [
-      "voice_ai",
-      "audio"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-09",
-    "score": 59
-  },
-  {
-    "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-    "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd",
-    "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-09",
-    "score": 56
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-10",
+    "score": 63
   }
 ]

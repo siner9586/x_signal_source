@@ -1,0 +1,3967 @@
+{
+  "metadata": {
+    "issue_date": "2026-12-10",
+    "generated_at": "2026-12-09T20:35:38.851Z",
+    "timezone": "Asia/Shanghai",
+    "source_mode": "live_fetch_only",
+    "strict_new_only": true,
+    "sources_scanned": 118,
+    "fetch_jobs": 224,
+    "candidates_count": 1158,
+    "selected_count": 22,
+    "duplicates_blocked": 1124,
+    "stale_candidates_blocked": 0,
+    "fetch_failures": 80,
+    "no_new_content": false,
+    "initial_source_index": false
+  },
+  "summary": {
+    "one_liner": "本期由每日自动流水线生成：仅展示当日 live fetch 抓取、且未在历史期展示过的新内容。",
+    "trends": [
+      "AI Agent",
+      "AI Coding",
+      "AI Infra",
+      "Research",
+      "Startup / Investment"
+    ],
+    "watch_next": [
+      "公开 RSS / Atom / HTML 新条目",
+      "GitHub releases 与技术博客",
+      "人工维护 X Article / Thread seed list",
+      "播客长访谈中的一手判断"
+    ]
+  },
+  "must_read": [],
+  "worth_reading": [
+    {
+      "id": "cand_15d94e11ca441211",
+      "canonical_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "source_url": "https://github.blog/feed",
+      "source_fetch_url": "https://github.blog/feed",
+      "source_platform": "web",
+      "source_domain": "blog.github.com",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "github_repo",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 17:01:50 +0000",
+      "captured_at": "2026-12-09T20:35:30.408Z",
+      "captured_issue": "2026-12-10",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+      "excerpt": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 78,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 73,
+      "rank": 4,
+      "cluster_id": "blog_github_com_39fad991",
+      "dedupe_key": "9978335cc89c3f43",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：12 years of the GitHub Security Bug Bounty program 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_63720e29e78a1325",
+      "canonical_url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:22.207Z",
+      "captured_issue": "2026-12-10",
+      "summary": "NVIDIA Technical Blog · Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "excerpt": "NVIDIA Technical Blog · Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 81,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 72,
+      "rank": 17,
+      "cluster_id": "developer_nvidia_com_467a9644",
+      "dedupe_key": "8953d2c0dda428b7",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    }
+  ],
+  "signal_watch": [
+    {
+      "id": "cand_57a882df043b6949",
+      "canonical_url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+      "source_url": "https://www.llamaindex.ai/blog",
+      "source_fetch_url": "https://www.llamaindex.ai/blog",
+      "source_platform": "web",
+      "source_domain": "llamaindex.ai",
+      "source_name": "LlamaIndex",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "subtitle": "",
+      "author": "LlamaIndex",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "LlamaIndex",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:32.606Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Blog – LlamaIndex · Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "excerpt": "Blog – LlamaIndex · Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "rag",
+        "agents",
+        "framework"
+      ],
+      "entities": [
+        "LlamaIndex"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+        "https://www.llamaindex.ai/blog",
+        "https://www.llamaindex.ai",
+        "https://x.com/llama_index"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 68,
+      "rank": 162,
+      "cluster_id": "llamaindex_ai_c80402f2",
+      "dedupe_key": "3652c95a0ab37eee",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read 来自 LlamaIndex 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_02ba2a9da5e81558",
+      "canonical_url": "https://elevenlabs.io/blog/elevenai",
+      "source_url": "https://elevenlabs.io/blog",
+      "source_fetch_url": "https://elevenlabs.io/blog",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Introducing ElevenAI: Building for the hybrid workforce",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.215Z",
+      "captured_issue": "2026-12-10",
+      "summary": "ElevenLabs Blog - Company, Research & Product Updates · Introducing ElevenAI: Building for the hybrid workforce",
+      "excerpt": "ElevenLabs Blog - Company, Research & Product Updates · Introducing ElevenAI: Building for the hybrid workforce",
+      "raw_text_available": false,
+      "topics": [
+        "Product",
+        "Research"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/elevenai",
+        "https://elevenlabs.io/blog",
+        "https://elevenlabs.io",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 164,
+      "cluster_id": "elevenlabs_io_059762f4",
+      "dedupe_key": "88d8387417065048",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Introducing ElevenAI: Building for the hybrid workforce 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_61033943e593d649",
+      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.665Z",
+      "captured_issue": "2026-12-10",
+      "summary": "OpenAI News | OpenAI · Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "excerpt": "OpenAI News | OpenAI · Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research",
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 175,
+      "cluster_id": "openai_com_d324277d",
+      "dedupe_key": "918a4a88e25d389c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_890da39d62d0b6e1",
+      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.665Z",
+      "captured_issue": "2026-12-10",
+      "summary": "OpenAI News | OpenAI · How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "excerpt": "OpenAI News | OpenAI · How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 176,
+      "cluster_id": "openai_com_b982c43c",
+      "dedupe_key": "9e5942acc1332dd7",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_9deb772c63f61f9e",
+      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.665Z",
+      "captured_issue": "2026-12-10",
+      "summary": "OpenAI News | OpenAI · Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "excerpt": "OpenAI News | OpenAI · Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/vulnerability-response-with-ai",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 177,
+      "cluster_id": "openai_com_f4da0c8f",
+      "dedupe_key": "d7207beae1179e07",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_256bacd96a05b2fb",
+      "canonical_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source_url": "https://openai.com/news/rss.xml",
+      "source_fetch_url": "https://openai.com/news/rss.xml",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "captured_at": "2026-12-09T20:35:17.565Z",
+      "captured_issue": "2026-12-10",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Search",
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com",
+        "https://openai.com/news",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 180,
+      "cluster_id": "openai_com_7a7a8109",
+      "dedupe_key": "6c8be524aaf57d74",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Perplexity builds and secures AI search with Codex and Daybreak 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_1ffa4bb875eaa616",
+      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "source_url": "https://github.blog",
+      "source_fetch_url": "https://github.blog",
+      "source_platform": "web",
+      "source_domain": "github.blog",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Creative coding from algoraves to quantum computing",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:30.365Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Home - The GitHub Blog · Creative coding from algoraves to quantum computing",
+      "excerpt": "Home - The GitHub Blog · Creative coding from algoraves to quantum computing",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 309,
+      "cluster_id": "github_blog_63938208",
+      "dedupe_key": "f6f5f6a0e7be9174",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Creative coding from algoraves to quantum computing 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_c1492e2ebff81dee",
+      "canonical_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "source_url": "https://github.blog/feed",
+      "source_fetch_url": "https://github.blog/feed",
+      "source_platform": "web",
+      "source_domain": "blog.github.com",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "github_repo",
+      "title": "Secure your repository in two minutes with gh secure",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "captured_at": "2026-12-09T20:35:30.408Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 312,
+      "cluster_id": "blog_github_com_3ff1f654",
+      "dedupe_key": "5d04fa1eb3e0f2b6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Secure your repository in two minutes with gh secure 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_74e84a38b3c21fb1",
+      "canonical_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:22.207Z",
+      "captured_issue": "2026-12-10",
+      "summary": "NVIDIA Technical Blog · Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "excerpt": "NVIDIA Technical Blog · Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 404,
+      "cluster_id": "developer_nvidia_com_b6041f26",
+      "dedupe_key": "4aadb68cbbbc7380",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Solve NCCL Communication Issues Faster with Runtime Diagnostics 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_214a62b53e8b4194",
+      "canonical_url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:22.207Z",
+      "captured_issue": "2026-12-10",
+      "summary": "NVIDIA Technical Blog · Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "excerpt": "NVIDIA Technical Blog · Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 405,
+      "cluster_id": "developer_nvidia_com_0ac63871",
+      "dedupe_key": "c38cc6f18aabc220",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_0524e7a0f2f78b08",
+      "canonical_url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Board now supports MCP Events",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-09T22:12:00.000Z",
+      "captured_at": "2026-12-09T20:35:30.402Z",
+      "captured_issue": "2026-12-10",
+      "summary": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies. An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like #ci/builds , a signed webhook identifies the post without including its text or attachme",
+      "excerpt": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies. An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like #ci/builds , a signed webhook identifies the post without including its text or attachme",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 410,
+      "cluster_id": "vercel_com_3cbbeb0e",
+      "dedupe_key": "a2f3718723a2228e",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Board now supports MCP Events 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_2f69b73a5faa2aaf",
+      "canonical_url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Giving new grads tokens to build the future",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-08T21:34:00.000Z",
+      "captured_at": "2026-12-09T20:35:30.402Z",
+      "captured_issue": "2026-12-10",
+      "summary": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at th",
+      "excerpt": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at th",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 411,
+      "cluster_id": "vercel_com_af8b3cdc",
+      "dedupe_key": "18982191f1ce624b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Giving new grads tokens to build the future 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_4a7850234e5ecd76",
+      "canonical_url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Knowmad Institut brings audio to open science research",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "Tue, 08 Dec 2026 12:00:00 GMT",
+      "captured_at": "2026-12-09T20:35:17.205Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+      "excerpt": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 65,
+      "rank": 453,
+      "cluster_id": "elevenlabs_io_871bf706",
+      "dedupe_key": "eb66d6d1cff59ad9",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Knowmad Institut brings audio to open science research 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_c76a8f73fe8c5ae5",
+      "canonical_url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "The State of Production AI in 2026",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-09T05:00:00.000Z",
+      "captured_at": "2026-12-09T20:35:30.402Z",
+      "captured_issue": "2026-12-10",
+      "summary": "AI Gateway Production Index — 2026 Year in Review There is no single leader in AI because there is no longer one race In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic's lead in spend shrank by half. Anthropic led every mont",
+      "excerpt": "AI Gateway Production Index — 2026 Year in Review There is no single leader in AI because there is no longer one race In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic's lead in spend shrank by half. Anthropic led every mont",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 65,
+      "rank": 470,
+      "cluster_id": "vercel_com_dd35aa34",
+      "dedupe_key": "d2fa4e2bbad04400",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：The State of Production AI in 2026 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_943b1915c6d40409",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 17:04:49 GMT",
+      "captured_at": "2026-12-09T20:35:31.537Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 65,
+      "rank": 472,
+      "cluster_id": "huggingface_co_8f5f0893",
+      "dedupe_key": "ade9ceb9419b59af",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Agents That Wake Up: How CUGA Listens, Acts and Reports Back 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_300f6840acc3d5a6",
+      "canonical_url": "https://huggingface.co/blog/recall-eval",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "captured_at": "2026-12-09T20:35:31.537Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/recall-eval",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 65,
+      "rank": 473,
+      "cluster_id": "huggingface_co_0dcfc4c3",
+      "dedupe_key": "7b0bfc6e5e532764",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_58fb48c6ad3c6af6",
+      "canonical_url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+      "source_url": "https://blog.langchain.com/rss.xml",
+      "source_fetch_url": "https://blog.langchain.com/rss.xml",
+      "source_platform": "web",
+      "source_domain": "langchain.com",
+      "source_name": "LangChain",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+      "subtitle": "",
+      "author": "LangChain",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "LangChain",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 11:33:07 GMT",
+      "captured_at": "2026-12-09T20:35:31.625Z",
+      "captured_issue": "2026-12-10",
+      "summary": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.",
+      "excerpt": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.langchain.com/blog/citizen-evaluator-developer",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 65,
+      "rank": 512,
+      "cluster_id": "langchain_com_d6b1972d",
+      "dedupe_key": "a1c26c236aadfa79",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：The Citizen Evaluator: the missing half of the Citizen Developer 来自 LangChain 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_c0c8fac5fb7d3fa4",
+      "canonical_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 13:02:44 GMT",
+      "captured_at": "2026-12-09T20:35:37.038Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "excerpt": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 65,
+      "rank": 553,
+      "cluster_id": "lennysnewsletter_com_9bd5eec4",
+      "dedupe_key": "85220a08933d5dc6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview) 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_b757d9f90b3f1794",
+      "canonical_url": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "source_url": "https://blog.langchain.com/rss.xml",
+      "source_fetch_url": "https://blog.langchain.com/rss.xml",
+      "source_platform": "web",
+      "source_domain": "langchain.com",
+      "source_name": "LangChain",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "Build persistent agents with LangSmith Managed Agents",
+      "subtitle": "",
+      "author": "LangChain",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "LangChain",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 18:13:27 GMT",
+      "captured_at": "2026-12-09T20:35:31.625Z",
+      "captured_issue": "2026-12-10",
+      "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+      "excerpt": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.langchain.com/blog/langsmith-managed-agents",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 64,
+      "rank": 580,
+      "cluster_id": "langchain_com_4741db9f",
+      "dedupe_key": "bf692f9ba32461a4",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Build persistent agents with LangSmith Managed Agents 来自 LangChain 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_39025072128056bd",
+      "canonical_url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Create custom monitors for Speed Insights and Web Analytics",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "captured_at": "2026-12-09T20:35:30.402Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline. Get started In the dashboard, navigate to Settings > Alerts , click Add Monitor , choose Custom , an",
+      "excerpt": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline. Get started In the dashboard, navigate to Settings > Alerts , click Add Monitor , choose Custom , an",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 63,
+      "rank": 645,
+      "cluster_id": "vercel_com_3f5bc6c6",
+      "dedupe_key": "691129a4fe884145",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Create custom monitors for Speed Insights and Web Analytics 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    }
+  ],
+  "hot_rank": [
+    {
+      "id": "cand_15d94e11ca441211",
+      "canonical_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "source_url": "https://github.blog/feed",
+      "source_fetch_url": "https://github.blog/feed",
+      "source_platform": "web",
+      "source_domain": "blog.github.com",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "github_repo",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 17:01:50 +0000",
+      "captured_at": "2026-12-09T20:35:30.408Z",
+      "captured_issue": "2026-12-10",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+      "excerpt": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 78,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 73,
+      "rank": 4,
+      "cluster_id": "blog_github_com_39fad991",
+      "dedupe_key": "9978335cc89c3f43",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：12 years of the GitHub Security Bug Bounty program 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_63720e29e78a1325",
+      "canonical_url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:22.207Z",
+      "captured_issue": "2026-12-10",
+      "summary": "NVIDIA Technical Blog · Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "excerpt": "NVIDIA Technical Blog · Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 81,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 72,
+      "rank": 17,
+      "cluster_id": "developer_nvidia_com_467a9644",
+      "dedupe_key": "8953d2c0dda428b7",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_57a882df043b6949",
+      "canonical_url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+      "source_url": "https://www.llamaindex.ai/blog",
+      "source_fetch_url": "https://www.llamaindex.ai/blog",
+      "source_platform": "web",
+      "source_domain": "llamaindex.ai",
+      "source_name": "LlamaIndex",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "subtitle": "",
+      "author": "LlamaIndex",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "LlamaIndex",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:32.606Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Blog – LlamaIndex · Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "excerpt": "Blog – LlamaIndex · Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "rag",
+        "agents",
+        "framework"
+      ],
+      "entities": [
+        "LlamaIndex"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+        "https://www.llamaindex.ai/blog",
+        "https://www.llamaindex.ai",
+        "https://x.com/llama_index"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 68,
+      "rank": 162,
+      "cluster_id": "llamaindex_ai_c80402f2",
+      "dedupe_key": "3652c95a0ab37eee",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read 来自 LlamaIndex 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_02ba2a9da5e81558",
+      "canonical_url": "https://elevenlabs.io/blog/elevenai",
+      "source_url": "https://elevenlabs.io/blog",
+      "source_fetch_url": "https://elevenlabs.io/blog",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Introducing ElevenAI: Building for the hybrid workforce",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.215Z",
+      "captured_issue": "2026-12-10",
+      "summary": "ElevenLabs Blog - Company, Research & Product Updates · Introducing ElevenAI: Building for the hybrid workforce",
+      "excerpt": "ElevenLabs Blog - Company, Research & Product Updates · Introducing ElevenAI: Building for the hybrid workforce",
+      "raw_text_available": false,
+      "topics": [
+        "Product",
+        "Research"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/elevenai",
+        "https://elevenlabs.io/blog",
+        "https://elevenlabs.io",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 164,
+      "cluster_id": "elevenlabs_io_059762f4",
+      "dedupe_key": "88d8387417065048",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Introducing ElevenAI: Building for the hybrid workforce 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_61033943e593d649",
+      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.665Z",
+      "captured_issue": "2026-12-10",
+      "summary": "OpenAI News | OpenAI · Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "excerpt": "OpenAI News | OpenAI · Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research",
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 175,
+      "cluster_id": "openai_com_d324277d",
+      "dedupe_key": "918a4a88e25d389c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_890da39d62d0b6e1",
+      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.665Z",
+      "captured_issue": "2026-12-10",
+      "summary": "OpenAI News | OpenAI · How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "excerpt": "OpenAI News | OpenAI · How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 176,
+      "cluster_id": "openai_com_b982c43c",
+      "dedupe_key": "9e5942acc1332dd7",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_9deb772c63f61f9e",
+      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:17.665Z",
+      "captured_issue": "2026-12-10",
+      "summary": "OpenAI News | OpenAI · Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "excerpt": "OpenAI News | OpenAI · Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/vulnerability-response-with-ai",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 177,
+      "cluster_id": "openai_com_f4da0c8f",
+      "dedupe_key": "d7207beae1179e07",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_256bacd96a05b2fb",
+      "canonical_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source_url": "https://openai.com/news/rss.xml",
+      "source_fetch_url": "https://openai.com/news/rss.xml",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "captured_at": "2026-12-09T20:35:17.565Z",
+      "captured_issue": "2026-12-10",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Search",
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com",
+        "https://openai.com/news",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 180,
+      "cluster_id": "openai_com_7a7a8109",
+      "dedupe_key": "6c8be524aaf57d74",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Perplexity builds and secures AI search with Codex and Daybreak 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_1ffa4bb875eaa616",
+      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "source_url": "https://github.blog",
+      "source_fetch_url": "https://github.blog",
+      "source_platform": "web",
+      "source_domain": "github.blog",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Creative coding from algoraves to quantum computing",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:30.365Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Home - The GitHub Blog · Creative coding from algoraves to quantum computing",
+      "excerpt": "Home - The GitHub Blog · Creative coding from algoraves to quantum computing",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 309,
+      "cluster_id": "github_blog_63938208",
+      "dedupe_key": "f6f5f6a0e7be9174",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Creative coding from algoraves to quantum computing 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_c1492e2ebff81dee",
+      "canonical_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "source_url": "https://github.blog/feed",
+      "source_fetch_url": "https://github.blog/feed",
+      "source_platform": "web",
+      "source_domain": "blog.github.com",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "github_repo",
+      "title": "Secure your repository in two minutes with gh secure",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "captured_at": "2026-12-09T20:35:30.408Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 312,
+      "cluster_id": "blog_github_com_3ff1f654",
+      "dedupe_key": "5d04fa1eb3e0f2b6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Secure your repository in two minutes with gh secure 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_74e84a38b3c21fb1",
+      "canonical_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:22.207Z",
+      "captured_issue": "2026-12-10",
+      "summary": "NVIDIA Technical Blog · Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "excerpt": "NVIDIA Technical Blog · Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 404,
+      "cluster_id": "developer_nvidia_com_b6041f26",
+      "dedupe_key": "4aadb68cbbbc7380",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Solve NCCL Communication Issues Faster with Runtime Diagnostics 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_214a62b53e8b4194",
+      "canonical_url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+      "source_url": "https://developer.nvidia.com/blog",
+      "source_fetch_url": "https://developer.nvidia.com/blog",
+      "source_platform": "web",
+      "source_domain": "developer.nvidia.com",
+      "source_name": "NVIDIA AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "subtitle": "",
+      "author": "NVIDIA AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "NVIDIA AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-09T20:35:22.207Z",
+      "captured_issue": "2026-12-10",
+      "summary": "NVIDIA Technical Blog · Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "excerpt": "NVIDIA Technical Blog · Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 66,
+      "rank": 405,
+      "cluster_id": "developer_nvidia_com_0ac63871",
+      "dedupe_key": "c38cc6f18aabc220",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation 来自 NVIDIA AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_0524e7a0f2f78b08",
+      "canonical_url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Vercel Board now supports MCP Events",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-09T22:12:00.000Z",
+      "captured_at": "2026-12-09T20:35:30.402Z",
+      "captured_issue": "2026-12-10",
+      "summary": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies. An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like #ci/builds , a signed webhook identifies the post without including its text or attachme",
+      "excerpt": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies. An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like #ci/builds , a signed webhook identifies the post without including its text or attachme",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 410,
+      "cluster_id": "vercel_com_3cbbeb0e",
+      "dedupe_key": "a2f3718723a2228e",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Vercel Board now supports MCP Events 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_2f69b73a5faa2aaf",
+      "canonical_url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Giving new grads tokens to build the future",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-08T21:34:00.000Z",
+      "captured_at": "2026-12-09T20:35:30.402Z",
+      "captured_issue": "2026-12-10",
+      "summary": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at th",
+      "excerpt": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at th",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 411,
+      "cluster_id": "vercel_com_af8b3cdc",
+      "dedupe_key": "18982191f1ce624b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Giving new grads tokens to build the future 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_4a7850234e5ecd76",
+      "canonical_url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Knowmad Institut brings audio to open science research",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "Tue, 08 Dec 2026 12:00:00 GMT",
+      "captured_at": "2026-12-09T20:35:17.205Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+      "excerpt": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 65,
+      "rank": 453,
+      "cluster_id": "elevenlabs_io_871bf706",
+      "dedupe_key": "eb66d6d1cff59ad9",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Knowmad Institut brings audio to open science research 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_c76a8f73fe8c5ae5",
+      "canonical_url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "The State of Production AI in 2026",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-09T05:00:00.000Z",
+      "captured_at": "2026-12-09T20:35:30.402Z",
+      "captured_issue": "2026-12-10",
+      "summary": "AI Gateway Production Index — 2026 Year in Review There is no single leader in AI because there is no longer one race In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic's lead in spend shrank by half. Anthropic led every mont",
+      "excerpt": "AI Gateway Production Index — 2026 Year in Review There is no single leader in AI because there is no longer one race In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic's lead in spend shrank by half. Anthropic led every mont",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 65,
+      "rank": 470,
+      "cluster_id": "vercel_com_dd35aa34",
+      "dedupe_key": "d2fa4e2bbad04400",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：The State of Production AI in 2026 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_943b1915c6d40409",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 17:04:49 GMT",
+      "captured_at": "2026-12-09T20:35:31.537Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 65,
+      "rank": 472,
+      "cluster_id": "huggingface_co_8f5f0893",
+      "dedupe_key": "ade9ceb9419b59af",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Agents That Wake Up: How CUGA Listens, Acts and Reports Back 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_300f6840acc3d5a6",
+      "canonical_url": "https://huggingface.co/blog/recall-eval",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "captured_at": "2026-12-09T20:35:31.537Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/recall-eval",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 65,
+      "rank": 473,
+      "cluster_id": "huggingface_co_0dcfc4c3",
+      "dedupe_key": "7b0bfc6e5e532764",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_58fb48c6ad3c6af6",
+      "canonical_url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+      "source_url": "https://blog.langchain.com/rss.xml",
+      "source_fetch_url": "https://blog.langchain.com/rss.xml",
+      "source_platform": "web",
+      "source_domain": "langchain.com",
+      "source_name": "LangChain",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+      "subtitle": "",
+      "author": "LangChain",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "LangChain",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 11:33:07 GMT",
+      "captured_at": "2026-12-09T20:35:31.625Z",
+      "captured_issue": "2026-12-10",
+      "summary": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.",
+      "excerpt": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.langchain.com/blog/citizen-evaluator-developer",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 65,
+      "rank": 512,
+      "cluster_id": "langchain_com_d6b1972d",
+      "dedupe_key": "a1c26c236aadfa79",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：The Citizen Evaluator: the missing half of the Citizen Developer 来自 LangChain 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    },
+    {
+      "id": "cand_c0c8fac5fb7d3fa4",
+      "canonical_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Wed, 09 Dec 2026 13:02:44 GMT",
+      "captured_at": "2026-12-09T20:35:37.038Z",
+      "captured_issue": "2026-12-10",
+      "summary": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "excerpt": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 65,
+      "rank": 553,
+      "cluster_id": "lennysnewsletter_com_9bd5eec4",
+      "dedupe_key": "85220a08933d5dc6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview) 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-10",
+      "last_seen_issue": "2026-12-10",
+      "used_in_issue": "2026-12-10"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "blog_github_com_39fad991",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+      "primary_source": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "supporting_sources": [
+        "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "related_x_posts": [
+        "https://x.com/github"
+      ],
+      "related_articles": [
+        "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 73,
+      "selected_item_id": "cand_15d94e11ca441211"
+    },
+    {
+      "cluster_id": "developer_nvidia_com_467a9644",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "summary": "NVIDIA Technical Blog · Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "primary_source": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+      "supporting_sources": [
+        "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_articles": [
+        "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "score": 72,
+      "selected_item_id": "cand_63720e29e78a1325"
+    },
+    {
+      "cluster_id": "llamaindex_ai_c80402f2",
+      "title": "Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "summary": "Blog – LlamaIndex · Dec 9, 2026 Product Introducing Evaluate: Run Your Own Document AI Evals Read",
+      "primary_source": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+      "supporting_sources": [
+        "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+        "https://www.llamaindex.ai/blog",
+        "https://www.llamaindex.ai",
+        "https://x.com/llama_index"
+      ],
+      "related_x_posts": [
+        "https://x.com/llama_index"
+      ],
+      "related_articles": [
+        "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+        "https://www.llamaindex.ai/blog",
+        "https://www.llamaindex.ai"
+      ],
+      "entities": [
+        "LlamaIndex"
+      ],
+      "tags": [
+        "rag",
+        "agents",
+        "framework"
+      ],
+      "score": 68,
+      "selected_item_id": "cand_57a882df043b6949"
+    },
+    {
+      "cluster_id": "elevenlabs_io_059762f4",
+      "title": "Introducing ElevenAI: Building for the hybrid workforce",
+      "summary": "ElevenLabs Blog - Company, Research & Product Updates · Introducing ElevenAI: Building for the hybrid workforce",
+      "primary_source": "https://elevenlabs.io/blog/elevenai",
+      "supporting_sources": [
+        "https://elevenlabs.io/blog/elevenai",
+        "https://elevenlabs.io/blog",
+        "https://elevenlabs.io",
+        "https://x.com/elevenlabsio"
+      ],
+      "related_x_posts": [
+        "https://x.com/elevenlabsio"
+      ],
+      "related_articles": [
+        "https://elevenlabs.io/blog/elevenai",
+        "https://elevenlabs.io/blog",
+        "https://elevenlabs.io"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_02ba2a9da5e81558"
+    },
+    {
+      "cluster_id": "openai_com_d324277d",
+      "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "summary": "OpenAI News | OpenAI · Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+      "primary_source": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "supporting_sources": [
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_61033943e593d649"
+    },
+    {
+      "cluster_id": "openai_com_b982c43c",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "summary": "OpenAI News | OpenAI · How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "primary_source": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "supporting_sources": [
+        "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_890da39d62d0b6e1"
+    },
+    {
+      "cluster_id": "openai_com_f4da0c8f",
+      "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "summary": "OpenAI News | OpenAI · Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+      "primary_source": "https://openai.com/index/vulnerability-response-with-ai",
+      "supporting_sources": [
+        "https://openai.com/index/vulnerability-response-with-ai",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/vulnerability-response-with-ai",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_9deb772c63f61f9e"
+    },
+    {
+      "cluster_id": "openai_com_7a7a8109",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "primary_source": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "supporting_sources": [
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com",
+        "https://openai.com/news",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com",
+        "https://openai.com/news"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_256bacd96a05b2fb"
+    },
+    {
+      "cluster_id": "github_blog_63938208",
+      "title": "Creative coding from algoraves to quantum computing",
+      "summary": "Home - The GitHub Blog · Creative coding from algoraves to quantum computing",
+      "primary_source": "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "supporting_sources": [
+        "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "related_x_posts": [
+        "https://x.com/github"
+      ],
+      "related_articles": [
+        "https://github.blog/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "https://github.blog",
+        "https://github.com/features/copilot"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_1ffa4bb875eaa616"
+    },
+    {
+      "cluster_id": "blog_github_com_3ff1f654",
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "primary_source": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "supporting_sources": [
+        "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "related_x_posts": [
+        "https://x.com/github"
+      ],
+      "related_articles": [
+        "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_c1492e2ebff81dee"
+    },
+    {
+      "cluster_id": "developer_nvidia_com_b6041f26",
+      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "summary": "NVIDIA Technical Blog · Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "primary_source": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+      "supporting_sources": [
+        "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_articles": [
+        "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_74e84a38b3c21fb1"
+    },
+    {
+      "cluster_id": "developer_nvidia_com_0ac63871",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "summary": "NVIDIA Technical Blog · Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "primary_source": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+      "supporting_sources": [
+        "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning",
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/NVIDIAAI"
+      ],
+      "related_articles": [
+        "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+        "https://developer.nvidia.com/blog",
+        "https://blogs.nvidia.com/blog/category/deep-learning"
+      ],
+      "entities": [
+        "NVIDIA AI"
+      ],
+      "tags": [
+        "gpu",
+        "inference",
+        "ai_infra"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_214a62b53e8b4194"
+    },
+    {
+      "cluster_id": "vercel_com_3cbbeb0e",
+      "title": "Vercel Board now supports MCP Events",
+      "summary": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With MCP Events , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies. An agent receives events only from channels it can already read through its MCP connection. For example, when CI reports a failed build in a channel like #ci/builds , a signed webhook identifies the post without including its text or attachme",
+      "primary_source": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "supporting_sources": [
+        "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_0524e7a0f2f78b08"
+    },
+    {
+      "cluster_id": "vercel_com_af8b3cdc",
+      "title": "Giving new grads tokens to build the future",
+      "summary": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they will be the first people to start their careers with the full power of agents at th",
+      "primary_source": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "supporting_sources": [
+        "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_2f69b73a5faa2aaf"
+    },
+    {
+      "cluster_id": "elevenlabs_io_871bf706",
+      "title": "Knowmad Institut brings audio to open science research",
+      "summary": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+      "primary_source": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+      "supporting_sources": [
+        "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "related_x_posts": [
+        "https://x.com/elevenlabsio"
+      ],
+      "related_articles": [
+        "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "score": 65,
+      "selected_item_id": "cand_4a7850234e5ecd76"
+    },
+    {
+      "cluster_id": "vercel_com_dd35aa34",
+      "title": "The State of Production AI in 2026",
+      "summary": "AI Gateway Production Index — 2026 Year in Review There is no single leader in AI because there is no longer one race In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic's lead in spend shrank by half. Anthropic led every mont",
+      "primary_source": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "supporting_sources": [
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 65,
+      "selected_item_id": "cand_c76a8f73fe8c5ae5"
+    },
+    {
+      "cluster_id": "huggingface_co_8f5f0893",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back 是 Hugging Face 当日抓取到的公开新增条目。",
+      "primary_source": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "supporting_sources": [
+        "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "related_x_posts": [
+        "https://x.com/huggingface"
+      ],
+      "related_articles": [
+        "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "score": 65,
+      "selected_item_id": "cand_943b1915c6d40409"
+    },
+    {
+      "cluster_id": "huggingface_co_0dcfc4c3",
+      "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+      "summary": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval 是 Hugging Face 当日抓取到的公开新增条目。",
+      "primary_source": "https://huggingface.co/blog/recall-eval",
+      "supporting_sources": [
+        "https://huggingface.co/blog/recall-eval",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "related_x_posts": [
+        "https://x.com/huggingface"
+      ],
+      "related_articles": [
+        "https://huggingface.co/blog/recall-eval",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "score": 65,
+      "selected_item_id": "cand_300f6840acc3d5a6"
+    },
+    {
+      "cluster_id": "langchain_com_d6b1972d",
+      "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+      "summary": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.",
+      "primary_source": "https://www.langchain.com/blog/citizen-evaluator-developer",
+      "supporting_sources": [
+        "https://www.langchain.com/blog/citizen-evaluator-developer",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/LangChainAI"
+      ],
+      "related_articles": [
+        "https://www.langchain.com/blog/citizen-evaluator-developer",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "score": 65,
+      "selected_item_id": "cand_58fb48c6ad3c6af6"
+    },
+    {
+      "cluster_id": "lennysnewsletter_com_9bd5eec4",
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "summary": "Watch now (39 mins) | &#127897;&#65039; Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "primary_source": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "supporting_sources": [
+        "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "score": 65,
+      "selected_item_id": "cand_c0c8fac5fb7d3fa4"
+    },
+    {
+      "cluster_id": "langchain_com_4741db9f",
+      "title": "Build persistent agents with LangSmith Managed Agents",
+      "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+      "primary_source": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "supporting_sources": [
+        "https://www.langchain.com/blog/langsmith-managed-agents",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/LangChainAI"
+      ],
+      "related_articles": [
+        "https://www.langchain.com/blog/langsmith-managed-agents",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "score": 64,
+      "selected_item_id": "cand_b757d9f90b3f1794"
+    },
+    {
+      "cluster_id": "vercel_com_3f5bc6c6",
+      "title": "Create custom monitors for Speed Insights and Web Analytics",
+      "summary": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline. Get started In the dashboard, navigate to Settings > Alerts , click Add Monitor , choose Custom , an",
+      "primary_source": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "supporting_sources": [
+        "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 63,
+      "selected_item_id": "cand_39025072128056bd"
+    }
+  ],
+  "sources": [
+    "blog.github.com",
+    "developer.nvidia.com",
+    "llamaindex.ai",
+    "elevenlabs.io",
+    "openai.com",
+    "github.blog",
+    "vercel.com",
+    "huggingface.co",
+    "langchain.com",
+    "lennysnewsletter.com"
+  ]
+}
