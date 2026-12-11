@@ -35356,5 +35356,205 @@
     "cluster_id": "vercel_com_c10e90a4",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9994d1bb740d57c0",
+    "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "dedupe_key": "5c49804cf9d6c5fc",
+    "title": "Introducing GPT‑6.3 Astra Product Dec 11, 2026",
+    "issue_date": "2026-12-12",
+    "cluster_id": "openai_com_21304ae2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_48b36fe38f30d61b",
+    "canonical_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "dedupe_key": "0806046f0b5a1641",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "issue_date": "2026-12-12",
+    "cluster_id": "openai_com_bf2b63df",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_574ef8885e2fdde9",
+    "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "dedupe_key": "0c3ebf582ca1eb10",
+    "title": "Easing power grid congestion",
+    "issue_date": "2026-12-12",
+    "cluster_id": "deepmind_google_5fc25a5d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6ee9b1fabe9282d2",
+    "canonical_url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+    "dedupe_key": "a82c94d77b2707d6",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "issue_date": "2026-12-12",
+    "cluster_id": "developer_nvidia_com_a79e4f08",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b79d7e79f23029f0",
+    "canonical_url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+    "dedupe_key": "a3abb8ac8cdfa004",
+    "title": "GPT-6.3 Astra now available on AI Gateway",
+    "issue_date": "2026-12-12",
+    "cluster_id": "vercel_com_502d287d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8e660e51fb461015",
+    "canonical_url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+    "dedupe_key": "9205283bf1e44ab2",
+    "title": "GitHub SHA-256 repositories are now supported on Vercel",
+    "issue_date": "2026-12-12",
+    "cluster_id": "vercel_com_a21434a4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b21447e11457eaea",
+    "canonical_url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "dedupe_key": "5d5c7fdeb6dd8cce",
+    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+    "issue_date": "2026-12-12",
+    "cluster_id": "lennysnewsletter_com_26e2ed96",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9512f8b607523ec5",
+    "canonical_url": "https://elevenlabs.io/blog/llm-as-a-judge",
+    "dedupe_key": "4f1a5d2403e991be",
+    "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
+    "issue_date": "2026-12-12",
+    "cluster_id": "elevenlabs_io_912e904d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d098da605b8d9694",
+    "canonical_url": "https://elevenlabs.io/blog/unicredit",
+    "dedupe_key": "87ab9e98844782fe",
+    "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
+    "issue_date": "2026-12-12",
+    "cluster_id": "elevenlabs_io_3aebbff6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f9da3d7bf07f4efe",
+    "canonical_url": "https://elevenlabs.io/blog/acorn-insurance",
+    "dedupe_key": "5a588bcab5341cec",
+    "title": "How Acorn Insurance put an AI agent on the overnight shift in eight weeks",
+    "issue_date": "2026-12-12",
+    "cluster_id": "elevenlabs_io_7c7b5be7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f22780b227db1e40",
+    "canonical_url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+    "dedupe_key": "e78a044bf191b81a",
+    "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+    "issue_date": "2026-12-12",
+    "cluster_id": "vercel_com_6905f04d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5007fd6a8d96556f",
+    "canonical_url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+    "dedupe_key": "86319fe92751b7cb",
+    "title": "Request Vercel Connect connectors for approval",
+    "issue_date": "2026-12-12",
+    "cluster_id": "vercel_com_e0151dc0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_32879200ad539d19",
+    "canonical_url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+    "dedupe_key": "b6ff35e4d381a006",
+    "title": "Gemini Nano Banana 3 now available on AI Gateway",
+    "issue_date": "2026-12-12",
+    "cluster_id": "vercel_com_ef19a7df",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4b233ef906681e9f",
+    "canonical_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "dedupe_key": "ce9cf0acb915bb3f",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "issue_date": "2026-12-12",
+    "cluster_id": "huggingface_co_595b1cb7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_83bc54979a647988",
+    "canonical_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "dedupe_key": "00dff55582e6232d",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "issue_date": "2026-12-12",
+    "cluster_id": "huggingface_co_f44fb33e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8de2ed2f312b510b",
+    "canonical_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+    "dedupe_key": "202f707c430a8249",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "issue_date": "2026-12-12",
+    "cluster_id": "technologyreview_com_dd54ad62",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c2a4e994a7fd45a1",
+    "canonical_url": "https://elevenlabs.io/blog/post-quantum",
+    "dedupe_key": "b2cb5c1182c870c1",
+    "title": "Accelerating protection against post-quantum attacks",
+    "issue_date": "2026-12-12",
+    "cluster_id": "elevenlabs_io_ae85069d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_72b788682dd566dc",
+    "canonical_url": "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider",
+    "dedupe_key": "9d002c5e05d06e03",
+    "title": "How to migrate a voice agent or speech to text provider",
+    "issue_date": "2026-12-12",
+    "cluster_id": "elevenlabs_io_b2803151",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_dba2c96deb30b647",
+    "canonical_url": "https://elevenlabs.io/blog/spring-financial",
+    "dedupe_key": "ccc6cbb776fcd2ab",
+    "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
+    "issue_date": "2026-12-12",
+    "cluster_id": "elevenlabs_io_3179bc03",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2a9633f35d9dafcd",
+    "canonical_url": "https://elevenlabs.io/blog/ai-csm",
+    "dedupe_key": "c98260e6f4149b9f",
+    "title": "How our AI customer success manager improved response time by 96%",
+    "issue_date": "2026-12-12",
+    "cluster_id": "elevenlabs_io_656bc26b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

@@ -1,8 +1,53 @@
 [
   {
-    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
-    "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
-    "summary": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+    "title": "Introducing GPT‑6.3 Astra Product Dec 11, 2026",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "summary": "OpenAI News | OpenAI · Introducing GPT‑6.3 Astra Product Dec 11, 2026",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-12",
+    "score": 68
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-12",
+    "score": 67
+  },
+  {
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "tags": [
+      "research",
+      "multimodal",
+      "science",
+      "official"
+    ],
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-12",
+    "score": 66
+  },
+  {
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+    "summary": "NVIDIA Technical Blog · Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
     "tags": [
       "gpu",
       "inference",
@@ -10,158 +55,13 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-11",
-    "score": 69
-  },
-  {
-    "title": "Dec 10, 2026 Product Introducing OCRia-nano-1.5 Read",
-    "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5",
-    "summary": "Blog – LlamaIndex · Dec 10, 2026 Product Introducing OCRia-nano-1.5 Read",
-    "tags": [
-      "rag",
-      "agents",
-      "framework"
-    ],
-    "author": "LlamaIndex",
-    "source": "llamaindex.ai",
-    "date": "2026-12-11",
-    "score": 68
-  },
-  {
-    "title": "Reconstructing molecular structures with AI Research Dec 10, 2026",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "summary": "OpenAI News | OpenAI · Reconstructing molecular structures with AI Research Dec 10, 2026",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-11",
-    "score": 67
-  },
-  {
-    "title": "How much water and electricity does AI use? Global Affairs Dec 9, 2026",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "summary": "OpenAI News | OpenAI · How much water and electricity does AI use? Global Affairs Dec 9, 2026",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-11",
-    "score": 67
-  },
-  {
-    "title": "Investing in San Francisco",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-11",
-    "score": 67
-  },
-  {
-    "title": "Honoring human rights defenders",
-    "url": "https://openai.com/index/honoring-human-rights-defenders",
-    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-11",
-    "score": 67
-  },
-  {
-    "title": "Additional privacy information for Australian users",
-    "url": "https://openai.com/policies/au-privacy-information",
-    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-11",
-    "score": 67
-  },
-  {
-    "title": "Update on the May 2026 GitHub security incident",
-    "url": "https://github.blog/security/update-on-the-may-2026-github-security-incident",
-    "summary": "Home - The GitHub Blog · Update on the May 2026 GitHub security incident",
-    "tags": [
-      "ai_coding",
-      "developer_tools"
-    ],
-    "author": "GitHub Copilot",
-    "source": "github.blog",
-    "date": "2026-12-11",
-    "score": 67
-  },
-  {
-    "title": "GitHub availability report: November 2026",
-    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-    "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-    "tags": [
-      "ai_coding",
-      "developer_tools"
-    ],
-    "author": "GitHub Copilot",
-    "source": "blog.github.com",
-    "date": "2026-12-11",
-    "score": 67
-  },
-  {
-    "title": "Accurate, robust transcription for real-world audio",
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-    "summary": "Accurate, robust transcription for real-world audio 是 Google DeepMind 当日抓取到的公开新增条目。",
-    "tags": [
-      "research",
-      "multimodal",
-      "science",
-      "official"
-    ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 66
   },
   {
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "tags": [
-      "research",
-      "multimodal",
-      "science",
-      "official"
-    ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-11",
-    "score": 66
-  },
-  {
-    "title": "Speed Insights now filters bots with Vercel Bot Management",
-    "url": "https://vercel.com/changelog/speed-insights-now-filters-bots-with-vercel-bot-management",
-    "summary": "Speed Insights now uses Vercel Bot Management to identify and exclude bot traffic that previously counted toward your Core Web Vitals. Your Real Experience Score measures how your site performs for the people who visit it. The old filter checked each user agent against a list of known bots. If it missed a search crawler, the crawler’s load times could change your score even when performance for visitors stayed the same. Speed Insights now uses the same detection as the Vercel",
+    "title": "GPT-6.3 Astra now available on AI Gateway",
+    "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+    "summary": "GPT-6.3 Astra from OpenAI is now available on AI Gateway . It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer unnecessary refusals than earlier Astra models. In existing codebases, GPT-6.3 Astra follows project conventions more closely and is more likely to fix a test that will not run on its own instead of stopping to ask. It also produces more responsive frontend layou",
     "tags": [
       "sdk",
       "ai_infra",
@@ -169,13 +69,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 66
   },
   {
-    "title": "Vercel Sandbox now supports managed AI Gateway credentials",
-    "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-managed-ai-gateway-credentials",
-    "summary": "Vercel Sandbox now supports managed AI Gateway credentials, allowing your agents to use models through AI Gateway without creating an API key or passing one into your sandbox. The default sandbox image includes fx , Claude Code, Codex, Pi, and OpenCode. When you enable AI Gateway at sandbox creation, Vercel configures these agents to use it without a separate sign-in. You can also install fx in a custom image and enable AI Gateway the same way. For example, start fx in a new ",
+    "title": "GitHub SHA-256 repositories are now supported on Vercel",
+    "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+    "summary": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the repository is created. Support is available on all plans. Read GitHub’s public preview announcement for details on creating a SHA-256 repository, and our Git dep",
     "tags": [
       "sdk",
       "ai_infra",
@@ -183,54 +83,66 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 66
   },
   {
-    "title": "Add Vercel CI as a Deployment Check",
-    "url": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check",
-    "summary": "You can now require Vercel CI tasks to pass before new deployments can be promoted to production. For example, you can configure end-to-end tests that run against new deployments once they are ready. If these tests are required for automatic promotion, your production domains will continue serving their existing versions until the tests pass and the new deployment is promoted. Vercel CI supports checking two requirement types: Deployment: Requires all CI tasks in the package ",
+    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "summary": "Watch now (34 mins) | &#127897;&#65039; My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "product",
+      "growth",
+      "startup"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-11",
+    "author": "Lenny's Newsletter",
+    "source": "lennysnewsletter.com",
+    "date": "2026-12-12",
     "score": 65
   },
   {
-    "title": "Urban Company scales partner support by 6x with voice agents",
-    "url": "https://elevenlabs.io/blog/urbancompany",
-    "summary": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs",
+    "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
+    "url": "https://elevenlabs.io/blog/llm-as-a-judge",
+    "summary": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 64
   },
   {
-    "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-    "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe",
-    "summary": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+    "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
+    "url": "https://elevenlabs.io/blog/unicredit",
+    "summary": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as planned.",
     "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
+      "voice_ai",
+      "audio"
     ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-11",
-    "score": 63
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-12",
+    "score": 64
   },
   {
-    "title": "HappyWan and HappyWan Prime now available on AI Gateway",
-    "url": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
-    "summary": "HappyWan and HappyWan Prime from Alibaba are now available on AI Gateway. HappyWan, the successor to Wan 3.0, generates up to 45 seconds of video with synchronized audio in a single generation, long enough for a complete commercial or short-drama scene without stitching clips together. It structures multi-shot sequences around the story and keeps characters, wardrobe, and settings consistent across camera angles. HappyWan Prime has the same capabilities and completes generati",
+    "title": "How Acorn Insurance put an AI agent on the overnight shift in eight weeks",
+    "url": "https://elevenlabs.io/blog/acorn-insurance",
+    "summary": "Acorn Insurance built Alex, an out-of-hours AI agent, in eight weeks. On its first night, it answered 573 calls and resolved 209 without an advisor.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-12",
+    "score": 64
+  },
+  {
+    "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+    "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+    "summary": "Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account takeover. We will implement the requirement in stages ahead of the deadline, starting with Enterprise teams, and we will notify accounts by email and in the dashboard when it takes effect. Once the requirement applies to your account, you will need to set up an authenticator app before",
     "tags": [
       "sdk",
       "ai_infra",
@@ -238,13 +150,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 63
   },
   {
-    "title": "Vercel Passport Python SDK is now available",
-    "url": "https://vercel.com/changelog/vercel-passport-python",
-    "summary": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Passport token on each request. You can return the identity directly because the bearer token is left out of serialized output and logs. To sen",
+    "title": "Request Vercel Connect connectors for approval",
+    "url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+    "summary": "Vercel Connect now supports connector requests, allowing you and your team to request and review connectors without changing who can create them. Request a connector A connector request shows which service your app needs, the scopes and triggers you’ve chosen, and why you’re requesting access. For project connectors, the reviewer can also see the project and environments where you’ll use it. You can submit your request with the settings you know. The reviewer can fill in miss",
     "tags": [
       "sdk",
       "ai_infra",
@@ -252,13 +164,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 63
   },
   {
-    "title": "Use your AI Gateway credits in Factory",
-    "url": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
-    "summary": "Factory now runs on your AI Gateway credits. Sign in with Vercel , pick a team, and Factory bills every request to that team, with no API key to create or store. Factory's Free plan for individual developers covers the connection, and AI Gateway passes through provider pricing with no markup and no platform fee on inference, so you pay only for the tokens you use. Any model on AI Gateway that supports the Chat Completions API is available. Connect your account Start the Free ",
+    "title": "Gemini Nano Banana 3 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+    "summary": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( 1K , 2K , or 4K ) and aspect ratio in a responseFormat image entry. For a transparent background, add background: 'transparent' to the same entry, and the model ",
     "tags": [
       "sdk",
       "ai_infra",
@@ -266,21 +178,101 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 63
   },
   {
-    "title": "Vercel Toolbar now supports custom commands",
-    "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
-    "summary": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors and external collaborators don't see them. Add the @vercel/toolbar package and define a command with the useCommand hook from @vercel/toolbar/react or use creat",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "summary": "Training the next Olmo with Google Cloud TPUs 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-11",
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-12",
     "score": 63
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "summary": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-12",
+    "score": 63
+  },
+  {
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+    "tags": [
+      "ai",
+      "research",
+      "society"
+    ],
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-12",
+    "score": 63
+  },
+  {
+    "title": "Accelerating protection against post-quantum attacks",
+    "url": "https://elevenlabs.io/blog/post-quantum",
+    "summary": "Hybrid post-quantum key exchange now protects connections to ElevenAPI, ElevenCreative, and ElevenAgents phone lines that carry customers' voice data",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-12",
+    "score": 62
+  },
+  {
+    "title": "How to migrate a voice agent or speech to text provider",
+    "url": "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider",
+    "summary": "Learn how to migrate a voice agent or speech to text provider with minimal downtime, from testing and traffic splitting to SIP trunking and rollback.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-12",
+    "score": 62
+  },
+  {
+    "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
+    "url": "https://elevenlabs.io/blog/spring-financial",
+    "summary": "Spring Financial uses ElevenAgents to guide customers toward qualifying for loans, cutting cost per funded account by 58% and going live in 45 days.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-12",
+    "score": 62
+  },
+  {
+    "title": "How our AI customer success manager improved response time by 96%",
+    "url": "https://elevenlabs.io/blog/ai-csm",
+    "summary": "We used ElevenAgents to build El, our AI CSM,. El is now a single front door to customer requests, solving 45% on its own.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-12",
+    "score": 62
   }
 ]
