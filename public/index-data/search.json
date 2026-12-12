@@ -1,95 +1,50 @@
 [
   {
-    "title": "Introducing GPT‑6.3 Astra Product Dec 11, 2026",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "summary": "OpenAI News | OpenAI · Introducing GPT‑6.3 Astra Product Dec 11, 2026",
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+    "summary": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
     "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
+      "agents",
+      "rag",
+      "framework"
     ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-12",
-    "score": 68
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-13",
+    "score": 65
   },
   {
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+    "summary": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
     "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
+      "agents",
+      "rag",
+      "framework"
     ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-12",
-    "score": 67
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-13",
+    "score": 65
   },
   {
-    "title": "Easing power grid congestion",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+    "summary": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.",
     "tags": [
-      "research",
-      "multimodal",
-      "science",
-      "official"
+      "agents",
+      "rag",
+      "framework"
     ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-12",
-    "score": 66
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-13",
+    "score": 64
   },
   {
-    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
-    "summary": "NVIDIA Technical Blog · Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-    "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
-    ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-12",
-    "score": 66
-  },
-  {
-    "title": "GPT-6.3 Astra now available on AI Gateway",
-    "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
-    "summary": "GPT-6.3 Astra from OpenAI is now available on AI Gateway . It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer unnecessary refusals than earlier Astra models. In existing codebases, GPT-6.3 Astra follows project conventions more closely and is more likely to fix a test that will not run on its own instead of stopping to ask. It also produces more responsive frontend layou",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-12",
-    "score": 66
-  },
-  {
-    "title": "GitHub SHA-256 repositories are now supported on Vercel",
-    "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
-    "summary": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the repository is created. Support is available on all plans. Read GitHub’s public preview announcement for details on creating a SHA-256 repository, and our Git dep",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-12",
-    "score": 66
-  },
-  {
-    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-    "summary": "Watch now (34 mins) | &#127897;&#65039; My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+    "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+    "summary": "Community Wisdom 309",
     "tags": [
       "product",
       "growth",
@@ -97,94 +52,105 @@
     ],
     "author": "Lenny's Newsletter",
     "source": "lennysnewsletter.com",
-    "date": "2026-12-12",
-    "score": 65
+    "date": "2026-12-13",
+    "score": 64
   },
   {
-    "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
-    "url": "https://elevenlabs.io/blog/llm-as-a-judge",
-    "summary": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
+    "title": "Enterprise conversational AI buyer's guide for voice agents",
+    "url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+    "summary": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-12",
-    "score": 64
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
-    "url": "https://elevenlabs.io/blog/unicredit",
-    "summary": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as planned.",
+    "title": "Great Learning builds an AI-assisted salesforce with ElevenAgents",
+    "url": "https://elevenlabs.io/blog/great-learning",
+    "summary": "How Great Learning used ElevenAgents to hold 15,000+ voice conversations across four markets, with live handover to human program advisors.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-12",
-    "score": 64
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "How Acorn Insurance put an AI agent on the overnight shift in eight weeks",
-    "url": "https://elevenlabs.io/blog/acorn-insurance",
-    "summary": "Acorn Insurance built Alex, an out-of-hours AI agent, in eight weeks. On its first night, it answered 573 calls and resolved 209 without an advisor.",
+    "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
+    "url": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
+    "summary": "Build a banking voice agent to verify cardholders, open disputes, freeze cards, with guardrails, tests and compliance, using ElevenAgents Architect.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-12",
-    "score": 64
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
-    "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
-    "summary": "Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account takeover. We will implement the requirement in stages ahead of the deadline, starting with Enterprise teams, and we will notify accounts by email and in the dashboard when it takes effect. Once the requirement applies to your account, you will need to set up an authenticator app before",
+    "title": "Cars24 uses ElevenAgents to power India’s largest voice-driven car retail operation",
+    "url": "https://elevenlabs.io/blog/cars24",
+    "summary": "How Cars24 uses ElevenAgents to increase conversions, reduce operational gaps, and standardize quality across 300+ hubs.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-12",
-    "score": 63
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "Request Vercel Connect connectors for approval",
-    "url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
-    "summary": "Vercel Connect now supports connector requests, allowing you and your team to request and review connectors without changing who can create them. Request a connector A connector request shows which service your app needs, the scopes and triggers you’ve chosen, and why you’re requesting access. For project connectors, the reviewer can also see the project and environments where you’ll use it. You can submit your request with the settings you know. The reviewer can fill in miss",
+    "title": "Facile.it now checks 100% of back-office cases with ElevenAgents, up from about 10%",
+    "url": "https://elevenlabs.io/blog/facile-it-agents",
+    "summary": "Facile.it uses ElevenAgents to check every back-office case, up from about 10%, and connect insurance callers to support right away.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-12",
-    "score": 63
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "Gemini Nano Banana 3 now available on AI Gateway",
-    "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
-    "summary": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( 1K , 2K , or 4K ) and aspect ratio in a responseFormat image entry. For a transparent background, add background: 'transparent' to the same entry, and the model ",
+    "title": "Prima cuts repeat calls in half on key customer requests with AI voice agents",
+    "url": "https://elevenlabs.io/blog/prima",
+    "summary": "Prima, a European insurer with 5 million customers, runs inbound calls and WhatsApp car insurance quotes on one ElevenAgents platform.",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-12",
-    "score": 63
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "summary": "Training the next Olmo with Google Cloud TPUs 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "summary": "Newsroom \\ Anthropic · Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "tags": [
+      "ai_models",
+      "safety",
+      "official"
+    ],
+    "author": "Anthropic",
+    "source": "anthropic.com",
+    "date": "2026-12-13",
+    "score": 62
+  },
+  {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
       "open_source",
       "papers",
@@ -192,13 +158,13 @@
     ],
     "author": "Hugging Face",
     "source": "huggingface.co",
-    "date": "2026-12-12",
-    "score": 63
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "summary": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
       "open_source",
       "papers",
@@ -206,13 +172,96 @@
     ],
     "author": "Hugging Face",
     "source": "huggingface.co",
-    "date": "2026-12-12",
-    "score": 63
+    "date": "2026-12-13",
+    "score": 62
   },
   {
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
-    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "summary": "The Open Data Behind Nemotron Models 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-13",
+    "score": 62
+  },
+  {
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-13",
+    "score": 62
+  },
+  {
+    "title": "Phonon TTS now speaks 15 languages",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "summary": "Phonon TTS now speaks 15 languages 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-13",
+    "score": 62
+  },
+  {
+    "title": "Accelerating Color’s beta development with open models",
+    "url": "https://huggingface.co/blog/color-speech",
+    "summary": "Accelerating Color’s beta development with open models 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-13",
+    "score": 62
+  },
+  {
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-13",
+    "score": 62
+  },
+  {
+    "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
+    "url": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
+    "summary": "The ElevenLabs API's new official SDKs for Rust, Go, Java, C#, Ruby, and PHP, generated from the same OpenAPI spec as the Python and TypeScript SDKs.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-13",
+    "score": 61
+  },
+  {
+    "title": "Why dim software factories are the way forward",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+    "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
     "tags": [
       "ai",
       "research",
@@ -220,59 +269,7 @@
     ],
     "author": "MIT Technology Review AI",
     "source": "technologyreview.com",
-    "date": "2026-12-12",
-    "score": 63
-  },
-  {
-    "title": "Accelerating protection against post-quantum attacks",
-    "url": "https://elevenlabs.io/blog/post-quantum",
-    "summary": "Hybrid post-quantum key exchange now protects connections to ElevenAPI, ElevenCreative, and ElevenAgents phone lines that carry customers' voice data",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-12",
-    "score": 62
-  },
-  {
-    "title": "How to migrate a voice agent or speech to text provider",
-    "url": "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider",
-    "summary": "Learn how to migrate a voice agent or speech to text provider with minimal downtime, from testing and traffic splitting to SIP trunking and rollback.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-12",
-    "score": 62
-  },
-  {
-    "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
-    "url": "https://elevenlabs.io/blog/spring-financial",
-    "summary": "Spring Financial uses ElevenAgents to guide customers toward qualifying for loans, cutting cost per funded account by 58% and going live in 45 days.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-12",
-    "score": 62
-  },
-  {
-    "title": "How our AI customer success manager improved response time by 96%",
-    "url": "https://elevenlabs.io/blog/ai-csm",
-    "summary": "We used ElevenAgents to build El, our AI CSM,. El is now a single front door to customer requests, solving 45% on its own.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-12",
-    "score": 62
+    "date": "2026-12-13",
+    "score": 61
   }
 ]

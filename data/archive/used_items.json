@@ -35556,5 +35556,205 @@
     "cluster_id": "elevenlabs_io_656bc26b",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_aba05043bcd36f87",
+    "canonical_url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+    "dedupe_key": "d5e766d068aa64ea",
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "issue_date": "2026-12-13",
+    "cluster_id": "langchain_com_4d86444b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ae24baecf4e37d74",
+    "canonical_url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+    "dedupe_key": "7f0749fb9dc65581",
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "issue_date": "2026-12-13",
+    "cluster_id": "langchain_com_926b039b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_be11862a598abcc4",
+    "canonical_url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+    "dedupe_key": "7e3b33238072752e",
+    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "issue_date": "2026-12-13",
+    "cluster_id": "langchain_com_639695bd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0d33cb37f68f0bfd",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+    "dedupe_key": "2555a65fbff592f4",
+    "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+    "issue_date": "2026-12-13",
+    "cluster_id": "lennysnewsletter_com_c3d5d68e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3f84a62b97b636b3",
+    "canonical_url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+    "dedupe_key": "546ae12645fc9ca1",
+    "title": "Enterprise conversational AI buyer's guide for voice agents",
+    "issue_date": "2026-12-13",
+    "cluster_id": "elevenlabs_io_f0542d70",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_17b09f670f62a421",
+    "canonical_url": "https://elevenlabs.io/blog/great-learning",
+    "dedupe_key": "a66a18b65396a5f6",
+    "title": "Great Learning builds an AI-assisted salesforce with ElevenAgents",
+    "issue_date": "2026-12-13",
+    "cluster_id": "elevenlabs_io_7e01a1a8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a87cbc87fa90bcf6",
+    "canonical_url": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
+    "dedupe_key": "6a127307bc44c436",
+    "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
+    "issue_date": "2026-12-13",
+    "cluster_id": "elevenlabs_io_d290ac1f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b98cd1a966d6429a",
+    "canonical_url": "https://elevenlabs.io/blog/cars24",
+    "dedupe_key": "4f6d8d11097e2df4",
+    "title": "Cars24 uses ElevenAgents to power India’s largest voice-driven car retail operation",
+    "issue_date": "2026-12-13",
+    "cluster_id": "elevenlabs_io_c72e0e2a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8c12520a5786ab0a",
+    "canonical_url": "https://elevenlabs.io/blog/facile-it-agents",
+    "dedupe_key": "7af88464bb44e295",
+    "title": "Facile.it now checks 100% of back-office cases with ElevenAgents, up from about 10%",
+    "issue_date": "2026-12-13",
+    "cluster_id": "elevenlabs_io_391160cc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a5dc2bf68930b2e7",
+    "canonical_url": "https://elevenlabs.io/blog/prima",
+    "dedupe_key": "e976da3ec9d552aa",
+    "title": "Prima cuts repeat calls in half on key customer requests with AI voice agents",
+    "issue_date": "2026-12-13",
+    "cluster_id": "elevenlabs_io_17b7e85b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_23bd6a6880153bb8",
+    "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
+    "dedupe_key": "3199f588949a0986",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "issue_date": "2026-12-13",
+    "cluster_id": "anthropic_com_5843c1cb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1f6fa2e4f8412221",
+    "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
+    "dedupe_key": "858302c4eb0c8ee5",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "issue_date": "2026-12-13",
+    "cluster_id": "huggingface_co_f9765c4d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6dd27a60e3783385",
+    "canonical_url": "https://huggingface.co/blog/hf-s3ream",
+    "dedupe_key": "1ddebaeb356d6fb2",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "issue_date": "2026-12-13",
+    "cluster_id": "huggingface_co_d03634ee",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ce85fc7d20507f7e",
+    "canonical_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "dedupe_key": "19a7609ade1d342a",
+    "title": "The Open Data Behind Nemotron Models",
+    "issue_date": "2026-12-13",
+    "cluster_id": "huggingface_co_9af7af9f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9ff47878a621b44d",
+    "canonical_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "dedupe_key": "d2337b96603ead24",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "issue_date": "2026-12-13",
+    "cluster_id": "huggingface_co_56e2d52e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_dd8201311575eb83",
+    "canonical_url": "https://huggingface.co/blog/phonon-15-languages",
+    "dedupe_key": "4a62d6fcdacbd13d",
+    "title": "Phonon TTS now speaks 15 languages",
+    "issue_date": "2026-12-13",
+    "cluster_id": "huggingface_co_ef0b8dd6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3d19b28b30a280e4",
+    "canonical_url": "https://huggingface.co/blog/color-speech",
+    "dedupe_key": "2c8f02beb42a03dc",
+    "title": "Accelerating Color’s beta development with open models",
+    "issue_date": "2026-12-13",
+    "cluster_id": "huggingface_co_54757633",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7dd98976c73e4467",
+    "canonical_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "dedupe_key": "ddd6a81d877e8b6d",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "issue_date": "2026-12-13",
+    "cluster_id": "huggingface_co_c8a7c6be",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0784705d1aada267",
+    "canonical_url": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
+    "dedupe_key": "db2b4fbae24d42cc",
+    "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
+    "issue_date": "2026-12-13",
+    "cluster_id": "elevenlabs_io_4de4e7fd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3e6446d9b0afa2f3",
+    "canonical_url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+    "dedupe_key": "94dc0d26dfdcbeaa",
+    "title": "Why dim software factories are the way forward",
+    "issue_date": "2026-12-13",
+    "cluster_id": "technologyreview_com_3dd75018",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
