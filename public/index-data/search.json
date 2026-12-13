@@ -1,50 +1,22 @@
 [
   {
-    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
-    "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
-    "summary": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval allenai • 5 days ago • 18",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "summary": "Hugging Face – Blog · SPECTER3: Embeddings for scientific search and patent retrieval allenai • 5 days ago • 18",
     "tags": [
-      "agents",
-      "rag",
-      "framework"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-13",
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-14",
     "score": 65
   },
   {
-    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
-    "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
-    "summary": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-13",
-    "score": 65
-  },
-  {
-    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
-    "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
-    "summary": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-13",
-    "score": 64
-  },
-  {
-    "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-    "summary": "Community Wisdom 309",
+    "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+    "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+    "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, &#8220;dancing bearware,&#8221; and the two things every great product team does",
     "tags": [
       "product",
       "growth",
@@ -52,216 +24,13 @@
     ],
     "author": "Lenny's Newsletter",
     "source": "lennysnewsletter.com",
-    "date": "2026-12-13",
-    "score": 64
-  },
-  {
-    "title": "Enterprise conversational AI buyer's guide for voice agents",
-    "url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
-    "summary": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "score": 62
   },
   {
-    "title": "Great Learning builds an AI-assisted salesforce with ElevenAgents",
-    "url": "https://elevenlabs.io/blog/great-learning",
-    "summary": "How Great Learning used ElevenAgents to hold 15,000+ voice conversations across four markets, with live handover to human program advisors.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
-    "url": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
-    "summary": "Build a banking voice agent to verify cardholders, open disputes, freeze cards, with guardrails, tests and compliance, using ElevenAgents Architect.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Cars24 uses ElevenAgents to power India’s largest voice-driven car retail operation",
-    "url": "https://elevenlabs.io/blog/cars24",
-    "summary": "How Cars24 uses ElevenAgents to increase conversions, reduce operational gaps, and standardize quality across 300+ hubs.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Facile.it now checks 100% of back-office cases with ElevenAgents, up from about 10%",
-    "url": "https://elevenlabs.io/blog/facile-it-agents",
-    "summary": "Facile.it uses ElevenAgents to check every back-office case, up from about 10%, and connect insurance callers to support right away.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Prima cuts repeat calls in half on key customer requests with AI voice agents",
-    "url": "https://elevenlabs.io/blog/prima",
-    "summary": "Prima, a European insurer with 5 million customers, runs inbound calls and WhatsApp car insurance quotes on one ElevenAgents platform.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "summary": "Newsroom \\ Anthropic · Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "tags": [
-      "ai_models",
-      "safety",
-      "official"
-    ],
-    "author": "Anthropic",
-    "source": "anthropic.com",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "url": "https://huggingface.co/blog/training-swarms-part-2",
-    "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "url": "https://huggingface.co/blog/hf-s3ream",
-    "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "The Open Data Behind Nemotron Models",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "summary": "The Open Data Behind Nemotron Models 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Phonon TTS now speaks 15 languages",
-    "url": "https://huggingface.co/blog/phonon-15-languages",
-    "summary": "Phonon TTS now speaks 15 languages 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Accelerating Color’s beta development with open models",
-    "url": "https://huggingface.co/blog/color-speech",
-    "summary": "Accelerating Color’s beta development with open models 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-13",
-    "score": 62
-  },
-  {
-    "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
-    "url": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
-    "summary": "The ElevenLabs API's new official SDKs for Rust, Go, Java, C#, Ruby, and PHP, generated from the same OpenAPI spec as the Python and TypeScript SDKs.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-13",
-    "score": 61
-  },
-  {
-    "title": "Why dim software factories are the way forward",
-    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
-    "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+    "title": "Fraud prevention as a catalyst for growth",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
     "tags": [
       "ai",
       "research",
@@ -269,7 +38,170 @@
     ],
     "author": "MIT Technology Review AI",
     "source": "technologyreview.com",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "score": 61
+  },
+  {
+    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+    "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns",
+    "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+    "tags": [
+      "strategy",
+      "tech",
+      "business"
+    ],
+    "author": "Stratechery",
+    "source": "stratechery.com",
+    "date": "2026-12-14",
+    "score": 61
+  },
+  {
+    "title": "Tue, 8 Dec 2026",
+    "url": "https://arxiv.org/list/cs.AI/recent?skip=800&amp%3Bshow=50",
+    "summary": "Artificial Intelligence · Tue, 8 Dec 2026",
+    "tags": [
+      "paper",
+      "ai",
+      "arxiv"
+    ],
+    "author": "arXiv CS AI",
+    "source": "arxiv.org",
+    "date": "2026-12-14",
+    "score": 60
+  },
+  {
+    "title": "ElevenLabs debuts its first compilation album composed entirely of voices restored by AI",
+    "url": "https://elevenlabs.io/blog/impact-album",
+    "summary": "ElevenLabs releases Impact Album, Volume 1 on ElevenMusic, with seven artists singing in voices restored or created by AI after voice loss.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups",
+    "url": "https://elevenlabs.io/blog/san-francisco-giants",
+    "summary": "The San Francisco Giants partnerships team uses Flows in ElevenCreative to create signage mockups for about 200 brands.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "Pocket FM gives 550,000 writers tools to produce audio series with ElevenLabs",
+    "url": "https://elevenlabs.io/blog/pocket-fm",
+    "summary": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "What is an SDK? A practical guide to faster development",
+    "url": "https://elevenlabs.io/blog/what-is-an-sdk",
+    "summary": "Learn what an SDK is, how it works, and how it differs from an API. See SDK examples for voice AI in Python, JavaScript, and Swift. What is an SDK guide",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "ElevenLabs partners with Eurobank to enhance AI-powered customer service",
+    "url": "https://elevenlabs.io/blog/eurobank",
+    "summary": "ElevenLabs and Eurobank, Greece's largest banking group, partner to enhance EVA, the bank's virtual assistant, with natural, real-time AI voice conversations.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "An Interview With Mark Gurman About Covering Apple&#8217;s Past and Future",
+    "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future",
+    "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
+    "tags": [
+      "strategy",
+      "tech",
+      "business"
+    ],
+    "author": "Stratechery",
+    "source": "stratechery.com",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "Thu, 10 Dec 2026",
+    "url": "https://arxiv.org/list/cs.CL/recent?skip=100&amp%3Bshow=50",
+    "summary": "Computation and Language · Thu, 10 Dec 2026",
+    "tags": [
+      "paper",
+      "nlp",
+      "arxiv"
+    ],
+    "author": "arXiv CS CL",
+    "source": "arxiv.org",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "Wed, 9 Dec 2026",
+    "url": "https://arxiv.org/list/cs.CL/recent?skip=150&amp%3Bshow=50",
+    "summary": "Computation and Language · Wed, 9 Dec 2026",
+    "tags": [
+      "paper",
+      "nlp",
+      "arxiv"
+    ],
+    "author": "arXiv CS CL",
+    "source": "arxiv.org",
+    "date": "2026-12-14",
+    "score": 59
+  },
+  {
+    "title": "2026.50: Apple, Apps, and AI",
+    "url": "https://stratechery.com/2026/apple-apps-and-ai",
+    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+    "tags": [
+      "strategy",
+      "tech",
+      "business"
+    ],
+    "author": "Stratechery",
+    "source": "stratechery.com",
+    "date": "2026-12-14",
+    "score": 58
+  },
+  {
+    "title": "iOS and AI, The App Inversion, AI Abstraction",
+    "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction",
+    "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+    "tags": [
+      "strategy",
+      "tech",
+      "business"
+    ],
+    "author": "Stratechery",
+    "source": "stratechery.com",
+    "date": "2026-12-14",
+    "score": 58
   }
 ]
