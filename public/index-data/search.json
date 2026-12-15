@@ -1,36 +1,293 @@
 [
   {
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval allenai • 5 days ago • 18",
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "summary": "Hugging Face – Blog · SPECTER3: Embeddings for scientific search and patent retrieval allenai • 5 days ago • 18",
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+    "summary": "NVIDIA Technical Blog · Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
     "tags": [
-      "open_source",
-      "papers",
-      "models"
+      "gpu",
+      "inference",
+      "ai_infra"
     ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-14",
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-15",
+    "score": 72
+  },
+  {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-15",
+    "score": 70
+  },
+  {
+    "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+    "summary": "DeepSeek V4.1 Flash 1214 is now available on AI Gateway. The December 14 update improves coding, computer use, and multi-step agent workflows. The model supports parallel tool calls, allowing an agent to request several operations in one turn. Compared with Flash 1017, DeepSeek reports shorter end-to-end task times with similar output lengths. Computer use requires an agent harness, computer-control tools, and the appropriate permissions. Zero Data Retention is available thro",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-15",
+    "score": 69
+  },
+  {
+    "title": "Meet Skydive Product Dec 14, 2026",
+    "url": "https://openai.com/index/meet-skydive",
+    "summary": "OpenAI News | OpenAI · Meet Skydive Product Dec 14, 2026",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-15",
+    "score": 68
+  },
+  {
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-15",
+    "score": 68
+  },
+  {
+    "title": "Vercel Agent can now clean up Vercel Flags",
+    "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+    "summary": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add --vercel-agent to have Vercel Agent open the pull request for you to review and merge. You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days. Verc",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-15",
+    "score": 68
+  },
+  {
+    "title": "Preserving human understanding in the age of superintelligence Company Dec 14, 2026",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "summary": "OpenAI News | OpenAI · Preserving human understanding in the age of superintelligence Company Dec 14, 2026",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-15",
+    "score": 67
+  },
+  {
+    "title": "Is insurance the answer? Intelligence Age Dec 14, 2026",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "summary": "OpenAI News | OpenAI · Is insurance the answer? Intelligence Age Dec 14, 2026",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-15",
+    "score": 67
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-15",
+    "score": 67
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "tags": [
+      "ai_models",
+      "official",
+      "research",
+      "developer"
+    ],
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-15",
+    "score": 67
+  },
+  {
+    "title": "Introducing Polly: Your AI Agent Engineer",
+    "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+    "summary": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-15",
+    "score": 67
+  },
+  {
+    "title": "Dec 14, 2026 Engineering Training Data: High Quality Labels at Scale Read",
+    "url": "https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale",
+    "summary": "Blog – LlamaIndex · Dec 14, 2026 Engineering Training Data: High Quality Labels at Scale Read",
+    "tags": [
+      "rag",
+      "agents",
+      "framework"
+    ],
+    "author": "LlamaIndex",
+    "source": "llamaindex.ai",
+    "date": "2026-12-15",
+    "score": 67
+  },
+  {
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+    "summary": "NVIDIA Technical Blog · NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-15",
+    "score": 66
+  },
+  {
+    "title": "Vercel Terraform provider supports OIDC token exchange",
+    "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+    "summary": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token. To authenticate with OIDC, create a Vercel CLI OIDC policy that matches your workload and grants the permissions Terraform needs. Set team in the provider and pass the OIDC token with oidc_token or oidc_t",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-15",
+    "score": 66
+  },
+  {
+    "title": "How Qida's agents run 60% of its caregiver selection interviews",
+    "url": "https://elevenlabs.io/blog/qida",
+    "summary": "Qida uses ElevenAgents on voice and WhatsApp to run 60% of caregiver interviews and complete 77% of paperwork, gaining 24% more capacity.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-15",
     "score": 65
   },
   {
-    "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-    "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-    "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, &#8220;dancing bearware,&#8221; and the two things every great product team does",
+    "title": "AI for Education",
+    "url": "https://research.google/research-areas/ai-for-education",
+    "summary": "Google Research - Explore Our Latest Research in Science and AI · AI for Education",
     "tags": [
-      "product",
-      "growth",
-      "startup"
+      "google",
+      "ai",
+      "official"
     ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-14",
-    "score": 62
+    "author": "Google AI",
+    "source": "research.google",
+    "date": "2026-12-15",
+    "score": 65
   },
   {
-    "title": "Fraud prevention as a catalyst for growth",
-    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
-    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
+    "title": "Builds now finish 8s faster at P99",
+    "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+    "summary": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects with larger build outputs see the biggest time savings. For Vercel’s documentation site, for example, this reduced production build times by 1 minute 25 seconds. The improvement applies automatically across all plans. If your custom build scripts hardcode /vercel/path0 or /vercel/",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-15",
+    "score": 65
+  },
+  {
+    "title": "Polly is generally available everywhere you work in LangSmith",
+    "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+    "summary": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-15",
+    "score": 65
+  },
+  {
+    "title": "Call center metrics that improve customer experience",
+    "url": "https://elevenlabs.io/blog/call-center-metrics",
+    "summary": "Learn which key call center metrics to track for human and AI agents, from service level and customer satisfaction to automated resolution and escalations.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-15",
+    "score": 64
+  },
+  {
+    "title": "How we rebuilt LangSmith Chat into a persistent agent",
+    "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+    "summary": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-15",
+    "score": 64
+  },
+  {
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
     "tags": [
       "ai",
       "research",
@@ -38,170 +295,21 @@
     ],
     "author": "MIT Technology Review AI",
     "source": "technologyreview.com",
-    "date": "2026-12-14",
-    "score": 61
+    "date": "2026-12-15",
+    "score": 64
   },
   {
-    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-    "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns",
-    "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+    "title": "Test connections from Secure Compute networks",
+    "url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+    "summary": "You can now run DNS resolution and TCP connection tests on your Secure Compute network directly from the Vercel dashboard. Previously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you start a test in the dashboard, Vercel runs it from each of the selected network's two private subnets. The subnets are in different Availability Zones, and you get a result from each. You can test a public host or a private ",
     "tags": [
-      "strategy",
-      "tech",
-      "business"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-14",
-    "score": 61
-  },
-  {
-    "title": "Tue, 8 Dec 2026",
-    "url": "https://arxiv.org/list/cs.AI/recent?skip=800&amp%3Bshow=50",
-    "summary": "Artificial Intelligence · Tue, 8 Dec 2026",
-    "tags": [
-      "paper",
-      "ai",
-      "arxiv"
-    ],
-    "author": "arXiv CS AI",
-    "source": "arxiv.org",
-    "date": "2026-12-14",
-    "score": 60
-  },
-  {
-    "title": "ElevenLabs debuts its first compilation album composed entirely of voices restored by AI",
-    "url": "https://elevenlabs.io/blog/impact-album",
-    "summary": "ElevenLabs releases Impact Album, Volume 1 on ElevenMusic, with seven artists singing in voices restored or created by AI after voice loss.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups",
-    "url": "https://elevenlabs.io/blog/san-francisco-giants",
-    "summary": "The San Francisco Giants partnerships team uses Flows in ElevenCreative to create signage mockups for about 200 brands.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "Pocket FM gives 550,000 writers tools to produce audio series with ElevenLabs",
-    "url": "https://elevenlabs.io/blog/pocket-fm",
-    "summary": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "What is an SDK? A practical guide to faster development",
-    "url": "https://elevenlabs.io/blog/what-is-an-sdk",
-    "summary": "Learn what an SDK is, how it works, and how it differs from an API. See SDK examples for voice AI in Python, JavaScript, and Swift. What is an SDK guide",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "ElevenLabs partners with Eurobank to enhance AI-powered customer service",
-    "url": "https://elevenlabs.io/blog/eurobank",
-    "summary": "ElevenLabs and Eurobank, Greece's largest banking group, partner to enhance EVA, the bank's virtual assistant, with natural, real-time AI voice conversations.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "An Interview With Mark Gurman About Covering Apple&#8217;s Past and Future",
-    "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future",
-    "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "Thu, 10 Dec 2026",
-    "url": "https://arxiv.org/list/cs.CL/recent?skip=100&amp%3Bshow=50",
-    "summary": "Computation and Language · Thu, 10 Dec 2026",
-    "tags": [
-      "paper",
-      "nlp",
-      "arxiv"
-    ],
-    "author": "arXiv CS CL",
-    "source": "arxiv.org",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "Wed, 9 Dec 2026",
-    "url": "https://arxiv.org/list/cs.CL/recent?skip=150&amp%3Bshow=50",
-    "summary": "Computation and Language · Wed, 9 Dec 2026",
-    "tags": [
-      "paper",
-      "nlp",
-      "arxiv"
-    ],
-    "author": "arXiv CS CL",
-    "source": "arxiv.org",
-    "date": "2026-12-14",
-    "score": 59
-  },
-  {
-    "title": "2026.50: Apple, Apps, and AI",
-    "url": "https://stratechery.com/2026/apple-apps-and-ai",
-    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-14",
-    "score": 58
-  },
-  {
-    "title": "iOS and AI, The App Inversion, AI Abstraction",
-    "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction",
-    "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-14",
-    "score": 58
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-15",
+    "score": 63
   }
 ]

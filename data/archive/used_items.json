@@ -35906,5 +35906,225 @@
     "cluster_id": "stratechery_com_77f89176",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b767f92aaeceb0d4",
+    "canonical_url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt",
+    "dedupe_key": "93615fe4d37318e0",
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "issue_date": "2026-12-15",
+    "cluster_id": "developer_nvidia_com_a5e58b01",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_494381b03f3b4102",
+    "canonical_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "dedupe_key": "9bf53616011f4e28",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "issue_date": "2026-12-15",
+    "cluster_id": "openai_com_15180ad0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_72f9b16564fd15fd",
+    "canonical_url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+    "dedupe_key": "228df082152700ac",
+    "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+    "issue_date": "2026-12-15",
+    "cluster_id": "vercel_com_3ef268df",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_832c51ab70914097",
+    "canonical_url": "https://openai.com/index/meet-skydive",
+    "dedupe_key": "59f104b2a994fec7",
+    "title": "Meet Skydive Product Dec 14, 2026",
+    "issue_date": "2026-12-15",
+    "cluster_id": "openai_com_f86eb8b4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_081dc04e7f28170d",
+    "canonical_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "dedupe_key": "7117e5b0aee34081",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "issue_date": "2026-12-15",
+    "cluster_id": "openai_com_db5b2f90",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ef07beaa17805f14",
+    "canonical_url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+    "dedupe_key": "9b1f0e7c24f7bd75",
+    "title": "Vercel Agent can now clean up Vercel Flags",
+    "issue_date": "2026-12-15",
+    "cluster_id": "vercel_com_3b73bbc7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0dd4cebc5eb9febf",
+    "canonical_url": "https://openai.com/index/preserving-human-understanding",
+    "dedupe_key": "f2dbb6af5df3a524",
+    "title": "Preserving human understanding in the age of superintelligence Company Dec 14, 2026",
+    "issue_date": "2026-12-15",
+    "cluster_id": "openai_com_7b3f19b0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_734ec1ce28bc8f69",
+    "canonical_url": "https://openai.com/index/is-insurance-the-answer",
+    "dedupe_key": "012d1687a04be40b",
+    "title": "Is insurance the answer? Intelligence Age Dec 14, 2026",
+    "issue_date": "2026-12-15",
+    "cluster_id": "openai_com_95b8dd92",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c073cbb981e86600",
+    "canonical_url": "https://openai.com/index/norad-tracks-santa-2026",
+    "dedupe_key": "3ff2d0d26a2168f4",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "issue_date": "2026-12-15",
+    "cluster_id": "openai_com_f94bcd72",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c8a69ca444e81f07",
+    "canonical_url": "https://openai.com/business/customer-stories/mixi-codex",
+    "dedupe_key": "69d546128b0bb9f0",
+    "title": "How teams across MIXI build software with Codex",
+    "issue_date": "2026-12-15",
+    "cluster_id": "openai_com_871685fd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e06fecadec54b671",
+    "canonical_url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+    "dedupe_key": "7180d331e0bbfa3b",
+    "title": "Introducing Polly: Your AI Agent Engineer",
+    "issue_date": "2026-12-15",
+    "cluster_id": "langchain_com_d1c0c157",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f2b05556a0fd98a5",
+    "canonical_url": "https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale",
+    "dedupe_key": "bcd0aa9c9ae49ed0",
+    "title": "Dec 14, 2026 Engineering Training Data: High Quality Labels at Scale Read",
+    "issue_date": "2026-12-15",
+    "cluster_id": "llamaindex_ai_755d80c5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cd1fdeaf113d5baf",
+    "canonical_url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+    "dedupe_key": "eb4da8dc9930de9e",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "issue_date": "2026-12-15",
+    "cluster_id": "developer_nvidia_com_5216f0fd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4a6ff66b85bb8ae0",
+    "canonical_url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+    "dedupe_key": "6024462beeaced0c",
+    "title": "Vercel Terraform provider supports OIDC token exchange",
+    "issue_date": "2026-12-15",
+    "cluster_id": "vercel_com_53f242bc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4f09959493c05c68",
+    "canonical_url": "https://elevenlabs.io/blog/qida",
+    "dedupe_key": "15b03349e78ec17c",
+    "title": "How Qida's agents run 60% of its caregiver selection interviews",
+    "issue_date": "2026-12-15",
+    "cluster_id": "elevenlabs_io_1d25c184",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_596b0a050bc6ba11",
+    "canonical_url": "https://research.google/research-areas/ai-for-education",
+    "dedupe_key": "e61a19b42abf24a1",
+    "title": "AI for Education",
+    "issue_date": "2026-12-15",
+    "cluster_id": "research_google_1415da77",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a365a869b5bc7a70",
+    "canonical_url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+    "dedupe_key": "ad9154e9f1aac8f5",
+    "title": "Builds now finish 8s faster at P99",
+    "issue_date": "2026-12-15",
+    "cluster_id": "vercel_com_65122fcb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6a064a04bd5bf1c6",
+    "canonical_url": "https://www.langchain.com/blog/polly-langsmith-ga",
+    "dedupe_key": "9970281f071c0754",
+    "title": "Polly is generally available everywhere you work in LangSmith",
+    "issue_date": "2026-12-15",
+    "cluster_id": "langchain_com_616b0b2d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e91f95bca0cedb46",
+    "canonical_url": "https://elevenlabs.io/blog/call-center-metrics",
+    "dedupe_key": "c3e4df5db190d392",
+    "title": "Call center metrics that improve customer experience",
+    "issue_date": "2026-12-15",
+    "cluster_id": "elevenlabs_io_5f05668d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_97fd7442dac0b6c4",
+    "canonical_url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+    "dedupe_key": "65b39900baa96ddb",
+    "title": "How we rebuilt LangSmith Chat into a persistent agent",
+    "issue_date": "2026-12-15",
+    "cluster_id": "langchain_com_debeb4fe",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_13e7a9d3efe6d3c9",
+    "canonical_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+    "dedupe_key": "e197f7fcb42c6df6",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "issue_date": "2026-12-15",
+    "cluster_id": "technologyreview_com_b98c46a3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_19cbdaf1838c9925",
+    "canonical_url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+    "dedupe_key": "71baa3b0a18a9f58",
+    "title": "Test connections from Secure Compute networks",
+    "issue_date": "2026-12-15",
+    "cluster_id": "vercel_com_e1b6e848",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
