@@ -1,22 +1,8 @@
 [
   {
-    "title": "Nov 23, 2026 Product Research Introducing OCRia-nano-1 Read",
-    "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1",
-    "summary": "Blog – LlamaIndex · Nov 23, 2026 Product Research Introducing OCRia-nano-1 Read",
-    "tags": [
-      "rag",
-      "agents",
-      "framework"
-    ],
-    "author": "LlamaIndex",
-    "source": "llamaindex.ai",
-    "date": "2026-12-16",
-    "score": 72
-  },
-  {
-    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
-    "summary": "NVIDIA Technical Blog · NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+    "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+    "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
     "tags": [
       "gpu",
       "inference",
@@ -24,26 +10,42 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-16",
-    "score": 71
+    "date": "2026-12-17",
+    "score": 69
   },
   {
-    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+    "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+    "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+    "summary": "DeepSeek V4.1 Flash 1214 is now available as a featured model in Vercel Token Pass , with parallel tool calling and a 1M-token context window. If you already use deepseek/deepseek-v4.1-flash , your requests now use the 1214 weights instead of 1017. No configuration changes are needed. Token Pass Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit for featured models . Use it in any coding agent or app connected ",
     "tags": [
-      "ai_coding",
-      "developer_tools"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "GitHub Copilot",
-    "source": "blog.github.com",
-    "date": "2026-12-16",
-    "score": 70
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-17",
+    "score": 69
   },
   {
-    "title": "AI use is accelerating. So is the gap between companies. Company Dec 15, 2026",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "summary": "OpenAI News | OpenAI · AI use is accelerating. So is the gap between companies. Company Dec 15, 2026",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "summary": "Lyria 4: Evolving music generation into co-production 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "tags": [
+      "research",
+      "multimodal",
+      "science",
+      "official"
+    ],
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-17",
+    "score": 68
+  },
+  {
+    "title": "The judgement bubble Intelligence Age Dec 15, 2026",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "summary": "OpenAI News | OpenAI · The judgement bubble Intelligence Age Dec 15, 2026",
     "tags": [
       "ai_models",
       "official",
@@ -52,227 +54,237 @@
     ],
     "author": "OpenAI",
     "source": "openai.com",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "score": 67
   },
   {
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "summary": "Building Robust and Domain-Adapted Tabular Foundation Models 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Dynamic Weird Machine Programming Research Dec 15, 2026",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "OpenAI News | OpenAI · Dynamic Weird Machine Programming Research Dec 15, 2026",
     "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-16",
-    "score": 63
-  },
-  {
-    "title": "New in ElevenAgents Architect: self-improving mode, goals, reports, and more",
-    "url": "https://elevenlabs.io/blog/new-in-elevenagents-architect",
-    "summary": "Set a goal and ElevenAgents Architect analyzes your conversations and proposes agent changes, routines and campaigns to reach it.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-16",
-    "score": 62
-  },
-  {
-    "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents",
-    "url": "https://elevenlabs.io/blog/motorway",
-    "summary": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-16",
-    "score": 62
-  },
-  {
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-16",
-    "score": 62
-  },
-  {
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "url": "https://huggingface.co/blog/phonon-small",
-    "summary": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-16",
-    "score": 62
-  },
-  {
-    "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-    "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
-    "tags": [
-      "product",
-      "growth",
-      "startup"
-    ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-16",
-    "score": 62
-  },
-  {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
-    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
-    "tags": [
-      "ai",
+      "ai_models",
+      "official",
       "research",
-      "society"
+      "developer"
     ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-16",
-    "score": 61
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-17",
+    "score": 67
   },
   {
-    "title": "We might be easier to clone than we think",
-    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "tags": [
-      "ai",
+      "ai_models",
+      "official",
       "research",
-      "society"
+      "developer"
     ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-16",
-    "score": 61
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-17",
+    "score": 67
   },
   {
-    "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-    "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-    "summary": "Listen now | How Google went from &#8220;cooked&#8221; to releasing the model of the year with Neon",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
     "tags": [
-      "product",
-      "growth",
-      "startup"
+      "ai_models",
+      "official",
+      "research",
+      "developer"
     ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-16",
-    "score": 61
+    "author": "OpenAI",
+    "source": "openai.com",
+    "date": "2026-12-17",
+    "score": 67
   },
   {
-    "title": "Mon, 14 Dec 2026",
-    "url": "https://arxiv.org/list/cs.AI/recent?skip=450&amp%3Bshow=50",
-    "summary": "Artificial Intelligence · Mon, 14 Dec 2026",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "summary": "Advancing frontier cyber defense with Gemini Titanium 是 Google DeepMind 当日抓取到的公开新增条目。",
     "tags": [
-      "paper",
-      "ai",
-      "arxiv"
+      "research",
+      "multimodal",
+      "science",
+      "official"
     ],
-    "author": "arXiv CS AI",
-    "source": "arxiv.org",
-    "date": "2026-12-16",
-    "score": 60
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-17",
+    "score": 66
   },
   {
-    "title": "Fri, 11 Dec 2026",
-    "url": "https://arxiv.org/list/cs.AI/recent?skip=700&amp%3Bshow=50",
-    "summary": "Artificial Intelligence · Fri, 11 Dec 2026",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "summary": "How Gemini 4 is helping scientists accelerate their research 是 Google DeepMind 当日抓取到的公开新增条目。",
     "tags": [
-      "paper",
-      "ai",
-      "arxiv"
+      "research",
+      "multimodal",
+      "science",
+      "official"
     ],
-    "author": "arXiv CS AI",
-    "source": "arxiv.org",
-    "date": "2026-12-16",
-    "score": 60
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-17",
+    "score": 66
   },
   {
-    "title": "The world's first dubbing model that can sing",
-    "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
-    "summary": "Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "summary": "Gemini Decision 2: A frontier decision model 是 Google DeepMind 当日抓取到的公开新增条目。",
     "tags": [
-      "voice_ai",
-      "audio"
+      "research",
+      "multimodal",
+      "science",
+      "official"
     ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-16",
-    "score": 59
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-17",
+    "score": 66
   },
   {
-    "title": "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka",
-    "url": "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou",
-    "summary": "ElevenLabs opens its first office in India, in Bengaluru, and signs a second MOU with the Government of Karnataka",
+    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+    "summary": "NVIDIA Technical Blog · Build Your Next AI Project Using Open Models on NVIDIA Jetson",
     "tags": [
-      "voice_ai",
-      "audio"
+      "gpu",
+      "inference",
+      "ai_infra"
     ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-16",
-    "score": 59
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-17",
+    "score": 66
   },
   {
-    "title": "arXiv:2611.19840",
-    "url": "https://arxiv.org/abs/2611.19840",
-    "summary": "Computation and Language · arXiv:2611.19840",
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+    "summary": "NVIDIA Technical Blog · What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
     "tags": [
-      "paper",
-      "nlp",
-      "arxiv"
+      "gpu",
+      "inference",
+      "ai_infra"
     ],
-    "author": "arXiv CS CL",
-    "source": "arxiv.org",
-    "date": "2026-12-16",
-    "score": 59
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-17",
+    "score": 66
   },
   {
-    "title": "The Lakers RSN Deal, The MLB Lockout",
-    "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout",
-    "summary": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
+    "title": "Security Review now supports scheduled Deep Scans",
+    "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+    "summary": "Vercel Security Review can now run Deep Scans on a schedule. A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that haven’t changed since their last review, so repeat runs can cost less. Managing schedules Pro and Enterprise teams can have up to 20 schedules. Timing: Scans run daily, weekly, or monthly at a time you choose. Scan history: Scheduled runs appear alongside manual runs under Scans . S",
     "tags": [
-      "strategy",
-      "tech",
-      "business"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-16",
-    "score": 58
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-17",
+    "score": 66
   },
   {
-    "title": "AI Computers",
-    "url": "https://stratechery.com/2026/ai-computers",
-    "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+    "title": "Python 3.15 is now available on Vercel",
+    "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+    "summary": "Python 3.15 is now available for builds and Vercel Functions. This release includes: Lazy imports: Mark an import as lazy and Python won’t load the module until your code first uses it. Async tasks: Once you have the result you need, you can cancel the remaining tasks in a group with asyncio.TaskGroup.cancel() . Base64: Encoding and decoding are both faster in Python’s standard library. Using Python 3.15 Your project continues to use the Python version that you’ve already con",
     "tags": [
-      "strategy",
-      "tech",
-      "business"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-16",
-    "score": 58
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-17",
+    "score": 66
+  },
+  {
+    "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+    "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+    "summary": "Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. Both models have a 131K-token context window and support SVG icon generation and editing, tool calling, prompt caching, and reasoning. Arrow 2.5 can also use reference SVGs to create icons that match an existing set’s colors, line endin",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-17",
+    "score": 65
+  },
+  {
+    "title": "How we built raven-1 to evaluate million-token agent trajectories",
+    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+    "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-17",
+    "score": 65
+  },
+  {
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-17",
+    "score": 64
+  },
+  {
+    "title": "Protein binder design with Deep Agents and open-weight models",
+    "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+    "summary": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-17",
+    "score": 64
+  },
+  {
+    "title": "Big Ideas 2027: Part 2",
+    "url": "https://a16z.com/newsletter/big-ideas-2027-part-2",
+    "summary": "AI a16z | Andreessen Horowitz · Big Ideas 2027: Part 2",
+    "tags": [
+      "investment",
+      "startup",
+      "thesis"
+    ],
+    "author": "a16z AI",
+    "source": "a16z.com",
+    "date": "2026-12-17",
+    "score": 64
+  },
+  {
+    "title": "Big Ideas 2027: Part 1",
+    "url": "https://a16z.com/newsletter/big-ideas-2027-part-1",
+    "summary": "AI a16z | Andreessen Horowitz · Big Ideas 2027: Part 1",
+    "tags": [
+      "investment",
+      "startup",
+      "thesis"
+    ],
+    "author": "a16z AI",
+    "source": "a16z.com",
+    "date": "2026-12-17",
+    "score": 64
   }
 ]

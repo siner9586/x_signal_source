@@ -36326,5 +36326,205 @@
     "cluster_id": "stratechery_com_8b4209c5",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3603a7f568cc2d92",
+    "canonical_url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+    "dedupe_key": "3610accacc4668ee",
+    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+    "issue_date": "2026-12-17",
+    "cluster_id": "developer_nvidia_com_84d69f0b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e92d477c5a661b96",
+    "canonical_url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+    "dedupe_key": "fc6494cc54e9b09b",
+    "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+    "issue_date": "2026-12-17",
+    "cluster_id": "vercel_com_629a3552",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3ad0959fd51b6e34",
+    "canonical_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "dedupe_key": "ff29e23279465f1c",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "issue_date": "2026-12-17",
+    "cluster_id": "deepmind_google_93860768",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ca57104a0e766b87",
+    "canonical_url": "https://openai.com/index/the-judgement-bubble",
+    "dedupe_key": "179512e2581b5eb8",
+    "title": "The judgement bubble Intelligence Age Dec 15, 2026",
+    "issue_date": "2026-12-17",
+    "cluster_id": "openai_com_6400c5e7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b2576fa62bf0da75",
+    "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "dedupe_key": "ef068296bc6a2c8a",
+    "title": "Dynamic Weird Machine Programming Research Dec 15, 2026",
+    "issue_date": "2026-12-17",
+    "cluster_id": "openai_com_02d1c7c5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_45ea206df924d874",
+    "canonical_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "dedupe_key": "b01c585efb894890",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "issue_date": "2026-12-17",
+    "cluster_id": "openai_com_0903a9b3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1e1638e97e1511b3",
+    "canonical_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "dedupe_key": "e30c1fcce9382123",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "issue_date": "2026-12-17",
+    "cluster_id": "openai_com_7c05ef78",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_052a3b971f780714",
+    "canonical_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "dedupe_key": "358e82802378c3f2",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "issue_date": "2026-12-17",
+    "cluster_id": "deepmind_google_24f621ae",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_047471a150e2d297",
+    "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "dedupe_key": "20afeb943c029580",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "issue_date": "2026-12-17",
+    "cluster_id": "deepmind_google_3cf4f816",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7331ad0276e27411",
+    "canonical_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "dedupe_key": "ff9c464c64293ccd",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "issue_date": "2026-12-17",
+    "cluster_id": "deepmind_google_ab2676f5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5fccd3623b6f176f",
+    "canonical_url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+    "dedupe_key": "2b30032c718c9862",
+    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "issue_date": "2026-12-17",
+    "cluster_id": "developer_nvidia_com_b6d237c0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_134a6892fbb25637",
+    "canonical_url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+    "dedupe_key": "849c8d78966d9a39",
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "issue_date": "2026-12-17",
+    "cluster_id": "developer_nvidia_com_32392b01",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e1f817834c474b92",
+    "canonical_url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+    "dedupe_key": "91c18f9b6e7e273a",
+    "title": "Security Review now supports scheduled Deep Scans",
+    "issue_date": "2026-12-17",
+    "cluster_id": "vercel_com_31d9629c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d949266545f4eb1c",
+    "canonical_url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+    "dedupe_key": "7550abd73e494943",
+    "title": "Python 3.15 is now available on Vercel",
+    "issue_date": "2026-12-17",
+    "cluster_id": "vercel_com_d1a2b7a3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f4fe704fcfa0336d",
+    "canonical_url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+    "dedupe_key": "677ee82a39c9117e",
+    "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+    "issue_date": "2026-12-17",
+    "cluster_id": "vercel_com_569392f4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4a6c22294fae51eb",
+    "canonical_url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+    "dedupe_key": "f3c9410040ab510b",
+    "title": "How we built raven-1 to evaluate million-token agent trajectories",
+    "issue_date": "2026-12-17",
+    "cluster_id": "langchain_com_4b7b0392",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_67117fa320b02a62",
+    "canonical_url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "dedupe_key": "5d2a462610b52e79",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "issue_date": "2026-12-17",
+    "cluster_id": "langchain_com_ba470858",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fee5f8a311d5fe04",
+    "canonical_url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+    "dedupe_key": "330fb36fb9e42aa3",
+    "title": "Protein binder design with Deep Agents and open-weight models",
+    "issue_date": "2026-12-17",
+    "cluster_id": "langchain_com_dae581cd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3a9913a3c0ed5cbc",
+    "canonical_url": "https://a16z.com/newsletter/big-ideas-2027-part-2",
+    "dedupe_key": "ec5c9b9b5248ed85",
+    "title": "Big Ideas 2027: Part 2",
+    "issue_date": "2026-12-17",
+    "cluster_id": "a16z_com_2bcdc786",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2eeb33735b494187",
+    "canonical_url": "https://a16z.com/newsletter/big-ideas-2027-part-1",
+    "dedupe_key": "4fae37737978879f",
+    "title": "Big Ideas 2027: Part 1",
+    "issue_date": "2026-12-17",
+    "cluster_id": "a16z_com_5bb74325",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
