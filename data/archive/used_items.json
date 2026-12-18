@@ -36526,5 +36526,215 @@
     "cluster_id": "a16z_com_5bb74325",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4797bbabd413374e",
+    "canonical_url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+    "dedupe_key": "90b454934a4a8f73",
+    "title": "Dec 14, 2026 Research Evals BackOfficeBench: Can AI Agents Run a Back Office? Read",
+    "issue_date": "2026-12-18",
+    "cluster_id": "llamaindex_ai_f3b8ea81",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d2e9c81fc4fd8831",
+    "canonical_url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+    "dedupe_key": "487112d57fe19f6c",
+    "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+    "issue_date": "2026-12-18",
+    "cluster_id": "developer_nvidia_com_b3e27885",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1efdba103b4a2853",
+    "canonical_url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+    "dedupe_key": "36fe82a9a9b87ead",
+    "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+    "issue_date": "2026-12-18",
+    "cluster_id": "developer_nvidia_com_ba598d75",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4088697e1fa4d8fd",
+    "canonical_url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+    "dedupe_key": "4f591d8f0b829b0c",
+    "title": "Agent Plugins 1.1 brings portable hooks to agents",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_fd2b8bfc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_84953687ac576b85",
+    "canonical_url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+    "dedupe_key": "015ff0a791274cb9",
+    "title": "Patching the Linux kernel for 99% faster build cache initialization",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_5ad34e34",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e0171368aec8cf50",
+    "canonical_url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+    "dedupe_key": "34a4ff3fc3d8a94c",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_a106a4df",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_70f994c42d656b4b",
+    "canonical_url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+    "dedupe_key": "876c2ab4665a78aa",
+    "title": "Making the web agent-native with WebMCP",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_61818c5e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7d6e98a1108ef32b",
+    "canonical_url": "https://openai.com/index/global-post-election-report",
+    "dedupe_key": "781effa31e233a4a",
+    "title": "Global post-election report",
+    "issue_date": "2026-12-18",
+    "cluster_id": "openai_com_1fd57b32",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2fcd94676926a727",
+    "canonical_url": "https://openai.com/business/customer-stories/perfectted",
+    "dedupe_key": "afc3f0a9e66724b2",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "issue_date": "2026-12-18",
+    "cluster_id": "openai_com_dded6489",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b5a08dbcb266e1b1",
+    "canonical_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "dedupe_key": "69a8977961371b04",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "issue_date": "2026-12-18",
+    "cluster_id": "openai_com_2046d18e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7398b4d6331a1b0c",
+    "canonical_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+    "dedupe_key": "3e892a3e0542b78d",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "issue_date": "2026-12-18",
+    "cluster_id": "blog_github_com_7f8f5998",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ae863437dcebfdd7",
+    "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+    "dedupe_key": "9dfa48e2f26cd7a5",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "issue_date": "2026-12-18",
+    "cluster_id": "blog_github_com_4de3390b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5c26e346f4cc2a18",
+    "canonical_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "dedupe_key": "d2d2810ce5b97c0e",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "issue_date": "2026-12-18",
+    "cluster_id": "deepmind_google_f9053e03",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_02a64f64eb9b99d5",
+    "canonical_url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+    "dedupe_key": "bbd1b8db47b7aa9a",
+    "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+    "issue_date": "2026-12-18",
+    "cluster_id": "developer_nvidia_com_0c800123",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_313b1e6516a81261",
+    "canonical_url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl",
+    "dedupe_key": "996583beb04bd42f",
+    "title": "Flexible Floating Point Precision and Analysis in CCCL",
+    "issue_date": "2026-12-18",
+    "cluster_id": "developer_nvidia_com_5accfd28",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_50e5bb28cae68f36",
+    "canonical_url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+    "dedupe_key": "d54bd301466c7715",
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "issue_date": "2026-12-18",
+    "cluster_id": "developer_nvidia_com_e2921e91",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b521ad052cc3c0bd",
+    "canonical_url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance",
+    "dedupe_key": "fda91cb6bdecf28c",
+    "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+    "issue_date": "2026-12-18",
+    "cluster_id": "developer_nvidia_com_009f5737",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_15cb97a094bdf673",
+    "canonical_url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+    "dedupe_key": "dba24aa451323e7d",
+    "title": "Workflow SDK now supports unlimited events per run",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_456c3efe",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9ee898b950338edd",
+    "canonical_url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+    "dedupe_key": "f4e23f33bf7bed74",
+    "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_f2f0b2ac",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cb7d74e4a0ab2e52",
+    "canonical_url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+    "dedupe_key": "ef5e80fc5d9a925c",
+    "title": "HarnessAgent v2 adds durable execution",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_d6cbe36b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9762efa36e903892",
+    "canonical_url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
+    "dedupe_key": "398f9718929dc43c",
+    "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
+    "issue_date": "2026-12-18",
+    "cluster_id": "vercel_com_d6604227",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

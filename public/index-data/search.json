@@ -1,8 +1,22 @@
 [
   {
-    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-    "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
-    "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
+    "title": "Dec 14, 2026 Research Evals BackOfficeBench: Can AI Agents Run a Back Office? Read",
+    "url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+    "summary": "Blog – LlamaIndex · Dec 14, 2026 Research Evals BackOfficeBench: Can AI Agents Run a Back Office? Read",
+    "tags": [
+      "rag",
+      "agents",
+      "framework"
+    ],
+    "author": "LlamaIndex",
+    "source": "llamaindex.ai",
+    "date": "2026-12-18",
+    "score": 73
+  },
+  {
+    "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+    "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+    "summary": "NVIDIA Technical Blog · Ground Agents in Business Context with NVIDIA Auto-Ontology",
     "tags": [
       "gpu",
       "inference",
@@ -10,13 +24,27 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 69
   },
   {
-    "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
-    "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
-    "summary": "DeepSeek V4.1 Flash 1214 is now available as a featured model in Vercel Token Pass , with parallel tool calling and a 1M-token context window. If you already use deepseek/deepseek-v4.1-flash , your requests now use the 1214 weights instead of 1017. No configuration changes are needed. Token Pass Token Pass is an Early Access subscription for Pro teams. For $30 per team per month, you get $150 in monthly credit for featured models . Use it in any coding agent or app connected ",
+    "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+    "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+    "summary": "NVIDIA Technical Blog · Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-18",
+    "score": 69
+  },
+  {
+    "title": "Agent Plugins 1.1 brings portable hooks to agents",
+    "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+    "summary": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot , Google Antigravity , Grok Build (formerly Cursor) , and Kiro . Portable hooks Agent Plugins defines a shared package format for plugins that work across compatible agent clients.",
     "tags": [
       "sdk",
       "ai_infra",
@@ -24,28 +52,55 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 69
   },
   {
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-    "summary": "Lyria 4: Evolving music generation into co-production 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "title": "Patching the Linux kernel for 99% faster build cache initialization",
+    "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+    "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI are measured in milliseconds . The faster we turn code into a live URL, the faster you and your agents can verify it and ship it to your users. So, over the last 18 months, we have fixated on the performance of our build and deployment infrastructure: We cut build in",
     "tags": [
-      "research",
-      "multimodal",
-      "science",
-      "official"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-17",
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-18",
     "score": 68
   },
   {
-    "title": "The judgement bubble Intelligence Age Dec 15, 2026",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "summary": "OpenAI News | OpenAI · The judgement bubble Intelligence Age Dec 15, 2026",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+    "summary": "Gemini Live 1 and Gemini Live Duplex 1 from Google are now available on AI Gateway. Both are real-time audio and video conversation models with more than 2,000 expressive voices, live camera and screen understanding, automatic implicit context caching, Google Search grounding, and SynthID audio watermarks. Gemini Live 1 ( google/gemini-live-1 ) is built for production voice agents across 70+ languages, with stronger multilingual task completion, consistent speech over long se",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-18",
+    "score": 68
+  },
+  {
+    "title": "Making the web agent-native with WebMCP",
+    "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+    "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls search , contact_support , or add_to_cart instead of guessing which button to click. As of December 2026, WebMCP is experimental and available through origin trials in Chrome and Edge. What is WebMCP? WebMCP tools run in the active tab",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-18",
+    "score": 68
+  },
+  {
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
     "tags": [
       "ai_models",
       "official",
@@ -54,13 +109,13 @@
     ],
     "author": "OpenAI",
     "source": "openai.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 67
   },
   {
-    "title": "Dynamic Weird Machine Programming Research Dec 15, 2026",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "summary": "OpenAI News | OpenAI · Dynamic Weird Machine Programming Research Dec 15, 2026",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
     "tags": [
       "ai_models",
       "official",
@@ -69,13 +124,13 @@
     ],
     "author": "OpenAI",
     "source": "openai.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 67
   },
   {
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
     "tags": [
       "ai_models",
       "official",
@@ -84,28 +139,39 @@
     ],
     "author": "OpenAI",
     "source": "openai.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 67
   },
   {
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
     "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
+      "ai_coding",
+      "developer_tools"
     ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-17",
+    "author": "GitHub Copilot",
+    "source": "blog.github.com",
+    "date": "2026-12-18",
     "score": 67
   },
   {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-    "summary": "Advancing frontier cyber defense with Gemini Titanium 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+    "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+    "tags": [
+      "ai_coding",
+      "developer_tools"
+    ],
+    "author": "GitHub Copilot",
+    "source": "blog.github.com",
+    "date": "2026-12-18",
+    "score": 67
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 是 Google DeepMind 当日抓取到的公开新增条目。",
     "tags": [
       "research",
       "multimodal",
@@ -114,43 +180,13 @@
     ],
     "author": "Google DeepMind",
     "source": "deepmind.google",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 66
   },
   {
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-    "summary": "How Gemini 4 is helping scientists accelerate their research 是 Google DeepMind 当日抓取到的公开新增条目。",
-    "tags": [
-      "research",
-      "multimodal",
-      "science",
-      "official"
-    ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-17",
-    "score": 66
-  },
-  {
-    "title": "Gemini Decision 2: A frontier decision model",
-    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-    "summary": "Gemini Decision 2: A frontier decision model 是 Google DeepMind 当日抓取到的公开新增条目。",
-    "tags": [
-      "research",
-      "multimodal",
-      "science",
-      "official"
-    ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-17",
-    "score": 66
-  },
-  {
-    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
-    "summary": "NVIDIA Technical Blog · Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+    "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+    "summary": "NVIDIA Technical Blog · Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
     "tags": [
       "gpu",
       "inference",
@@ -158,13 +194,13 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 66
   },
   {
-    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
-    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
-    "summary": "NVIDIA Technical Blog · What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "title": "Flexible Floating Point Precision and Analysis in CCCL",
+    "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl",
+    "summary": "NVIDIA Technical Blog · Flexible Floating Point Precision and Analysis in CCCL",
     "tags": [
       "gpu",
       "inference",
@@ -172,13 +208,41 @@
     ],
     "author": "NVIDIA AI",
     "source": "developer.nvidia.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 66
   },
   {
-    "title": "Security Review now supports scheduled Deep Scans",
-    "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
-    "summary": "Vercel Security Review can now run Deep Scans on a schedule. A scheduled scan can cover an entire GitHub repository or just one Vercel project connected to it. Deep Scans skip groups of files that haven’t changed since their last review, so repeat runs can cost less. Managing schedules Pro and Enterprise teams can have up to 20 schedules. Timing: Scans run daily, weekly, or monthly at a time you choose. Scan history: Scheduled runs appear alongside manual runs under Scans . S",
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+    "summary": "NVIDIA Technical Blog · Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-18",
+    "score": 66
+  },
+  {
+    "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+    "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance",
+    "summary": "NVIDIA Technical Blog · Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+    "tags": [
+      "gpu",
+      "inference",
+      "ai_infra"
+    ],
+    "author": "NVIDIA AI",
+    "source": "developer.nvidia.com",
+    "date": "2026-12-18",
+    "score": 66
+  },
+  {
+    "title": "Workflow SDK now supports unlimited events per run",
+    "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+    "summary": "Workflow SDK runs can now opt into the QuickJS runtime , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default 25,000-event limit on Vercel no longer applies. This fits runs that accumulate events without a natural end, like agents and chat sessions that process one message at a time, or workflows that poll in a loop. Why durable execution engines cap event logs Durable ex",
     "tags": [
       "sdk",
       "ai_infra",
@@ -186,13 +250,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 66
   },
   {
-    "title": "Python 3.15 is now available on Vercel",
-    "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
-    "summary": "Python 3.15 is now available for builds and Vercel Functions. This release includes: Lazy imports: Mark an import as lazy and Python won’t load the module until your code first uses it. Async tasks: Once you have the result you need, you can cancel the remaining tasks in a group with asyncio.TaskGroup.cancel() . Base64: Encoding and decoding are both faster in Python’s standard library. Using Python 3.15 Your project continues to use the Python version that you’ve already con",
+    "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+    "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+    "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf. Legal plays a central role in earning that trust, and today we're welcoming Mark Mildenberger to lead the team as our Chief Legal Officer. A legal team that moves as fast as our customers Mark joins us after more than 14 years at AWS, where he saw quarterly revenue grow from under $1 billion to $46 billion. He built the commercial legal team fr",
     "tags": [
       "sdk",
       "ai_infra",
@@ -200,13 +264,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "score": 66
   },
   {
-    "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
-    "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
-    "summary": "Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. Both models have a 131K-token context window and support SVG icon generation and editing, tool calling, prompt caching, and reasoning. Arrow 2.5 can also use reference SVGs to create icons that match an existing set’s colors, line endin",
+    "title": "HarnessAgent v2 adds durable execution",
+    "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+    "summary": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes. v2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable ToolLoopAgent . To enable durability, give the agent a stable id and pass a durable World to the world constructor option. Without world , runs remain no",
     "tags": [
       "sdk",
       "ai_infra",
@@ -214,77 +278,21 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
+    "score": 66
+  },
+  {
+    "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
+    "summary": "Muse Image 2.0 and Muse Video 2.0 from Meta are now available on AI Gateway. Muse Image 2.0 generates and edits images from text and reference images. Muse Video 2.0 generates 720p clips from 4 to 30 seconds, with sound, from a prompt and optional reference images, videos and audio. Edit or combine up to 10 input images in one request, referenced in the prompt as @Image1 , @Image2 , and so on Better text rendering, with people and products that stay recognizable across images",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-18",
     "score": 65
-  },
-  {
-    "title": "How we built raven-1 to evaluate million-token agent trajectories",
-    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-    "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-17",
-    "score": 65
-  },
-  {
-    "title": "raven-1: a model for evaluating agent trajectories",
-    "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-    "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-17",
-    "score": 64
-  },
-  {
-    "title": "Protein binder design with Deep Agents and open-weight models",
-    "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
-    "summary": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-17",
-    "score": 64
-  },
-  {
-    "title": "Big Ideas 2027: Part 2",
-    "url": "https://a16z.com/newsletter/big-ideas-2027-part-2",
-    "summary": "AI a16z | Andreessen Horowitz · Big Ideas 2027: Part 2",
-    "tags": [
-      "investment",
-      "startup",
-      "thesis"
-    ],
-    "author": "a16z AI",
-    "source": "a16z.com",
-    "date": "2026-12-17",
-    "score": 64
-  },
-  {
-    "title": "Big Ideas 2027: Part 1",
-    "url": "https://a16z.com/newsletter/big-ideas-2027-part-1",
-    "summary": "AI a16z | Andreessen Horowitz · Big Ideas 2027: Part 1",
-    "tags": [
-      "investment",
-      "startup",
-      "thesis"
-    ],
-    "author": "a16z AI",
-    "source": "a16z.com",
-    "date": "2026-12-17",
-    "score": 64
   }
 ]
