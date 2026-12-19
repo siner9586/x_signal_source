@@ -36736,5 +36736,225 @@
     "cluster_id": "vercel_com_d6604227",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_128e130e3f71fed4",
+    "canonical_url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+    "dedupe_key": "d5009de295d02a7b",
+    "title": "Gemini Helium now available on AI Gateway",
+    "issue_date": "2026-12-19",
+    "cluster_id": "vercel_com_1d907c4e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_954fd40f2c3cbf1a",
+    "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
+    "dedupe_key": "280e2f787d628246",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026",
+    "issue_date": "2026-12-19",
+    "cluster_id": "openai_com_e6cdbfec",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1950c66b45e4ece5",
+    "canonical_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+    "dedupe_key": "df95c21130e328d1",
+    "title": "Token Pass now starts at $5 for up to $100 in tokens",
+    "issue_date": "2026-12-19",
+    "cluster_id": "vercel_com_9d0593d5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_252b77c1db821744",
+    "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "dedupe_key": "12eb5f1799dd865c",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "issue_date": "2026-12-19",
+    "cluster_id": "huggingface_co_eedaf9c3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9bdef4878a3ad267",
+    "canonical_url": "https://openai.com/index/market-beyond-your-means",
+    "dedupe_key": "99e63c3ed70c8577",
+    "title": "Market beyond your means Product Dec 18, 2026",
+    "issue_date": "2026-12-19",
+    "cluster_id": "openai_com_ebde373b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_281ea4de238a9ae2",
+    "canonical_url": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
+    "dedupe_key": "e55ab6c29baab523",
+    "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
+    "issue_date": "2026-12-19",
+    "cluster_id": "vercel_com_c94313eb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fc89828932ffc222",
+    "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "dedupe_key": "4014465308ddccc6",
+    "title": "How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026",
+    "issue_date": "2026-12-19",
+    "cluster_id": "openai_com_2abed4f8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e5e8cd88a7a53dea",
+    "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "dedupe_key": "2ba98dd1764df64b",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026",
+    "issue_date": "2026-12-19",
+    "cluster_id": "openai_com_a8949186",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_110de0d11d03b614",
+    "canonical_url": "https://openai.com/index/faster-inference-with-etched",
+    "dedupe_key": "c2abffe7231f706d",
+    "title": "From better models to faster inference with Etched",
+    "issue_date": "2026-12-19",
+    "cluster_id": "openai_com_ca58a7a4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f7fc9f3b17355c98",
+    "canonical_url": "https://openai.com/business/customer-stories/qodo",
+    "dedupe_key": "1c2b7f72648d164b",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "issue_date": "2026-12-19",
+    "cluster_id": "openai_com_564c4921",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_da7d9e02bc53510c",
+    "canonical_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+    "dedupe_key": "284fc399812aa72f",
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "issue_date": "2026-12-19",
+    "cluster_id": "blog_github_com_62cf32c8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0c0be917e42bc4a5",
+    "canonical_url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+    "dedupe_key": "0291bded3bab3101",
+    "title": "Building a CLI for coding agents",
+    "issue_date": "2026-12-19",
+    "cluster_id": "langchain_com_de1c1d93",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_aef779598b6ff496",
+    "canonical_url": "https://deepmind.google/blog/introducing-gemini-helium",
+    "dedupe_key": "0beba9cbc70dc75a",
+    "title": "Introducing Gemini Helium",
+    "issue_date": "2026-12-19",
+    "cluster_id": "deepmind_google_3a8f3d1f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4e32e9a64cd51843",
+    "canonical_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+    "dedupe_key": "d497bb2fcf8c3e64",
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "issue_date": "2026-12-19",
+    "cluster_id": "developer_nvidia_com_c4671158",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c01a43bf8a7b67cc",
+    "canonical_url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+    "dedupe_key": "1d7e2e52830d51aa",
+    "title": "Timelines and audit logs for Vercel Alerts",
+    "issue_date": "2026-12-19",
+    "cluster_id": "vercel_com_2f985639",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a2cf5622ed0dddb7",
+    "canonical_url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+    "dedupe_key": "d072c14cf1cb2a95",
+    "title": "raven-1 now available on AI Gateway for free",
+    "issue_date": "2026-12-19",
+    "cluster_id": "vercel_com_436799be",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1c3aef4ade83af36",
+    "canonical_url": "https://elevenlabs.io/blog/dubbing-translation",
+    "dedupe_key": "e569331c5989e323",
+    "title": "How a dub knows how long each line has to be",
+    "issue_date": "2026-12-19",
+    "cluster_id": "elevenlabs_io_706e0739",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0454f7347ef756b7",
+    "canonical_url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+    "dedupe_key": "77836c29392b5bf0",
+    "title": "Vercel Cron Jobs will migrate to Schedules",
+    "issue_date": "2026-12-19",
+    "cluster_id": "vercel_com_1c38094d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6f8a94246e04ef6b",
+    "canonical_url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+    "dedupe_key": "d40784d2410eda48",
+    "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+    "issue_date": "2026-12-19",
+    "cluster_id": "vercel_com_ba0437fa",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_20f2ce2bf0b388a7",
+    "canonical_url": "https://elevenlabs.io/blog/ai-agent-use-cases-banking",
+    "dedupe_key": "9b8740bc5d373bae",
+    "title": "AI agent use cases in banking: what to automate and how",
+    "issue_date": "2026-12-19",
+    "cluster_id": "elevenlabs_io_c5defcc2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_46c359cee375a202",
+    "canonical_url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies",
+    "dedupe_key": "978fbc6b4d38d90f",
+    "title": "Announcing YC Top Companies 2026",
+    "issue_date": "2026-12-19",
+    "cluster_id": "ycombinator_com_98386fc4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d7179705eaff8576",
+    "canonical_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+    "dedupe_key": "1d0e9b4db2a5f61a",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "issue_date": "2026-12-19",
+    "cluster_id": "technologyreview_com_e4170d3c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
