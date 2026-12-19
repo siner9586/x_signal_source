@@ -36956,5 +36956,215 @@
     "cluster_id": "technologyreview_com_e4170d3c",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_911a347513c5a148",
+    "canonical_url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+    "dedupe_key": "973373af43e28f0b",
+    "title": "Muse Glimmer 1.5 now available on AI Gateway",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_7d749d66",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_42d137b3f31984e8",
+    "canonical_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "dedupe_key": "f1fd1d686b986753",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "issue_date": "2026-12-20",
+    "cluster_id": "openai_com_eeddf27c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_bef4dd8a24162f76",
+    "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "dedupe_key": "f2d54d11211c18f1",
+    "title": "Expanding our safeguards on AI research",
+    "issue_date": "2026-12-20",
+    "cluster_id": "anthropic_com_85c81425",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_92b7c0e63555b62e",
+    "canonical_url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+    "dedupe_key": "09122368640f751c",
+    "title": "Run Android in Vercel Sandbox",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_cce3e7e8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9d8fd09a9ffa7409",
+    "canonical_url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "dedupe_key": "ca0c3d74fafdecda",
+    "title": "Patterns for building persistent agents",
+    "issue_date": "2026-12-20",
+    "cluster_id": "langchain_com_c7afa31e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d7f18d6cc707b0fe",
+    "canonical_url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce",
+    "dedupe_key": "953cba61df2b81f0",
+    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "issue_date": "2026-12-20",
+    "cluster_id": "stratechery_com_612b0f57",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b33e7a45d9a7dbb8",
+    "canonical_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+    "dedupe_key": "b8f098753f166868",
+    "title": "Holiday bundle: $10 for Pro and Token Pass",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_c65e0ecf",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_aa295b9441cc01e5",
+    "canonical_url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+    "dedupe_key": "76a58d8fce9f9ee1",
+    "title": "Kling 4.5 Preview now available on AI Gateway",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_d642d662",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d52fb1ee816a3e35",
+    "canonical_url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+    "dedupe_key": "a33920b3668a90bc",
+    "title": "Seedance 2.6 now available on AI Gateway",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_5792d8e4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fad4931cedd78008",
+    "canonical_url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+    "dedupe_key": "886d9f2dbb84b9a9",
+    "title": "Observability Plus no longer counts cache writes as CDN Requests",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_4c3dffe2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_56ce90ab91772507",
+    "canonical_url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+    "dedupe_key": "de41356615499cb5",
+    "title": "Audited ZDR is now live on AI Gateway",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_94523da0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_75115fd244908e16",
+    "canonical_url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+    "dedupe_key": "06a2fb1b4597fb9f",
+    "title": "Vercel Flags now shows SDK key usage",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_6b26aff6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_62877aaa47284cfe",
+    "canonical_url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+    "dedupe_key": "cb19e9af2c2a7a78",
+    "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_f30997bd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_123d2dbb8d58ec5d",
+    "canonical_url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+    "dedupe_key": "19ce3e2ac9877ce9",
+    "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_8d3c61b5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_779f939cd03caf0a",
+    "canonical_url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+    "dedupe_key": "fb3436eb2fbef1c7",
+    "title": "You can now sign in to Vercel with your Claude account",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_37706a71",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3763f1afb88b3862",
+    "canonical_url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+    "dedupe_key": "e78c9d18cd4c4713",
+    "title": "How we make Vercel Flags fast",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_a12a696d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_97c597340f034fa5",
+    "canonical_url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+    "dedupe_key": "79f77d06a6d3893b",
+    "title": "Vercel now supports Git repositories hosted on Entire",
+    "issue_date": "2026-12-20",
+    "cluster_id": "vercel_com_ac1c9027",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_25c0856399d4d596",
+    "canonical_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "dedupe_key": "1dcfed44d0985f0f",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "issue_date": "2026-12-20",
+    "cluster_id": "huggingface_co_a2d86c84",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3a8f2c1d0c009165",
+    "canonical_url": "https://elevenlabs.io/blog/voice-agent-downtime",
+    "dedupe_key": "7803068e08f406d2",
+    "title": "Voice agent downtime: Causes, fixes, and your response plan",
+    "issue_date": "2026-12-20",
+    "cluster_id": "elevenlabs_io_a6e63646",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_318fe4e11dae63a4",
+    "canonical_url": "https://www.anthropic.com/news/safeguards",
+    "dedupe_key": "d6e925c385227ef9",
+    "title": "Safeguards",
+    "issue_date": "2026-12-20",
+    "cluster_id": "anthropic_com_32ef7cad",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_916fc37b854c62e3",
+    "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "dedupe_key": "ad16c9bff9be4461",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "issue_date": "2026-12-20",
+    "cluster_id": "huggingface_co_faec9997",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

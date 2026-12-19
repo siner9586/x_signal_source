@@ -1,8 +1,8 @@
 [
   {
-    "title": "Gemini Helium now available on AI Gateway",
-    "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
-    "summary": "Gemini Helium from Google ( google/gemini-helium ) is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation. Coding and subagents: Suited for targeted edits, bug fixes, UI iteration, and parallel tool calls when a larger reasoning model is more than the task needs. 1M-token multimodal context: Handles text, images, video, and PDFs with too",
+    "title": "Muse Glimmer 1.5 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+    "summary": "Muse Glimmer 1.5 from Meta is now available on AI Gateway. It is a 30B dense open-weight model that improves on Muse Glimmer 1.0 at coding and multi-step agentic tasks, with shorter reasoning traces and fewer tool calls. The context window grows from 131K to 1M tokens, and video is now a native input alongside text and images. It supports tool calling, structured outputs, and prompt caching, and always reasons Use meta/muse-glimmer-1.5 as the model name: To use it in Claude C",
     "tags": [
       "sdk",
       "ai_infra",
@@ -10,13 +10,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-19",
-    "score": 72
+    "date": "2026-12-20",
+    "score": 71
   },
   {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "summary": "OpenAI News | OpenAI · Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
     "tags": [
       "ai_models",
       "official",
@@ -25,56 +25,27 @@
     ],
     "author": "OpenAI",
     "source": "openai.com",
-    "date": "2026-12-19",
-    "score": 70
-  },
-  {
-    "title": "Token Pass now starts at $5 for up to $100 in tokens",
-    "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
-    "summary": "Vercel Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway . It now comes in two tiers, available on Hobby and Pro: Token Pass ($5/month): Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window (starting on your first request). Token Pass Plus ($20/month): Up to $200 in monthly model usage with no five-hour cap. Token Pass works in any coding agent or app connected to AI Gateway, including fx , Pi ",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "score": 69
   },
   {
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-19",
-    "score": 69
-  },
-  {
-    "title": "Market beyond your means Product Dec 18, 2026",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "summary": "OpenAI News | OpenAI · Market beyond your means Product Dec 18, 2026",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "summary": "Newsroom \\ Anthropic · Expanding our safeguards on AI research",
     "tags": [
       "ai_models",
-      "official",
-      "research",
-      "developer"
+      "safety",
+      "official"
     ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-19",
-    "score": 68
+    "author": "Anthropic",
+    "source": "anthropic.com",
+    "date": "2026-12-20",
+    "score": 66
   },
   {
-    "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
-    "url": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
-    "summary": "Muse Realtime Voice 1.0 from Meta ( meta/muse-realtime-voice-1.0 ) is now available on AI Gateway. It is a speech-to-speech model for agentic voice conversations that listens, replies in a natural voice, and transcribes both sides. Asynchronous delegation: Hand off lookups, reasoning, or actions to your backend or a Muse text model while keeping the conversation going. Fast thinking: Runs lightweight reasoning before speaking for better instruction following at low latency. C",
+    "title": "Run Android in Vercel Sandbox",
+    "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+    "summary": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1 , so you don’t need an emulator. The image uses screen-relay to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard. It also includes Android Debug Bridge ( adb ), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal. Each example runs android-up to bo",
     "tags": [
       "sdk",
       "ai_infra",
@@ -82,86 +53,13 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-19",
-    "score": 68
+    "date": "2026-12-20",
+    "score": 66
   },
   {
-    "title": "How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "summary": "OpenAI News | OpenAI · How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-19",
-    "score": 67
-  },
-  {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "summary": "OpenAI News | OpenAI · Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-19",
-    "score": 67
-  },
-  {
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-19",
-    "score": 67
-  },
-  {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-19",
-    "score": 67
-  },
-  {
-    "title": "Adding custom CodeQL queries to Code Scanning",
-    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-    "tags": [
-      "ai_coding",
-      "developer_tools"
-    ],
-    "author": "GitHub Copilot",
-    "source": "blog.github.com",
-    "date": "2026-12-19",
-    "score": 67
-  },
-  {
-    "title": "Building a CLI for coding agents",
-    "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-    "summary": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API.",
+    "title": "Patterns for building persistent agents",
+    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
     "tags": [
       "agents",
       "rag",
@@ -169,146 +67,230 @@
     ],
     "author": "LangChain",
     "source": "langchain.com",
-    "date": "2026-12-19",
-    "score": 67
+    "date": "2026-12-20",
+    "score": 64
   },
   {
-    "title": "Introducing Gemini Helium",
-    "url": "https://deepmind.google/blog/introducing-gemini-helium",
-    "summary": "Introducing Gemini Helium 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce",
+    "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
     "tags": [
-      "research",
-      "multimodal",
-      "science",
+      "strategy",
+      "tech",
+      "business"
+    ],
+    "author": "Stratechery",
+    "source": "stratechery.com",
+    "date": "2026-12-20",
+    "score": 64
+  },
+  {
+    "title": "Holiday bundle: $10 for Pro and Token Pass",
+    "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+    "summary": "Eligible teams can get their first month of Vercel Pro and Token Pass for $10 . The offer includes: Up to $100 in tokens through Token Pass $20 of monthly infrastructure credit usage on the Pro plan One eligible domain free for the first year After the first month, the offer renews automatically at $25/month unless canceled. Additional usage, seats, and add-ons bill separately. Token credits only apply to eligible Token Pass models on AI Gateway. The offer runs from 1:30pm PS",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Kling 4.5 Preview now available on AI Gateway",
+    "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+    "summary": "Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video with native audio from a text prompt, a first frame, or a first and last frame. Clips run from 3 to 45 seconds at 24 frames per second, in 1080p or as lower-cost 480p drafts, with 21:9, 16:9, 4:3, 1:1, 3:4, and 9:16 aspect ratios. Prompts can be up to 52,000 English characters. For 720p, 4K, reference images, reference videos, or video editing, use Kling 4.",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Seedance 2.6 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+    "summary": "Seedance 2.6 from ByteDance ( bytedance/seedance-2.6 ) is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual consistency, video editing, and clip extension. Quality upgrades over Seedance 2.5: Follows sequences of actions, camera moves, and dialogue more closely, keeps fast motion steadier, preserves faces, clothing, and props across angles, and handles edits and extension",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Observability Plus no longer counts cache writes as CDN Requests",
+    "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+    "summary": "To align with CDN billing, Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events: Image Optimization cache writes no longer count as billable Observability Plus events. ISR cache writes now appear separately as ISR Writes events. For Pro teams using Flat Rate CDN, these ISR Writes events remain included through January 19, 2027. Starting January 20, they will be billed separately through Observability Plus at $1.20 per million event",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Audited ZDR is now live on AI Gateway",
+    "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+    "summary": "Audited ZDR is now live on AI Gateway . This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits. Enable Audited ZDR for your team in AI Gateway Settings under Restrictions with two modes: Standard: Includes independently audited providers, plus select cloud providers and frontier model developers with ZDR offerings. Strict: Limits routing and failover to providers with a published independent",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Vercel Flags now shows SDK key usage",
+    "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+    "summary": "Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it. With Vercel CLI 69.2.0 or later, run this from a linked project directory, replacing with the full hashKey from vercel flags sdk-keys list --json : type: embedded-entry-inline id: ca37b00df2f8bb33a0d30840 vercel flags sdk-keys revoke also checks for evaluations in the last three days and",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
+    "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+    "summary": "We now use ECDSA P-384 signing keys by default when issuing and renewing TLS certificates for custom domains on Vercel. This move from RSA-2048 to P-384 is part of our response to the NSA's December 2026 guidance on post-quantum cryptography, which accepts P-384 as a classical interim until post-quantum certificates are available. Browsers use these certificates to verify your site’s identity during the TLS handshake. P-384 raises your certificate key’s classical security str",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
+    "url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+    "summary": "Jev 1.16 from TypeSafe AI is now available on AI Gateway, with improved image and long-context handling. The model is 50% off through December 31, 2026. Pay $0.021 per million input tokens during the 50% off period , with output free. Jev 1.16 supports Zero Data Retention and No Training . Jev 1.16 is TypeSafe's first long-term support release, supported through at least December 16, 2028. A new version can return different probabilities for the same input. If you act on thre",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "You can now sign in to Vercel with your Claude account",
+    "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+    "summary": "You can now sign in to Vercel with your Claude account. To sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. Signing in and approving the connection are separate steps, so after you sign in, Vercel asks you to approve the connection. Once the connection is approved, \"Continue with Claude\" appears as a sign-in option on the Vercel and v0 sign-in and sign-up pages. If you already have a Vercel account, adding th",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "How we make Vercel Flags fast",
+    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+    "summary": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second. Evaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules change. Checking with the Flags service on every evaluation would make each request wai",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Vercel now supports Git repositories hosted on Entire",
+    "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+    "summary": "You can now connect repositories from Entire to Vercel. Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in Entire. Select Entire as your Git provider when you create a new project . For an existing project, connect your repository in Project Settings → Git . Learn more in the Vercel for Entire documentation . Read more",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-20",
+    "score": 63
+  },
+  {
+    "title": "Voice agent downtime: Causes, fixes, and your response plan",
+    "url": "https://elevenlabs.io/blog/voice-agent-downtime",
+    "summary": "Learn what causes voice agent downtime, how ElevenAgents handles LLM failures and capacity spikes, and how to build a failover plan that keeps calls moving",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-20",
+    "score": 62
+  },
+  {
+    "title": "Safeguards",
+    "url": "https://www.anthropic.com/news/safeguards",
+    "summary": "Newsroom \\ Anthropic · Safeguards",
+    "tags": [
+      "ai_models",
+      "safety",
       "official"
     ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-19",
-    "score": 66
+    "author": "Anthropic",
+    "source": "anthropic.com",
+    "date": "2026-12-20",
+    "score": 62
   },
   {
-    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
-    "summary": "NVIDIA Technical Blog · Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "gpu",
-      "inference",
-      "ai_infra"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "NVIDIA AI",
-    "source": "developer.nvidia.com",
-    "date": "2026-12-19",
-    "score": 66
-  },
-  {
-    "title": "Timelines and audit logs for Vercel Alerts",
-    "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
-    "summary": "You can now follow an issue from start to resolution in Vercel Alerts . Each alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished. Expand Alert Published or Critical Alert Published to see your monitor’s current notification destinations. On Enterprise, Audit Logs now record which destinations we targeted when we published the ale",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-19",
-    "score": 66
-  },
-  {
-    "title": "raven-1 now available on AI Gateway for free",
-    "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
-    "summary": "r aven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results. With a 5M-token context window, it takes long runs whole instead of making you truncate or summarize them, answers yes/no, multiple-choice, and score questions about them in one call, and returns probabilities rather ",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-19",
-    "score": 66
-  },
-  {
-    "title": "How a dub knows how long each line has to be",
-    "url": "https://elevenlabs.io/blog/dubbing-translation",
-    "summary": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-19",
-    "score": 65
-  },
-  {
-    "title": "Vercel Cron Jobs will migrate to Schedules",
-    "url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
-    "summary": "Vercel Cron Jobs are becoming Schedules . With Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own run history in the dashboard, and you can pause it or run it on demand without redeploying. You can also create Schedules dynamically via SDK, CLI, or API. Getting started Existing jobs will migrate automatically after June 30, 2027, once Schedules is generally available. Schedule",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-19",
-    "score": 65
-  },
-  {
-    "title": "Mistral 5 Flash and Nano now available on AI Gateway",
-    "url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
-    "summary": "Mistral 5 Flash and Mistral 5 Nano from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters, and Nano has 95B total and 7B active parameters. Both models always reason, with low, high, or max reasoning effort. They accept image and PDF input and support tool calling, structured outputs, and prompt caching. Use mistral/mistral-5-flash or mistral/mistral-5",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-19",
-    "score": 65
-  },
-  {
-    "title": "AI agent use cases in banking: what to automate and how",
-    "url": "https://elevenlabs.io/blog/ai-agent-use-cases-banking",
-    "summary": "Learn which AI agent use cases in banking to automate first, how to score each journey, and how to scale with Accenture and ElevenLabs.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-19",
-    "score": 64
-  },
-  {
-    "title": "Announcing YC Top Companies 2026",
-    "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies",
-    "summary": "Y Combinator · Announcing YC Top Companies 2026",
-    "tags": [
-      "startup",
-      "product",
-      "founder"
-    ],
-    "author": "Y Combinator",
-    "source": "ycombinator.com",
-    "date": "2026-12-19",
-    "score": 64
-  },
-  {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
-    "tags": [
-      "ai",
-      "research",
-      "society"
-    ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-19",
-    "score": 64
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-20",
+    "score": 62
   }
 ]
