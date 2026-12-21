@@ -1,79 +1,175 @@
 [
   {
-    "title": "Muse Glimmer 1.5 now available on AI Gateway",
-    "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
-    "summary": "Muse Glimmer 1.5 from Meta is now available on AI Gateway. It is a 30B dense open-weight model that improves on Muse Glimmer 1.0 at coding and multi-step agentic tasks, with shorter reasoning traces and fewer tool calls. The context window grows from 131K to 1M tokens, and video is now a native input alongside text and images. It supports tool calling, structured outputs, and prompt caching, and always reasons Use meta/muse-glimmer-1.5 as the model name: To use it in Claude C",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 71
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-21",
+    "score": 62
   },
   {
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "summary": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "ai_models",
-      "official",
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-21",
+    "score": 62
+  },
+  {
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "summary": "SmolSwarm: learning to collaborate through self-distillation 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-21",
+    "score": 62
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "summary": "Hugging Face Memo Series 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-21",
+    "score": 62
+  },
+  {
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere. 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-21",
+    "score": 62
+  },
+  {
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "summary": "Introducing Diffusers.js: local image, video and music generation in your browser 是 Hugging Face 当日抓取到的公开新增条目。",
+    "tags": [
+      "open_source",
+      "papers",
+      "models"
+    ],
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2026-12-21",
+    "score": 62
+  },
+  {
+    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+    "summary": "Community Wisdom 310",
+    "tags": [
+      "product",
+      "growth",
+      "startup"
+    ],
+    "author": "Lenny's Newsletter",
+    "source": "lennysnewsletter.com",
+    "date": "2026-12-21",
+    "score": 62
+  },
+  {
+    "title": "I want your feedback",
+    "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+    "summary": "Take the 2026 readers&#8217; survey&#8212;fabulous prizes await!",
+    "tags": [
+      "product",
+      "growth",
+      "startup"
+    ],
+    "author": "Lenny's Newsletter",
+    "source": "lennysnewsletter.com",
+    "date": "2026-12-21",
+    "score": 62
+  },
+  {
+    "title": "Introducing ElevenAPI Wrapped",
+    "url": "https://elevenlabs.io/blog/elevenapi-wrapped",
+    "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-21",
+    "score": 61
+  },
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+    "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+    "tags": [
+      "ai",
       "research",
-      "developer"
+      "society"
     ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-20",
-    "score": 69
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-21",
+    "score": 61
   },
   {
-    "title": "Expanding our safeguards on AI research",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "summary": "Newsroom \\ Anthropic · Expanding our safeguards on AI research",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
     "tags": [
-      "ai_models",
-      "safety",
-      "official"
+      "ai",
+      "research",
+      "society"
     ],
-    "author": "Anthropic",
-    "source": "anthropic.com",
-    "date": "2026-12-20",
-    "score": 66
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-21",
+    "score": 61
   },
   {
-    "title": "Run Android in Vercel Sandbox",
-    "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
-    "summary": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1 , so you don’t need an emulator. The image uses screen-relay to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard. It also includes Android Debug Bridge ( adb ), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal. Each example runs android-up to bo",
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "ai",
+      "research",
+      "society"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 66
+    "author": "MIT Technology Review AI",
+    "source": "technologyreview.com",
+    "date": "2026-12-21",
+    "score": 61
   },
   {
-    "title": "Patterns for building persistent agents",
-    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-    "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-20",
-    "score": 64
-  },
-  {
-    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-    "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce",
-    "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+    "title": "2026.51: Widgets and Workbenches",
+    "url": "https://stratechery.com/2026/widgets-and-workbenches",
+    "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
     "tags": [
       "strategy",
       "tech",
@@ -81,216 +177,98 @@
     ],
     "author": "Stratechery",
     "source": "stratechery.com",
-    "date": "2026-12-20",
-    "score": 64
+    "date": "2026-12-21",
+    "score": 61
   },
   {
-    "title": "Holiday bundle: $10 for Pro and Token Pass",
-    "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
-    "summary": "Eligible teams can get their first month of Vercel Pro and Token Pass for $10 . The offer includes: Up to $100 in tokens through Token Pass $20 of monthly infrastructure credit usage on the Pro plan One eligible domain free for the first year After the first month, the offer renews automatically at $25/month unless canceled. Additional usage, seats, and add-ons bill separately. Token credits only apply to eligible Token Pass models on AI Gateway. The offer runs from 1:30pm PS",
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5",
+    "summary": "Latest news | Mistral · Mistral 5. Nano and Flash",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "open_model",
+      "european_ai"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
+    "author": "Mistral AI",
+    "source": "mistral.ai",
+    "date": "2026-12-21",
+    "score": 60
   },
   {
-    "title": "Kling 4.5 Preview now available on AI Gateway",
-    "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
-    "summary": "Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video with native audio from a text prompt, a first frame, or a first and last frame. Clips run from 3 to 45 seconds at 24 frames per second, in 1080p or as lower-cost 480p drafts, with 21:9, 16:9, 4:3, 1:1, 3:4, and 9:16 aspect ratios. Prompts can be up to 52,000 English characters. For 720p, 4K, reference images, reference videos, or video editing, use Kling 4.",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "Seedance 2.6 now available on AI Gateway",
-    "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
-    "summary": "Seedance 2.6 from ByteDance ( bytedance/seedance-2.6 ) is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual consistency, video editing, and clip extension. Quality upgrades over Seedance 2.5: Follows sequences of actions, camera moves, and dialogue more closely, keeps fast motion steadier, preserves faces, clothing, and props across angles, and handles edits and extension",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "Observability Plus no longer counts cache writes as CDN Requests",
-    "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
-    "summary": "To align with CDN billing, Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events: Image Optimization cache writes no longer count as billable Observability Plus events. ISR cache writes now appear separately as ISR Writes events. For Pro teams using Flat Rate CDN, these ISR Writes events remain included through January 19, 2027. Starting January 20, they will be billed separately through Observability Plus at $1.20 per million event",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "Audited ZDR is now live on AI Gateway",
-    "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
-    "summary": "Audited ZDR is now live on AI Gateway . This new tier adds the option to route and fail over requests only to providers with published, independent zero data retention (ZDR) audits. Enable Audited ZDR for your team in AI Gateway Settings under Restrictions with two modes: Standard: Includes independently audited providers, plus select cloud providers and frontier model developers with ZDR offerings. Strict: Limits routing and failover to providers with a published independent",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "Vercel Flags now shows SDK key usage",
-    "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
-    "summary": "Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it. With Vercel CLI 69.2.0 or later, run this from a linked project directory, replacing with the full hashKey from vercel flags sdk-keys list --json : type: embedded-entry-inline id: ca37b00df2f8bb33a0d30840 vercel flags sdk-keys revoke also checks for evaluations in the last three days and",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
-    "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
-    "summary": "We now use ECDSA P-384 signing keys by default when issuing and renewing TLS certificates for custom domains on Vercel. This move from RSA-2048 to P-384 is part of our response to the NSA's December 2026 guidance on post-quantum cryptography, which accepts P-384 as a classical interim until post-quantum certificates are available. Browsers use these certificates to verify your site’s identity during the TLS handshake. P-384 raises your certificate key’s classical security str",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
-    "url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
-    "summary": "Jev 1.16 from TypeSafe AI is now available on AI Gateway, with improved image and long-context handling. The model is 50% off through December 31, 2026. Pay $0.021 per million input tokens during the 50% off period , with output free. Jev 1.16 supports Zero Data Retention and No Training . Jev 1.16 is TypeSafe's first long-term support release, supported through at least December 16, 2028. A new version can return different probabilities for the same input. If you act on thre",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "You can now sign in to Vercel with your Claude account",
-    "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
-    "summary": "You can now sign in to Vercel with your Claude account. To sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. Signing in and approving the connection are separate steps, so after you sign in, Vercel asks you to approve the connection. Once the connection is approved, \"Continue with Claude\" appears as a sign-in option on the Vercel and v0 sign-in and sign-up pages. If you already have a Vercel account, adding th",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "How we make Vercel Flags fast",
-    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
-    "summary": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second. Evaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules change. Checking with the Flags service on every evaluation would make each request wai",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "Vercel now supports Git repositories hosted on Entire",
-    "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
-    "summary": "You can now connect repositories from Entire to Vercel. Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in Entire. Select Entire as your Git provider when you create a new project . For an existing project, connect your repository in Project Settings → Git . Learn more in the Vercel for Entire documentation . Read more",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-20",
-    "score": 63
-  },
-  {
-    "title": "Voice agent downtime: Causes, fixes, and your response plan",
-    "url": "https://elevenlabs.io/blog/voice-agent-downtime",
-    "summary": "Learn what causes voice agent downtime, how ElevenAgents handles LLM failures and capacity spikes, and how to build a failover plan that keeps calls moving",
+    "title": "Practice a new language out loud before the client call",
+    "url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
+    "summary": "MyConnecting is partnering with ElevenLabs to power MyCoach IA, a voice coach that helps employees practice a foreign language on the job.",
     "tags": [
       "voice_ai",
       "audio"
     ],
     "author": "ElevenLabs",
     "source": "elevenlabs.io",
-    "date": "2026-12-20",
-    "score": 62
+    "date": "2026-12-21",
+    "score": 59
   },
   {
-    "title": "Safeguards",
-    "url": "https://www.anthropic.com/news/safeguards",
-    "summary": "Newsroom \\ Anthropic · Safeguards",
+    "title": "Introducing Eleven Lipsync, our first lip sync model",
+    "url": "https://elevenlabs.io/blog/eleven-lipsync",
+    "summary": "Add lip sync to dubbed video with one API call. Eleven Lipsync matches every speaker's lips to any audio track.",
     "tags": [
-      "ai_models",
-      "safety",
-      "official"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Anthropic",
-    "source": "anthropic.com",
-    "date": "2026-12-20",
-    "score": 62
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-21",
+    "score": 59
   },
   {
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters 是 Hugging Face 当日抓取到的公开新增条目。",
+    "title": "Introducing Apps in ElevenCreative",
+    "url": "https://elevenlabs.io/blog/elevencreative-apps",
+    "summary": "Turn repeat creative workflows into custom tools anyone on your team can run. Choose from hundreds of ready-made Apps or build your own with Producer.",
     "tags": [
-      "open_source",
-      "papers",
-      "models"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2026-12-20",
-    "score": 62
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-21",
+    "score": 59
+  },
+  {
+    "title": "After-hours answering guide: How to provide 24/7 customer support",
+    "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+    "summary": "Read the ElevenLabs after-hours answering guide to see how to take calls when your team is offline. Learn how AI receptionists keep customers covered 24/7",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-21",
+    "score": 59
+  },
+  {
+    "title": "How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games",
+    "url": "https://elevenlabs.io/blog/xqc-elevenlabs-mcp",
+    "summary": "See how xQc used the ElevenLabs MCP to add a narrator, sound effects, and music to his games, plus prompts to try in your own projects.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-21",
+    "score": 59
+  },
+  {
+    "title": "How to get started with the ElevenLabs MCP",
+    "url": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
+    "summary": "Connect the ElevenLabs MCP to Claude, ChatGPT, or Codex with one sign-in, then create voiceovers, sound effects, music, and dubs from chat.",
+    "tags": [
+      "voice_ai",
+      "audio"
+    ],
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-21",
+    "score": 59
   }
 ]

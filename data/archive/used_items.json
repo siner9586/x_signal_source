@@ -37166,5 +37166,205 @@
     "cluster_id": "huggingface_co_faec9997",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e9462c240659316e",
+    "canonical_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "dedupe_key": "29e5b1af17943418",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "issue_date": "2026-12-21",
+    "cluster_id": "huggingface_co_2a12cafd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d14a0f79abf03872",
+    "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "dedupe_key": "e0a11c8d79e1953e",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "issue_date": "2026-12-21",
+    "cluster_id": "huggingface_co_e9694bee",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_eb68c6c33b38af95",
+    "canonical_url": "https://huggingface.co/blog/smolswarm",
+    "dedupe_key": "41023881afb4b153",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "issue_date": "2026-12-21",
+    "cluster_id": "huggingface_co_d312469d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_81ff6982060ed797",
+    "canonical_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "dedupe_key": "49d1aba9852db158",
+    "title": "Hugging Face Memo Series",
+    "issue_date": "2026-12-21",
+    "cluster_id": "huggingface_co_90b483fb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2ab7bafd26da257c",
+    "canonical_url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "dedupe_key": "3e0cfa713d30bda6",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "issue_date": "2026-12-21",
+    "cluster_id": "huggingface_co_f72bfb59",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8d0ea3d0375f95a9",
+    "canonical_url": "https://huggingface.co/blog/diffusersjs",
+    "dedupe_key": "c3ebc21704813878",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "issue_date": "2026-12-21",
+    "cluster_id": "huggingface_co_9a0735d3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_46d1c7b85a89d95f",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+    "dedupe_key": "182c2a4e59fca047",
+    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+    "issue_date": "2026-12-21",
+    "cluster_id": "lennysnewsletter_com_eb0b749e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ed9ebcb3d8ff83f9",
+    "canonical_url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+    "dedupe_key": "e84e732fadc391c6",
+    "title": "I want your feedback",
+    "issue_date": "2026-12-21",
+    "cluster_id": "lennysnewsletter_com_b29f891c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1fb32e333554db7e",
+    "canonical_url": "https://elevenlabs.io/blog/elevenapi-wrapped",
+    "dedupe_key": "a203a2f86610e236",
+    "title": "Introducing ElevenAPI Wrapped",
+    "issue_date": "2026-12-21",
+    "cluster_id": "elevenlabs_io_3262dbf0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cbbb6984c2a52dd1",
+    "canonical_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+    "dedupe_key": "67112f59dba1ace5",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "issue_date": "2026-12-21",
+    "cluster_id": "technologyreview_com_42647534",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2041edede600035c",
+    "canonical_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+    "dedupe_key": "6828b32f9b063634",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "issue_date": "2026-12-21",
+    "cluster_id": "technologyreview_com_c7e36642",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fb179723094a7dde",
+    "canonical_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+    "dedupe_key": "2b63654aede910e5",
+    "title": "Making data security an advantage in the AI era",
+    "issue_date": "2026-12-21",
+    "cluster_id": "technologyreview_com_b7077fe3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a0c87b4918e7e24a",
+    "canonical_url": "https://stratechery.com/2026/widgets-and-workbenches",
+    "dedupe_key": "c75deff62f90a9da",
+    "title": "2026.51: Widgets and Workbenches",
+    "issue_date": "2026-12-21",
+    "cluster_id": "stratechery_com_e18ab755",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f0022d0da87bd3b6",
+    "canonical_url": "https://mistral.ai/news/mistral-5",
+    "dedupe_key": "d5221b429d61d50b",
+    "title": "Mistral 5. Nano and Flash",
+    "issue_date": "2026-12-21",
+    "cluster_id": "mistral_ai_968072f4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_f123f1eafabf97b0",
+    "canonical_url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
+    "dedupe_key": "9dba2f276f585359",
+    "title": "Practice a new language out loud before the client call",
+    "issue_date": "2026-12-21",
+    "cluster_id": "elevenlabs_io_b4a2359f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_eca0b233efb70794",
+    "canonical_url": "https://elevenlabs.io/blog/eleven-lipsync",
+    "dedupe_key": "6498172eb984bae0",
+    "title": "Introducing Eleven Lipsync, our first lip sync model",
+    "issue_date": "2026-12-21",
+    "cluster_id": "elevenlabs_io_d7a50a0e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e0299c58a85ee190",
+    "canonical_url": "https://elevenlabs.io/blog/elevencreative-apps",
+    "dedupe_key": "dd143959ddc7952b",
+    "title": "Introducing Apps in ElevenCreative",
+    "issue_date": "2026-12-21",
+    "cluster_id": "elevenlabs_io_2efbf3fc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5f35d7aae1faf7df",
+    "canonical_url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+    "dedupe_key": "9588949478bd39bf",
+    "title": "After-hours answering guide: How to provide 24/7 customer support",
+    "issue_date": "2026-12-21",
+    "cluster_id": "elevenlabs_io_e2d79fa9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_09b16bdb8b914789",
+    "canonical_url": "https://elevenlabs.io/blog/xqc-elevenlabs-mcp",
+    "dedupe_key": "e1331bb1e469d6b5",
+    "title": "How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games",
+    "issue_date": "2026-12-21",
+    "cluster_id": "elevenlabs_io_479a297e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_af4b966afaae0d1e",
+    "canonical_url": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
+    "dedupe_key": "6b7c3bbf5cee4ec7",
+    "title": "How to get started with the ElevenLabs MCP",
+    "issue_date": "2026-12-21",
+    "cluster_id": "elevenlabs_io_712fc3f6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
