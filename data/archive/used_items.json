@@ -37366,5 +37366,215 @@
     "cluster_id": "elevenlabs_io_712fc3f6",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_152ff85c87bbfeb9",
+    "canonical_url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+    "dedupe_key": "b4ae73fb842b8a97",
+    "title": "SubQ Savant 1.5 now available on AI Gateway",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_51f95306",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2eb8d213f2272c0d",
+    "canonical_url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+    "dedupe_key": "dc77a6e090c31a13",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_81f58a3c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_44772a9c6bf6285a",
+    "canonical_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "dedupe_key": "683879b49256cd91",
+    "title": "Introducing GPT-6.2 Cyber Product Dec 21, 2026",
+    "issue_date": "2026-12-22",
+    "cluster_id": "openai_com_9ec4d758",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d092127a16e8a2e7",
+    "canonical_url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+    "dedupe_key": "47e52b8f3e9069e2",
+    "title": "Deepgram now available on AI Gateway",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_11a8fafc",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c5e490df244c1eb0",
+    "canonical_url": "https://openai.com/index/voyager",
+    "dedupe_key": "0173a8e49477c3cd",
+    "title": "Introducing OpenAI Voyager Release Dec 21, 2026",
+    "issue_date": "2026-12-22",
+    "cluster_id": "openai_com_48c01505",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1b03e0105fbc4a39",
+    "canonical_url": "https://openai.com/index/gpt-ada-physics",
+    "dedupe_key": "1a9eb3c3449cce0f",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026",
+    "issue_date": "2026-12-22",
+    "cluster_id": "openai_com_ed060ab2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5778370d1d03e302",
+    "canonical_url": "https://openai.com/index/next-generation-game-development",
+    "dedupe_key": "26bb2135f06fce35",
+    "title": "The next generation of game development",
+    "issue_date": "2026-12-22",
+    "cluster_id": "openai_com_e3bd20e8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7ee7eb6c30c2e76e",
+    "canonical_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "dedupe_key": "7f2e8beed72d8a3c",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "issue_date": "2026-12-22",
+    "cluster_id": "openai_com_42b0ce2d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7b971a9f7cd810af",
+    "canonical_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "dedupe_key": "1256658726d15191",
+    "title": "Firmware Vulnerability Research With Codex",
+    "issue_date": "2026-12-22",
+    "cluster_id": "openai_com_bf2033e9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a585344d68286e8c",
+    "canonical_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+    "dedupe_key": "e4c6c650ff63001a",
+    "title": "Highlights from Git 2.98",
+    "issue_date": "2026-12-22",
+    "cluster_id": "blog_github_com_a6ed82d1",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2bff8dfc9ece5133",
+    "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+    "dedupe_key": "6b84f985c316858a",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "issue_date": "2026-12-22",
+    "cluster_id": "blog_github_com_239b529b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d7596aefe8f7e58c",
+    "canonical_url": "https://www.llamaindex.ai/blog/training-how-vlms-learn-to-parse",
+    "dedupe_key": "18045cba5800ea5a",
+    "title": "Dec 20, 2026 Engineering Training: How VLMs Learn to Parse Read",
+    "issue_date": "2026-12-22",
+    "cluster_id": "llamaindex_ai_41b5e518",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ffb018e8d73d95fa",
+    "canonical_url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+    "dedupe_key": "5bd6587b93a26fba",
+    "title": "GPT-Live 1.2 now available on AI Gateway",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_4b5f23d5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_addfeb09735caba8",
+    "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "dedupe_key": "851c090b09158792",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "issue_date": "2026-12-22",
+    "cluster_id": "huggingface_co_55313e75",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_23540b23b05ce471",
+    "canonical_url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+    "dedupe_key": "f5abe6122135e1d6",
+    "title": "Vercel CI now supports Grok Origin repositories",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_e989bee8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e5c16591df89253a",
+    "canonical_url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+    "dedupe_key": "d6c1240747ccad60",
+    "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_a8872634",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e11a82d708e7198d",
+    "canonical_url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+    "dedupe_key": "a1ea7e52f8910e17",
+    "title": "Debug request latency with vercel httpstat",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_46b111d6",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d7ac23de27074995",
+    "canonical_url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+    "dedupe_key": "f3eef00c5fd05bc5",
+    "title": "BotID checks now include reason categories",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_0137c208",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5fb70a0ffd656b13",
+    "canonical_url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+    "dedupe_key": "18532dd6b94041f6",
+    "title": "Vercel Schedules now supports the Container Runtime",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_7665bb58",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9e2b101ff0ffc1db",
+    "canonical_url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+    "dedupe_key": "10d203bd04841a69",
+    "title": "Chat SDK now supports OpenTelemetry",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_7ca22cdb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b952aa898a2cda50",
+    "canonical_url": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+    "dedupe_key": "798868fcec546775",
+    "title": "Vercel Schedules SDK is now available in Python",
+    "issue_date": "2026-12-22",
+    "cluster_id": "vercel_com_23620b92",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
