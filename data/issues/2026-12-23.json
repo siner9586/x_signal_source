@@ -1,0 +1,3937 @@
+{
+  "metadata": {
+    "issue_date": "2026-12-23",
+    "generated_at": "2026-12-23T01:03:50.565Z",
+    "timezone": "Asia/Shanghai",
+    "source_mode": "live_fetch_only",
+    "strict_new_only": true,
+    "sources_scanned": 118,
+    "fetch_jobs": 224,
+    "candidates_count": 866,
+    "selected_count": 22,
+    "duplicates_blocked": 832,
+    "stale_candidates_blocked": 0,
+    "fetch_failures": 80,
+    "no_new_content": false,
+    "initial_source_index": false
+  },
+  "summary": {
+    "one_liner": "本期由每日自动流水线生成：仅展示当日 live fetch 抓取、且未在历史期展示过的新内容。",
+    "trends": [
+      "AI Agent",
+      "AI Coding",
+      "AI Infra",
+      "Research",
+      "Startup / Investment"
+    ],
+    "watch_next": [
+      "公开 RSS / Atom / HTML 新条目",
+      "GitHub releases 与技术博客",
+      "人工维护 X Article / Thread seed list",
+      "播客长访谈中的一手判断"
+    ]
+  },
+  "must_read": [],
+  "worth_reading": [
+    {
+      "id": "cand_8345d1cf23fac30c",
+      "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source_url": "https://deepmind.google/discover/blog/feed",
+      "source_fetch_url": "https://deepmind.google/discover/blog/feed",
+      "source_platform": "web",
+      "source_domain": "deepmind.google",
+      "source_name": "Google DeepMind",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Bringing real-time security oversight to AI agents",
+      "subtitle": "",
+      "author": "Google DeepMind",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Google DeepMind",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "captured_at": "2026-12-23T01:03:38.737Z",
+      "captured_issue": "2026-12-23",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Agent",
+        "Multimodal",
+        "Research"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 81,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 72,
+      "rank": 15,
+      "cluster_id": "deepmind_google_d1076379",
+      "dedupe_key": "bbf239d7aeb94b81",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Bringing real-time security oversight to AI agents 来自 Google DeepMind 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_68f280dbc1105492",
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source_url": "https://github.blog/feed",
+      "source_fetch_url": "https://github.blog/feed",
+      "source_platform": "web",
+      "source_domain": "blog.github.com",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "github_repo",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "captured_at": "2026-12-23T01:03:42.926Z",
+      "captured_issue": "2026-12-23",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 70,
+      "rank": 60,
+      "cluster_id": "blog_github_com_77179b78",
+      "dedupe_key": "a876fb5e7f0e8c04",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：What if your data analytics agent can learn in between requests? 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    }
+  ],
+  "signal_watch": [
+    {
+      "id": "cand_afa1e090b04a8b86",
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "ChatGPT for Financial Services Product Dec 22, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.108Z",
+      "captured_issue": "2026-12-23",
+      "summary": "OpenAI News | OpenAI · ChatGPT for Financial Services Product Dec 22, 2026",
+      "excerpt": "OpenAI News | OpenAI · ChatGPT for Financial Services Product Dec 22, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Product",
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 68,
+      "rank": 92,
+      "cluster_id": "openai_com_965c9e49",
+      "dedupe_key": "b8f600ada5ad668a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：ChatGPT for Financial Services Product Dec 22, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_e44c7916301320ce",
+      "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.108Z",
+      "captured_issue": "2026-12-23",
+      "summary": "OpenAI News | OpenAI · An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "excerpt": "OpenAI News | OpenAI · An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research",
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 163,
+      "cluster_id": "openai_com_c72045f9",
+      "dedupe_key": "06fc7dab3aa6e6da",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_e32b10710d0096d7",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.109Z",
+      "captured_issue": "2026-12-23",
+      "summary": "OpenAI News | OpenAI · Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "excerpt": "OpenAI News | OpenAI · Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/opening-an-openai-office-in-canada",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 164,
+      "cluster_id": "openai_com_d53224c7",
+      "dedupe_key": "811272b8a0fec282",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Opening an OpenAI Office in Canada Company Dec 22, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_72120f1a02161180",
+      "canonical_url": "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+      "source_url": "https://github.blog",
+      "source_fetch_url": "https://github.blog",
+      "source_platform": "web",
+      "source_domain": "github.blog",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "GitHub Copilot is moving to usage-based billing",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:43.650Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Home - The GitHub Blog · GitHub Copilot is moving to usage-based billing",
+      "excerpt": "Home - The GitHub Blog · GitHub Copilot is moving to usage-based billing",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 297,
+      "cluster_id": "github_blog_d1470033",
+      "dedupe_key": "cc76165acacc12ec",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：GitHub Copilot is moving to usage-based billing 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_c3297b1a37d1eee5",
+      "canonical_url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "source_url": "https://blog.langchain.com/rss.xml",
+      "source_fetch_url": "https://blog.langchain.com/rss.xml",
+      "source_platform": "web",
+      "source_domain": "langchain.com",
+      "source_name": "LangChain",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "How to Build a Company Coding Agent with LangSmith",
+      "subtitle": "",
+      "author": "LangChain",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "LangChain",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 22:56:20 GMT",
+      "captured_at": "2026-12-23T01:03:43.880Z",
+      "captured_issue": "2026-12-23",
+      "summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+      "excerpt": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 302,
+      "cluster_id": "langchain_com_4f6a4c31",
+      "dedupe_key": "2e2dd86dc71d9d36",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：How to Build a Company Coding Agent with LangSmith 来自 LangChain 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_4274dee7d77edc32",
+      "canonical_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-22T22:00:00.000Z",
+      "captured_at": "2026-12-23T01:03:42.822Z",
+      "captured_issue": "2026-12-23",
+      "summary": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by defaul",
+      "excerpt": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by defaul",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 395,
+      "cluster_id": "vercel_com_2a44bdf2",
+      "dedupe_key": "ebc179b44f548dab",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Updates to Vercel Agent Investigations in Observability Plus 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_7809342a4c6dfde2",
+      "canonical_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 13:31:57 GMT",
+      "captured_at": "2026-12-23T01:03:49.369Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "excerpt": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 64,
+      "rank": 564,
+      "cluster_id": "lennysnewsletter_com_0fb6eb56",
+      "dedupe_key": "ec7939490fdbded8",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Why AI is creating a boom of new artists | Inside the next creator economy 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_10feab6078d11660",
+      "canonical_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-22T17:00:00.000Z",
+      "captured_at": "2026-12-23T01:03:42.822Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by c",
+      "excerpt": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by c",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 63,
+      "rank": 579,
+      "cluster_id": "vercel_com_a9667065",
+      "dedupe_key": "03ca2e7a903a63fb",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Batch processing now available in beta on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_0e587c888a5312e5",
+      "canonical_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-22T16:26:00.000Z",
+      "captured_at": "2026-12-23T01:03:42.822Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A",
+      "excerpt": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 63,
+      "rank": 580,
+      "cluster_id": "vercel_com_f0368229",
+      "dedupe_key": "3d87c40c6ad84657",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Web Analytics custom events now support up to 64 properties 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_e39cdf5a1970f70c",
+      "canonical_url": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "ElevenLabs Academy is now open to everyone",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 12:00:00 GMT",
+      "captured_at": "2026-12-23T01:03:37.680Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+      "excerpt": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/elevenlabs-academy",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 62,
+      "rank": 615,
+      "cluster_id": "elevenlabs_io_9d01f55d",
+      "dedupe_key": "6b5902089e57375c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：ElevenLabs Academy is now open to everyone 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_9f6da17c11fd0bbf",
+      "canonical_url": "https://www.anthropic.com/research/aligning-claude",
+      "source_url": "https://www.anthropic.com/news",
+      "source_fetch_url": "https://www.anthropic.com/news",
+      "source_platform": "web",
+      "source_domain": "anthropic.com",
+      "source_name": "Anthropic",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "subtitle": "",
+      "author": "Anthropic",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Anthropic",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.232Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Newsroom \\ Anthropic · Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "excerpt": "Newsroom \\ Anthropic · Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "raw_text_available": false,
+      "topics": [
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.anthropic.com/research/aligning-claude",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 62,
+      "rank": 634,
+      "cluster_id": "anthropic_com_c7c2f283",
+      "dedupe_key": "36171e8fd12a72c5",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations. 来自 Anthropic 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_6683d640eda30076",
+      "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source_url": "https://www.anthropic.com/news",
+      "source_fetch_url": "https://www.anthropic.com/news",
+      "source_platform": "web",
+      "source_domain": "anthropic.com",
+      "source_name": "Anthropic",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "subtitle": "",
+      "author": "Anthropic",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Anthropic",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.232Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Newsroom \\ Anthropic · Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "excerpt": "Newsroom \\ Anthropic · Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "raw_text_available": false,
+      "topics": [
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.anthropic.com/news/updating-claudes-constitution",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 62,
+      "rank": 635,
+      "cluster_id": "anthropic_com_438a0dc9",
+      "dedupe_key": "0cba0d75f5714474",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. 来自 Anthropic 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_524e7af5f476e79a",
+      "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source_url": "https://www.anthropic.com/news",
+      "source_fetch_url": "https://www.anthropic.com/news",
+      "source_platform": "web",
+      "source_domain": "anthropic.com",
+      "source_name": "Anthropic",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "subtitle": "",
+      "author": "Anthropic",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Anthropic",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.232Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Newsroom \\ Anthropic · Piloting a speed limit on AI self-improvement",
+      "excerpt": "Newsroom \\ Anthropic · Piloting a speed limit on AI self-improvement",
+      "raw_text_available": false,
+      "topics": [
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 62,
+      "rank": 636,
+      "cluster_id": "anthropic_com_98388524",
+      "dedupe_key": "cbdc0b195ac4bc45",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Piloting a speed limit on AI self-improvement 来自 Anthropic 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_05a8eff9cb36827b",
+      "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "captured_at": "2026-12-23T01:03:43.702Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 62,
+      "rank": 642,
+      "cluster_id": "huggingface_co_8f0bec94",
+      "dedupe_key": "ca359254e8de1ba4",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_0a426455e36dc573",
+      "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 21:09:52 GMT",
+      "captured_at": "2026-12-23T01:03:49.369Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+      "excerpt": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 62,
+      "rank": 704,
+      "cluster_id": "lennysnewsletter_com_7e8e2738",
+      "dedupe_key": "b8c1c7ea04c1682d",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_5546cd1df6308073",
+      "canonical_url": "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "ElevenAPI 2026 Year in Review",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "Wed, 16 Dec 2026 17:00:00 GMT",
+      "captured_at": "2026-12-23T01:03:37.681Z",
+      "captured_issue": "2026-12-23",
+      "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+      "excerpt": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 709,
+      "cluster_id": "elevenlabs_io_c18376cf",
+      "dedupe_key": "7b2ab94bfd6ab6f6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：ElevenAPI 2026 Year in Review 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_ffa214d1e7d5fa31",
+      "canonical_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_fetch_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_platform": "web",
+      "source_domain": "technologyreview.com",
+      "source_name": "MIT Technology Review AI",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "media_report",
+      "title": "AI in science: 5 existential questions, answered",
+      "subtitle": "",
+      "author": "MIT Technology Review AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "MIT Technology Review AI",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "captured_at": "2026-12-23T01:03:46.295Z",
+      "captured_issue": "2026-12-23",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 732,
+      "cluster_id": "technologyreview_com_c6918ee7",
+      "dedupe_key": "27100fc8f6b2596f",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：AI in science: 5 existential questions, answered 来自 MIT Technology Review AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_9077b062d1c6cdc2",
+      "canonical_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_fetch_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_platform": "web",
+      "source_domain": "technologyreview.com",
+      "source_name": "MIT Technology Review AI",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "media_report",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "subtitle": "",
+      "author": "MIT Technology Review AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "MIT Technology Review AI",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "captured_at": "2026-12-23T01:03:46.295Z",
+      "captured_issue": "2026-12-23",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 733,
+      "cluster_id": "technologyreview_com_30172fa9",
+      "dedupe_key": "ba53079c85461daa",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Why biologists sense an AI reckoning ahead 来自 MIT Technology Review AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_b369b98734c0fee7",
+      "canonical_url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 20:38:06 GMT",
+      "captured_at": "2026-12-23T01:03:49.369Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Listen now | &#127897;&#65039; My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "excerpt": "Listen now | &#127897;&#65039; My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 740,
+      "cluster_id": "lennysnewsletter_com_c1547f67",
+      "dedupe_key": "46dd7aec47bbe776",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：My honest Opus 5.6 and Sonnet 5.6 review 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_7eaf8fb6ab738432",
+      "canonical_url": "https://mistral.ai/news/mistral-discovery",
+      "source_url": "https://mistral.ai/news",
+      "source_fetch_url": "https://mistral.ai/news",
+      "source_platform": "web",
+      "source_domain": "mistral.ai",
+      "source_name": "Mistral AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "subtitle": "",
+      "author": "Mistral AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Mistral AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:41.019Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Latest news | Mistral · Mistral Discovery: Frontier AI in the hands of scientists",
+      "excerpt": "Latest news | Mistral · Mistral Discovery: Frontier AI in the hands of scientists",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "open_model",
+        "european_ai"
+      ],
+      "entities": [
+        "Mistral AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://mistral.ai/news/mistral-discovery",
+        "https://mistral.ai/news",
+        "https://mistral.ai",
+        "https://x.com/MistralAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 60,
+      "rank": 743,
+      "cluster_id": "mistral_ai_883964f8",
+      "dedupe_key": "fe19201faa9de37f",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Mistral Discovery: Frontier AI in the hands of scientists 来自 Mistral AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    }
+  ],
+  "hot_rank": [
+    {
+      "id": "cand_8345d1cf23fac30c",
+      "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source_url": "https://deepmind.google/discover/blog/feed",
+      "source_fetch_url": "https://deepmind.google/discover/blog/feed",
+      "source_platform": "web",
+      "source_domain": "deepmind.google",
+      "source_name": "Google DeepMind",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Bringing real-time security oversight to AI agents",
+      "subtitle": "",
+      "author": "Google DeepMind",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Google DeepMind",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "captured_at": "2026-12-23T01:03:38.737Z",
+      "captured_issue": "2026-12-23",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Agent",
+        "Multimodal",
+        "Research"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 81,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 72,
+      "rank": 15,
+      "cluster_id": "deepmind_google_d1076379",
+      "dedupe_key": "bbf239d7aeb94b81",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Bringing real-time security oversight to AI agents 来自 Google DeepMind 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_68f280dbc1105492",
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source_url": "https://github.blog/feed",
+      "source_fetch_url": "https://github.blog/feed",
+      "source_platform": "web",
+      "source_domain": "blog.github.com",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "github_repo",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "captured_at": "2026-12-23T01:03:42.926Z",
+      "captured_issue": "2026-12-23",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 70,
+      "rank": 60,
+      "cluster_id": "blog_github_com_77179b78",
+      "dedupe_key": "a876fb5e7f0e8c04",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：What if your data analytics agent can learn in between requests? 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_afa1e090b04a8b86",
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "ChatGPT for Financial Services Product Dec 22, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.108Z",
+      "captured_issue": "2026-12-23",
+      "summary": "OpenAI News | OpenAI · ChatGPT for Financial Services Product Dec 22, 2026",
+      "excerpt": "OpenAI News | OpenAI · ChatGPT for Financial Services Product Dec 22, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Product",
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 68,
+      "rank": 92,
+      "cluster_id": "openai_com_965c9e49",
+      "dedupe_key": "b8f600ada5ad668a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：ChatGPT for Financial Services Product Dec 22, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_e44c7916301320ce",
+      "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.108Z",
+      "captured_issue": "2026-12-23",
+      "summary": "OpenAI News | OpenAI · An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "excerpt": "OpenAI News | OpenAI · An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research",
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 163,
+      "cluster_id": "openai_com_c72045f9",
+      "dedupe_key": "06fc7dab3aa6e6da",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_e32b10710d0096d7",
+      "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source_url": "https://openai.com/news",
+      "source_fetch_url": "https://openai.com/news",
+      "source_platform": "web",
+      "source_domain": "openai.com",
+      "source_name": "OpenAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "subtitle": "官方发布、研究、模型与开发者文档优先来源。",
+      "author": "OpenAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "OpenAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.109Z",
+      "captured_issue": "2026-12-23",
+      "summary": "OpenAI News | OpenAI · Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "excerpt": "OpenAI News | OpenAI · Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://openai.com/index/opening-an-openai-office-in-canada",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 67,
+      "rank": 164,
+      "cluster_id": "openai_com_d53224c7",
+      "dedupe_key": "811272b8a0fec282",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Opening an OpenAI Office in Canada Company Dec 22, 2026 来自 OpenAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_72120f1a02161180",
+      "canonical_url": "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+      "source_url": "https://github.blog",
+      "source_fetch_url": "https://github.blog",
+      "source_platform": "web",
+      "source_domain": "github.blog",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "GitHub Copilot is moving to usage-based billing",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:43.650Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Home - The GitHub Blog · GitHub Copilot is moving to usage-based billing",
+      "excerpt": "Home - The GitHub Blog · GitHub Copilot is moving to usage-based billing",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 297,
+      "cluster_id": "github_blog_d1470033",
+      "dedupe_key": "cc76165acacc12ec",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：GitHub Copilot is moving to usage-based billing 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_c3297b1a37d1eee5",
+      "canonical_url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "source_url": "https://blog.langchain.com/rss.xml",
+      "source_fetch_url": "https://blog.langchain.com/rss.xml",
+      "source_platform": "web",
+      "source_domain": "langchain.com",
+      "source_name": "LangChain",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "How to Build a Company Coding Agent with LangSmith",
+      "subtitle": "",
+      "author": "LangChain",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "LangChain",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 22:56:20 GMT",
+      "captured_at": "2026-12-23T01:03:43.880Z",
+      "captured_issue": "2026-12-23",
+      "summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+      "excerpt": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 67,
+      "rank": 302,
+      "cluster_id": "langchain_com_4f6a4c31",
+      "dedupe_key": "2e2dd86dc71d9d36",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：How to Build a Company Coding Agent with LangSmith 来自 LangChain 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_4274dee7d77edc32",
+      "canonical_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-22T22:00:00.000Z",
+      "captured_at": "2026-12-23T01:03:42.822Z",
+      "captured_issue": "2026-12-23",
+      "summary": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by defaul",
+      "excerpt": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by defaul",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 66,
+      "rank": 395,
+      "cluster_id": "vercel_com_2a44bdf2",
+      "dedupe_key": "ebc179b44f548dab",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Updates to Vercel Agent Investigations in Observability Plus 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_7809342a4c6dfde2",
+      "canonical_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 13:31:57 GMT",
+      "captured_at": "2026-12-23T01:03:49.369Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "excerpt": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 57,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 64,
+      "rank": 564,
+      "cluster_id": "lennysnewsletter_com_0fb6eb56",
+      "dedupe_key": "ec7939490fdbded8",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Why AI is creating a boom of new artists | Inside the next creator economy 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_10feab6078d11660",
+      "canonical_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-22T17:00:00.000Z",
+      "captured_at": "2026-12-23T01:03:42.822Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by c",
+      "excerpt": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by c",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 63,
+      "rank": 579,
+      "cluster_id": "vercel_com_a9667065",
+      "dedupe_key": "03ca2e7a903a63fb",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Batch processing now available in beta on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_0e587c888a5312e5",
+      "canonical_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-22T16:26:00.000Z",
+      "captured_at": "2026-12-23T01:03:42.822Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A",
+      "excerpt": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 63,
+      "rank": 580,
+      "cluster_id": "vercel_com_f0368229",
+      "dedupe_key": "3d87c40c6ad84657",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Web Analytics custom events now support up to 64 properties 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_e39cdf5a1970f70c",
+      "canonical_url": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "ElevenLabs Academy is now open to everyone",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 12:00:00 GMT",
+      "captured_at": "2026-12-23T01:03:37.680Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+      "excerpt": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/elevenlabs-academy",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 62,
+      "rank": 615,
+      "cluster_id": "elevenlabs_io_9d01f55d",
+      "dedupe_key": "6b5902089e57375c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：ElevenLabs Academy is now open to everyone 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_9f6da17c11fd0bbf",
+      "canonical_url": "https://www.anthropic.com/research/aligning-claude",
+      "source_url": "https://www.anthropic.com/news",
+      "source_fetch_url": "https://www.anthropic.com/news",
+      "source_platform": "web",
+      "source_domain": "anthropic.com",
+      "source_name": "Anthropic",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "subtitle": "",
+      "author": "Anthropic",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Anthropic",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.232Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Newsroom \\ Anthropic · Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "excerpt": "Newsroom \\ Anthropic · Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "raw_text_available": false,
+      "topics": [
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.anthropic.com/research/aligning-claude",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 62,
+      "rank": 634,
+      "cluster_id": "anthropic_com_c7c2f283",
+      "dedupe_key": "36171e8fd12a72c5",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations. 来自 Anthropic 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_6683d640eda30076",
+      "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source_url": "https://www.anthropic.com/news",
+      "source_fetch_url": "https://www.anthropic.com/news",
+      "source_platform": "web",
+      "source_domain": "anthropic.com",
+      "source_name": "Anthropic",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "subtitle": "",
+      "author": "Anthropic",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Anthropic",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.232Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Newsroom \\ Anthropic · Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "excerpt": "Newsroom \\ Anthropic · Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "raw_text_available": false,
+      "topics": [
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.anthropic.com/news/updating-claudes-constitution",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 62,
+      "rank": 635,
+      "cluster_id": "anthropic_com_438a0dc9",
+      "dedupe_key": "0cba0d75f5714474",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. 来自 Anthropic 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_524e7af5f476e79a",
+      "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source_url": "https://www.anthropic.com/news",
+      "source_fetch_url": "https://www.anthropic.com/news",
+      "source_platform": "web",
+      "source_domain": "anthropic.com",
+      "source_name": "Anthropic",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "subtitle": "",
+      "author": "Anthropic",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Anthropic",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-23T01:03:38.232Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Newsroom \\ Anthropic · Piloting a speed limit on AI self-improvement",
+      "excerpt": "Newsroom \\ Anthropic · Piloting a speed limit on AI self-improvement",
+      "raw_text_available": false,
+      "topics": [
+        "Safety"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 50,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 62,
+      "rank": 636,
+      "cluster_id": "anthropic_com_98388524",
+      "dedupe_key": "cbdc0b195ac4bc45",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Piloting a speed limit on AI self-improvement 来自 Anthropic 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_05a8eff9cb36827b",
+      "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "subtitle": "",
+      "author": "Hugging Face",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Hugging Face",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "captured_at": "2026-12-23T01:03:43.702Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 是 Hugging Face 当日抓取到的公开新增条目。",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 62,
+      "rank": 642,
+      "cluster_id": "huggingface_co_8f0bec94",
+      "dedupe_key": "ca359254e8de1ba4",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_0a426455e36dc573",
+      "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "source_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_fetch_url": "https://www.lennysnewsletter.com/feed.xml",
+      "source_platform": "web",
+      "source_domain": "lennysnewsletter.com",
+      "source_name": "Lenny's Newsletter",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "external_article",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "subtitle": "",
+      "author": "Lenny's Newsletter",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Lenny's Newsletter",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 21:09:52 GMT",
+      "captured_at": "2026-12-23T01:03:49.369Z",
+      "captured_issue": "2026-12-23",
+      "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+      "excerpt": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 62,
+      "rank": 704,
+      "cluster_id": "lennysnewsletter_com_7e8e2738",
+      "dedupe_key": "b8c1c7ea04c1682d",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste 来自 Lenny's Newsletter 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_5546cd1df6308073",
+      "canonical_url": "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+      "source_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_fetch_url": "https://elevenlabs.io/blog/rss.xml",
+      "source_platform": "web",
+      "source_domain": "elevenlabs.io",
+      "source_name": "ElevenLabs",
+      "source_file": "ai_apps_infra_vc_extra.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "ElevenAPI 2026 Year in Review",
+      "subtitle": "",
+      "author": "ElevenLabs",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "ElevenLabs",
+      "language": "unknown",
+      "published_at": "Wed, 16 Dec 2026 17:00:00 GMT",
+      "captured_at": "2026-12-23T01:03:37.681Z",
+      "captured_issue": "2026-12-23",
+      "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+      "excerpt": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+      "raw_text_available": false,
+      "topics": [
+        "Product"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 709,
+      "cluster_id": "elevenlabs_io_c18376cf",
+      "dedupe_key": "7b2ab94bfd6ab6f6",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：ElevenAPI 2026 Year in Review 来自 ElevenLabs 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_ffa214d1e7d5fa31",
+      "canonical_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_fetch_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_platform": "web",
+      "source_domain": "technologyreview.com",
+      "source_name": "MIT Technology Review AI",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "media_report",
+      "title": "AI in science: 5 existential questions, answered",
+      "subtitle": "",
+      "author": "MIT Technology Review AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "MIT Technology Review AI",
+      "language": "unknown",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "captured_at": "2026-12-23T01:03:46.295Z",
+      "captured_issue": "2026-12-23",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 732,
+      "cluster_id": "technologyreview_com_c6918ee7",
+      "dedupe_key": "27100fc8f6b2596f",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：AI in science: 5 existential questions, answered 来自 MIT Technology Review AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    },
+    {
+      "id": "cand_9077b062d1c6cdc2",
+      "canonical_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_fetch_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "source_platform": "web",
+      "source_domain": "technologyreview.com",
+      "source_name": "MIT Technology Review AI",
+      "source_file": "media.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "media_report",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "subtitle": "",
+      "author": "MIT Technology Review AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "MIT Technology Review AI",
+      "language": "unknown",
+      "published_at": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "captured_at": "2026-12-23T01:03:46.295Z",
+      "captured_issue": "2026-12-23",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "raw_text_available": false,
+      "topics": [
+        "Research"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 733,
+      "cluster_id": "technologyreview_com_30172fa9",
+      "dedupe_key": "ba53079c85461daa",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Why biologists sense an AI reckoning ahead 来自 MIT Technology Review AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-23",
+      "last_seen_issue": "2026-12-23",
+      "used_in_issue": "2026-12-23"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "deepmind_google_d1076379",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "primary_source": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "supporting_sources": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog",
+        "https://x.com/GoogleDeepMind"
+      ],
+      "related_x_posts": [
+        "https://x.com/GoogleDeepMind"
+      ],
+      "related_articles": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "https://deepmind.google/discover/blog/feed",
+        "https://deepmind.google",
+        "https://deepmind.google/discover/blog"
+      ],
+      "entities": [
+        "Google DeepMind"
+      ],
+      "tags": [
+        "research",
+        "multimodal",
+        "science",
+        "official"
+      ],
+      "score": 72,
+      "selected_item_id": "cand_8345d1cf23fac30c"
+    },
+    {
+      "cluster_id": "blog_github_com_77179b78",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "primary_source": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "supporting_sources": [
+        "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog",
+        "https://x.com/github"
+      ],
+      "related_x_posts": [
+        "https://x.com/github"
+      ],
+      "related_articles": [
+        "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "https://github.blog/feed",
+        "https://github.com/features/copilot",
+        "https://github.blog"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 70,
+      "selected_item_id": "cand_68f280dbc1105492"
+    },
+    {
+      "cluster_id": "openai_com_965c9e49",
+      "title": "ChatGPT for Financial Services Product Dec 22, 2026",
+      "summary": "OpenAI News | OpenAI · ChatGPT for Financial Services Product Dec 22, 2026",
+      "primary_source": "https://openai.com/index/chatgpt-financial-services-updates",
+      "supporting_sources": [
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 68,
+      "selected_item_id": "cand_afa1e090b04a8b86"
+    },
+    {
+      "cluster_id": "openai_com_c72045f9",
+      "title": "An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "summary": "OpenAI News | OpenAI · An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "primary_source": "https://openai.com/index/openai-safety-cases-update",
+      "supporting_sources": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_e44c7916301320ce"
+    },
+    {
+      "cluster_id": "openai_com_d53224c7",
+      "title": "Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "summary": "OpenAI News | OpenAI · Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "primary_source": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "supporting_sources": [
+        "https://openai.com/index/opening-an-openai-office-in-canada",
+        "https://openai.com/news",
+        "https://openai.com",
+        "https://x.com/OpenAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/OpenAI"
+      ],
+      "related_articles": [
+        "https://openai.com/index/opening-an-openai-office-in-canada",
+        "https://openai.com/news",
+        "https://openai.com"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "tags": [
+        "ai_models",
+        "official",
+        "research",
+        "developer"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_e32b10710d0096d7"
+    },
+    {
+      "cluster_id": "github_blog_d1470033",
+      "title": "GitHub Copilot is moving to usage-based billing",
+      "summary": "Home - The GitHub Blog · GitHub Copilot is moving to usage-based billing",
+      "primary_source": "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+      "supporting_sources": [
+        "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "related_x_posts": [
+        "https://x.com/github"
+      ],
+      "related_articles": [
+        "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+        "https://github.blog",
+        "https://github.com/features/copilot"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_72120f1a02161180"
+    },
+    {
+      "cluster_id": "langchain_com_4f6a4c31",
+      "title": "How to Build a Company Coding Agent with LangSmith",
+      "summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+      "primary_source": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "supporting_sources": [
+        "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com",
+        "https://x.com/LangChainAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/LangChainAI"
+      ],
+      "related_articles": [
+        "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+        "https://blog.langchain.com/rss.xml",
+        "https://www.langchain.com",
+        "https://blog.langchain.com"
+      ],
+      "entities": [
+        "LangChain"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "framework"
+      ],
+      "score": 67,
+      "selected_item_id": "cand_c3297b1a37d1eee5"
+    },
+    {
+      "cluster_id": "vercel_com_2a44bdf2",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "summary": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by defaul",
+      "primary_source": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "supporting_sources": [
+        "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 66,
+      "selected_item_id": "cand_4274dee7d77edc32"
+    },
+    {
+      "cluster_id": "lennysnewsletter_com_0fb6eb56",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "primary_source": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "supporting_sources": [
+        "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "score": 64,
+      "selected_item_id": "cand_7809342a4c6dfde2"
+    },
+    {
+      "cluster_id": "vercel_com_a9667065",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "summary": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by c",
+      "primary_source": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "supporting_sources": [
+        "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 63,
+      "selected_item_id": "cand_10feab6078d11660"
+    },
+    {
+      "cluster_id": "vercel_com_f0368229",
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "summary": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A",
+      "primary_source": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "supporting_sources": [
+        "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 63,
+      "selected_item_id": "cand_0e587c888a5312e5"
+    },
+    {
+      "cluster_id": "elevenlabs_io_9d01f55d",
+      "title": "ElevenLabs Academy is now open to everyone",
+      "summary": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+      "primary_source": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "supporting_sources": [
+        "https://elevenlabs.io/blog/elevenlabs-academy",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "related_x_posts": [
+        "https://x.com/elevenlabsio"
+      ],
+      "related_articles": [
+        "https://elevenlabs.io/blog/elevenlabs-academy",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "score": 62,
+      "selected_item_id": "cand_e39cdf5a1970f70c"
+    },
+    {
+      "cluster_id": "anthropic_com_c7c2f283",
+      "title": "Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "summary": "Newsroom \\ Anthropic · Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "primary_source": "https://www.anthropic.com/research/aligning-claude",
+      "supporting_sources": [
+        "https://www.anthropic.com/research/aligning-claude",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/AnthropicAI"
+      ],
+      "related_articles": [
+        "https://www.anthropic.com/research/aligning-claude",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "score": 62,
+      "selected_item_id": "cand_9f6da17c11fd0bbf"
+    },
+    {
+      "cluster_id": "anthropic_com_438a0dc9",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "summary": "Newsroom \\ Anthropic · Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "primary_source": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "supporting_sources": [
+        "https://www.anthropic.com/news/updating-claudes-constitution",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/AnthropicAI"
+      ],
+      "related_articles": [
+        "https://www.anthropic.com/news/updating-claudes-constitution",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "score": 62,
+      "selected_item_id": "cand_6683d640eda30076"
+    },
+    {
+      "cluster_id": "anthropic_com_98388524",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "Newsroom \\ Anthropic · Piloting a speed limit on AI self-improvement",
+      "primary_source": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "supporting_sources": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com",
+        "https://x.com/AnthropicAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/AnthropicAI"
+      ],
+      "related_articles": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "tags": [
+        "ai_models",
+        "safety",
+        "official"
+      ],
+      "score": 62,
+      "selected_item_id": "cand_524e7af5f476e79a"
+    },
+    {
+      "cluster_id": "huggingface_co_8f0bec94",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 是 Hugging Face 当日抓取到的公开新增条目。",
+      "primary_source": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "supporting_sources": [
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
+      ],
+      "related_x_posts": [
+        "https://x.com/huggingface"
+      ],
+      "related_articles": [
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog"
+      ],
+      "entities": [
+        "Hugging Face"
+      ],
+      "tags": [
+        "open_source",
+        "papers",
+        "models"
+      ],
+      "score": 62,
+      "selected_item_id": "cand_05a8eff9cb36827b"
+    },
+    {
+      "cluster_id": "lennysnewsletter_com_7e8e2738",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+      "primary_source": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "supporting_sources": [
+        "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "score": 62,
+      "selected_item_id": "cand_0a426455e36dc573"
+    },
+    {
+      "cluster_id": "elevenlabs_io_c18376cf",
+      "title": "ElevenAPI 2026 Year in Review",
+      "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+      "primary_source": "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+      "supporting_sources": [
+        "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog",
+        "https://x.com/elevenlabsio"
+      ],
+      "related_x_posts": [
+        "https://x.com/elevenlabsio"
+      ],
+      "related_articles": [
+        "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+        "https://elevenlabs.io/blog/rss.xml",
+        "https://elevenlabs.io",
+        "https://elevenlabs.io/blog"
+      ],
+      "entities": [
+        "ElevenLabs"
+      ],
+      "tags": [
+        "voice_ai",
+        "audio"
+      ],
+      "score": 61,
+      "selected_item_id": "cand_5546cd1df6308073"
+    },
+    {
+      "cluster_id": "technologyreview_com_c6918ee7",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "primary_source": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "supporting_sources": [
+        "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "score": 61,
+      "selected_item_id": "cand_ffa214d1e7d5fa31"
+    },
+    {
+      "cluster_id": "technologyreview_com_30172fa9",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "primary_source": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "supporting_sources": [
+        "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "https://www.technologyreview.com/topic/artificial-intelligence"
+      ],
+      "entities": [
+        "MIT Technology Review AI"
+      ],
+      "tags": [
+        "ai",
+        "research",
+        "society"
+      ],
+      "score": 61,
+      "selected_item_id": "cand_9077b062d1c6cdc2"
+    },
+    {
+      "cluster_id": "lennysnewsletter_com_c1547f67",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "summary": "Listen now | &#127897;&#65039; My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "primary_source": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "supporting_sources": [
+        "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+        "https://www.lennysnewsletter.com/feed.xml",
+        "https://www.lennysnewsletter.com"
+      ],
+      "entities": [
+        "Lenny's Newsletter"
+      ],
+      "tags": [
+        "product",
+        "growth",
+        "startup"
+      ],
+      "score": 61,
+      "selected_item_id": "cand_b369b98734c0fee7"
+    },
+    {
+      "cluster_id": "mistral_ai_883964f8",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "Latest news | Mistral · Mistral Discovery: Frontier AI in the hands of scientists",
+      "primary_source": "https://mistral.ai/news/mistral-discovery",
+      "supporting_sources": [
+        "https://mistral.ai/news/mistral-discovery",
+        "https://mistral.ai/news",
+        "https://mistral.ai",
+        "https://x.com/MistralAI"
+      ],
+      "related_x_posts": [
+        "https://x.com/MistralAI"
+      ],
+      "related_articles": [
+        "https://mistral.ai/news/mistral-discovery",
+        "https://mistral.ai/news",
+        "https://mistral.ai"
+      ],
+      "entities": [
+        "Mistral AI"
+      ],
+      "tags": [
+        "open_model",
+        "european_ai"
+      ],
+      "score": 60,
+      "selected_item_id": "cand_7eaf8fb6ab738432"
+    }
+  ],
+  "sources": [
+    "deepmind.google",
+    "blog.github.com",
+    "openai.com",
+    "github.blog",
+    "langchain.com",
+    "vercel.com",
+    "lennysnewsletter.com",
+    "elevenlabs.io",
+    "anthropic.com",
+    "huggingface.co",
+    "technologyreview.com",
+    "mistral.ai"
+  ]
+}

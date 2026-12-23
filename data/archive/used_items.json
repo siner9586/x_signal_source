@@ -37576,5 +37576,225 @@
     "cluster_id": "vercel_com_23620b92",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8345d1cf23fac30c",
+    "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "dedupe_key": "bbf239d7aeb94b81",
+    "title": "Bringing real-time security oversight to AI agents",
+    "issue_date": "2026-12-23",
+    "cluster_id": "deepmind_google_d1076379",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_68f280dbc1105492",
+    "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+    "dedupe_key": "a876fb5e7f0e8c04",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "issue_date": "2026-12-23",
+    "cluster_id": "blog_github_com_77179b78",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_afa1e090b04a8b86",
+    "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "dedupe_key": "b8f600ada5ad668a",
+    "title": "ChatGPT for Financial Services Product Dec 22, 2026",
+    "issue_date": "2026-12-23",
+    "cluster_id": "openai_com_965c9e49",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e44c7916301320ce",
+    "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+    "dedupe_key": "06fc7dab3aa6e6da",
+    "title": "An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+    "issue_date": "2026-12-23",
+    "cluster_id": "openai_com_c72045f9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e32b10710d0096d7",
+    "canonical_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "dedupe_key": "811272b8a0fec282",
+    "title": "Opening an OpenAI Office in Canada Company Dec 22, 2026",
+    "issue_date": "2026-12-23",
+    "cluster_id": "openai_com_d53224c7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_72120f1a02161180",
+    "canonical_url": "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing",
+    "dedupe_key": "cc76165acacc12ec",
+    "title": "GitHub Copilot is moving to usage-based billing",
+    "issue_date": "2026-12-23",
+    "cluster_id": "github_blog_d1470033",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c3297b1a37d1eee5",
+    "canonical_url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+    "dedupe_key": "2e2dd86dc71d9d36",
+    "title": "How to Build a Company Coding Agent with LangSmith",
+    "issue_date": "2026-12-23",
+    "cluster_id": "langchain_com_4f6a4c31",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4274dee7d77edc32",
+    "canonical_url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+    "dedupe_key": "ebc179b44f548dab",
+    "title": "Updates to Vercel Agent Investigations in Observability Plus",
+    "issue_date": "2026-12-23",
+    "cluster_id": "vercel_com_2a44bdf2",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7809342a4c6dfde2",
+    "canonical_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+    "dedupe_key": "ec7939490fdbded8",
+    "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+    "issue_date": "2026-12-23",
+    "cluster_id": "lennysnewsletter_com_0fb6eb56",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_10feab6078d11660",
+    "canonical_url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+    "dedupe_key": "03ca2e7a903a63fb",
+    "title": "Batch processing now available in beta on AI Gateway",
+    "issue_date": "2026-12-23",
+    "cluster_id": "vercel_com_a9667065",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0e587c888a5312e5",
+    "canonical_url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+    "dedupe_key": "3d87c40c6ad84657",
+    "title": "Web Analytics custom events now support up to 64 properties",
+    "issue_date": "2026-12-23",
+    "cluster_id": "vercel_com_f0368229",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e39cdf5a1970f70c",
+    "canonical_url": "https://elevenlabs.io/blog/elevenlabs-academy",
+    "dedupe_key": "6b5902089e57375c",
+    "title": "ElevenLabs Academy is now open to everyone",
+    "issue_date": "2026-12-23",
+    "cluster_id": "elevenlabs_io_9d01f55d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9f6da17c11fd0bbf",
+    "canonical_url": "https://www.anthropic.com/research/aligning-claude",
+    "dedupe_key": "36171e8fd12a72c5",
+    "title": "Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+    "issue_date": "2026-12-23",
+    "cluster_id": "anthropic_com_c7c2f283",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6683d640eda30076",
+    "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "dedupe_key": "0cba0d75f5714474",
+    "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "issue_date": "2026-12-23",
+    "cluster_id": "anthropic_com_438a0dc9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_524e7af5f476e79a",
+    "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "dedupe_key": "cbdc0b195ac4bc45",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "issue_date": "2026-12-23",
+    "cluster_id": "anthropic_com_98388524",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_05a8eff9cb36827b",
+    "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "dedupe_key": "ca359254e8de1ba4",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "issue_date": "2026-12-23",
+    "cluster_id": "huggingface_co_8f0bec94",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0a426455e36dc573",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+    "dedupe_key": "b8c1c7ea04c1682d",
+    "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+    "issue_date": "2026-12-23",
+    "cluster_id": "lennysnewsletter_com_7e8e2738",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5546cd1df6308073",
+    "canonical_url": "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+    "dedupe_key": "7b2ab94bfd6ab6f6",
+    "title": "ElevenAPI 2026 Year in Review",
+    "issue_date": "2026-12-23",
+    "cluster_id": "elevenlabs_io_c18376cf",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ffa214d1e7d5fa31",
+    "canonical_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+    "dedupe_key": "27100fc8f6b2596f",
+    "title": "AI in science: 5 existential questions, answered",
+    "issue_date": "2026-12-23",
+    "cluster_id": "technologyreview_com_c6918ee7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9077b062d1c6cdc2",
+    "canonical_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+    "dedupe_key": "ba53079c85461daa",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "issue_date": "2026-12-23",
+    "cluster_id": "technologyreview_com_30172fa9",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b369b98734c0fee7",
+    "canonical_url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+    "dedupe_key": "46dd7aec47bbe776",
+    "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+    "issue_date": "2026-12-23",
+    "cluster_id": "lennysnewsletter_com_c1547f67",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7eaf8fb6ab738432",
+    "canonical_url": "https://mistral.ai/news/mistral-discovery",
+    "dedupe_key": "fe19201faa9de37f",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "issue_date": "2026-12-23",
+    "cluster_id": "mistral_ai_883964f8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
