@@ -37796,5 +37796,205 @@
     "cluster_id": "mistral_ai_883964f8",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8f2584c8e1aafc13",
+    "canonical_url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+    "dedupe_key": "523e23734874f348",
+    "title": "Everything You Need to Take an Agent to Production",
+    "issue_date": "2026-12-24",
+    "cluster_id": "langchain_com_e160ce0b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fc9507e2d0b3ebf4",
+    "canonical_url": "https://openai.com/index/animating-worlds",
+    "dedupe_key": "702d5ed7fc427831",
+    "title": "Animating worlds Research Dec 23, 2026",
+    "issue_date": "2026-12-24",
+    "cluster_id": "openai_com_0887a512",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_74e777340df1dec4",
+    "canonical_url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+    "dedupe_key": "9ef1753af9919bc3",
+    "title": "Vercel Drives are now accessible without a Sandbox",
+    "issue_date": "2026-12-24",
+    "cluster_id": "vercel_com_e458812a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_2b3730b197227d10",
+    "canonical_url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+    "dedupe_key": "59b99290cf048d3e",
+    "title": "MCP Observability now shows response sizes",
+    "issue_date": "2026-12-24",
+    "cluster_id": "vercel_com_8636a0ac",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_01713631c3231049",
+    "canonical_url": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+    "dedupe_key": "5eb101c608fad4bd",
+    "title": "Vercel Daemons now run in custom environments",
+    "issue_date": "2026-12-24",
+    "cluster_id": "vercel_com_c603cb35",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0664896a063073dc",
+    "canonical_url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+    "dedupe_key": "7cd37755074ca957",
+    "title": "What classic machine learning finds in your eval scores",
+    "issue_date": "2026-12-24",
+    "cluster_id": "langchain_com_cdbe87eb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1dfe307578207914",
+    "canonical_url": "https://www.langchain.com/blog/how-current-models-misbehave",
+    "dedupe_key": "c84731b58985c17d",
+    "title": "How current models misbehave",
+    "issue_date": "2026-12-24",
+    "cluster_id": "langchain_com_8eff83df",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c9e0f7237eb67d0a",
+    "canonical_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+    "dedupe_key": "49f117ada04423c6",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+    "issue_date": "2026-12-24",
+    "cluster_id": "technologyreview_com_6a038f74",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e9bf8e6c65624504",
+    "canonical_url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+    "dedupe_key": "0f574a50635d0b52",
+    "title": "How we built Vercel Racing Club",
+    "issue_date": "2026-12-24",
+    "cluster_id": "vercel_com_5a0c7d3b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_aa85da89bf2701a4",
+    "canonical_url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+    "dedupe_key": "e924b960a82ea472",
+    "title": "Vercel Sandbox deletion now waits for shutdown",
+    "issue_date": "2026-12-24",
+    "cluster_id": "vercel_com_97f983af",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d40cf72343ecee62",
+    "canonical_url": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
+    "dedupe_key": "385e7573b60799ef",
+    "title": "Seedance 2.6 Flash now available on AI Gateway",
+    "issue_date": "2026-12-24",
+    "cluster_id": "vercel_com_512c4c14",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4a63dd10772f886d",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+    "dedupe_key": "f2fcb501000e4ad6",
+    "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+    "issue_date": "2026-12-24",
+    "cluster_id": "lennysnewsletter_com_6538bfb5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fbde77781f2d79a5",
+    "canonical_url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+    "dedupe_key": "63cad08f2cc4f3b5",
+    "title": "See the data behind our investigation of deaths at the border",
+    "issue_date": "2026-12-24",
+    "cluster_id": "technologyreview_com_e693faa4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0ecf518b9224943a",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=1100&amp%3Bshow=50",
+    "dedupe_key": "42ae5dceb9f241ec",
+    "title": "Fri, 18 Dec 2026",
+    "issue_date": "2026-12-24",
+    "cluster_id": "arxiv_org_ae1f0a83",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d2013dc243418f29",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=1400&amp%3Bshow=50",
+    "dedupe_key": "768dd296f38bd61e",
+    "title": "Thu, 17 Dec 2026",
+    "issue_date": "2026-12-24",
+    "cluster_id": "arxiv_org_643ee896",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cfb6b9246d79346c",
+    "canonical_url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
+    "dedupe_key": "83e59640d5058f58",
+    "title": "How to transcribe long audio and video files with an API",
+    "issue_date": "2026-12-24",
+    "cluster_id": "elevenlabs_io_36e68ccf",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8be7403fdc96f68e",
+    "canonical_url": "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech",
+    "dedupe_key": "a844f35f8013cb4e",
+    "title": "What is code-switching? Transcribing mixed-language speech",
+    "issue_date": "2026-12-24",
+    "cluster_id": "elevenlabs_io_4ed3c4c0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_fb98dbbf4aecc438",
+    "canonical_url": "https://elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2",
+    "dedupe_key": "93af824b0d19cb12",
+    "title": "ElevenLabs Engineers OSS Fund: $52,200 for open source",
+    "issue_date": "2026-12-24",
+    "cluster_id": "elevenlabs_io_a23fd765",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_77cab4790657301d",
+    "canonical_url": "https://elevenlabs.io/blog/voice-design-v4",
+    "dedupe_key": "c57a5781d5d530b5",
+    "title": "Introducing Voice Design v4",
+    "issue_date": "2026-12-24",
+    "cluster_id": "elevenlabs_io_48960eff",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0b36d5297c0583a2",
+    "canonical_url": "https://elevenlabs.io/blog/iheartmedia",
+    "dedupe_key": "9d82755c12a01e42",
+    "title": "iHeartMedia localizes English podcasts into Arabic with ElevenLabs",
+    "issue_date": "2026-12-24",
+    "cluster_id": "elevenlabs_io_1bbfbd2a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
