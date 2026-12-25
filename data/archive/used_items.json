@@ -37996,5 +37996,145 @@
     "cluster_id": "elevenlabs_io_1bbfbd2a",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b11b90e859fb65ef",
+    "canonical_url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+    "dedupe_key": "fcd8d49bf8da6750",
+    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+    "issue_date": "2026-12-25",
+    "cluster_id": "vercel_com_295ec385",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9192905a84805bc1",
+    "canonical_url": "https://vercel.com/blog/nitro-v3-on-vercel",
+    "dedupe_key": "9149e2251ab8bbca",
+    "title": "Nitro v3 on Vercel",
+    "issue_date": "2026-12-25",
+    "cluster_id": "vercel_com_fe32ee0a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b00d7775af68a33e",
+    "canonical_url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+    "dedupe_key": "93cf08d753822fb8",
+    "title": "Building vgpu, a WebGPU library designed by and for agents",
+    "issue_date": "2026-12-25",
+    "cluster_id": "vercel_com_28982b36",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0ee9e91009ecf40f",
+    "canonical_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "dedupe_key": "4f9e13fb3afe5a2d",
+    "title": "A Sonnet for Another Machine Safety and Alignment Dec 23, 2026",
+    "issue_date": "2026-12-25",
+    "cluster_id": "openai_com_55132e25",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_27f9ff0e42645958",
+    "canonical_url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+    "dedupe_key": "046942c0365de891",
+    "title": "Monitor delivery health for Vercel Drains",
+    "issue_date": "2026-12-25",
+    "cluster_id": "vercel_com_fddd9fc3",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d3c5261cecd3af09",
+    "canonical_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+    "dedupe_key": "0c273e808a51031e",
+    "title": "AI is giving people an extreme case of future shock",
+    "issue_date": "2026-12-25",
+    "cluster_id": "technologyreview_com_417f1531",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_0a37cb1e9d3f9bb1",
+    "canonical_url": "https://elevenlabs.io/blog/session-border-controller",
+    "dedupe_key": "e49d19c983f2fa4f",
+    "title": "Session border controller: How it secures voice networks",
+    "issue_date": "2026-12-25",
+    "cluster_id": "elevenlabs_io_6fba1876",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_6c2f4ad393be861a",
+    "canonical_url": "https://arxiv.org/list/cs.CL/recent?skip=200&amp%3Bshow=50",
+    "dedupe_key": "1cc90f685f5dcc45",
+    "title": "Tue, 22 Dec 2026",
+    "issue_date": "2026-12-25",
+    "cluster_id": "arxiv_org_01910345",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_c6f7e5e93bcc4cc1",
+    "canonical_url": "https://arxiv.org/list/cs.CL/recent?skip=450&amp%3Bshow=50",
+    "dedupe_key": "8422257612e4995e",
+    "title": "Mon, 21 Dec 2026",
+    "issue_date": "2026-12-25",
+    "cluster_id": "arxiv_org_234249c8",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_42504aa14439d856",
+    "canonical_url": "https://arxiv.org/abs/2612.05410",
+    "dedupe_key": "2d906047685a3b6a",
+    "title": "arXiv:2612.05410",
+    "issue_date": "2026-12-25",
+    "cluster_id": "arxiv_org_53f9880f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_b9985a63043dea8f",
+    "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=200&amp%3Bshow=50",
+    "dedupe_key": "3ebcabad0933a4da",
+    "title": "Wed, 23 Dec 2026",
+    "issue_date": "2026-12-25",
+    "cluster_id": "arxiv_org_e7c92f26",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_edcd4d7a185c6ef6",
+    "canonical_url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats",
+    "dedupe_key": "c9f65d45b3e20b61",
+    "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+    "issue_date": "2026-12-25",
+    "cluster_id": "stratechery_com_edd9cb01",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_12f5231f1c063099",
+    "canonical_url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th",
+    "dedupe_key": "197c4d10441b5ffb",
+    "title": "Winter Break: December 22nd to January 4th",
+    "issue_date": "2026-12-25",
+    "cluster_id": "stratechery_com_02198314",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_31b702a48411b177",
+    "canonical_url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review",
+    "dedupe_key": "9d645a06bd4df081",
+    "title": "The 2026 Stratechery Year in Review",
+    "issue_date": "2026-12-25",
+    "cluster_id": "stratechery_com_a1c68426",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
