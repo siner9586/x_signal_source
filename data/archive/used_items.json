@@ -38136,5 +38136,35 @@
     "cluster_id": "stratechery_com_a1c68426",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_66e16f8d7d7a2aa1",
+    "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+    "dedupe_key": "9ce544be338e7899",
+    "title": "Kimi K3.2 Flash now available on AI Gateway",
+    "issue_date": "2026-12-26",
+    "cluster_id": "vercel_com_79bdea6f",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_dc103e4057e02b63",
+    "canonical_url": "https://arxiv.org/abs/2612.39040",
+    "dedupe_key": "2ca9cce699685292",
+    "title": "arXiv:2612.39040",
+    "issue_date": "2026-12-26",
+    "cluster_id": "arxiv_org_55987f55",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_3715e143befe6f16",
+    "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+    "dedupe_key": "93f62ece463f22ab",
+    "title": "Thu, 24 Dec 2026",
+    "issue_date": "2026-12-26",
+    "cluster_id": "arxiv_org_e32218c4",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
-    "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-    "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-    "summary": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context caching, with always-on reasoning across low , high , and max effort levels. Select zai/glm-5.4 in any coding agent or app conn",
+    "title": "Kimi K3.2 Flash now available on AI Gateway",
+    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+    "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
     "tags": [
       "sdk",
       "ai_infra",
@@ -10,139 +10,27 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "score": 71
   },
   {
-    "title": "Nitro v3 on Vercel",
-    "url": "https://vercel.com/blog/nitro-v3-on-vercel",
-    "summary": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms. We’re running Workflow Server, the backend for Vercel’s Workflow SDK , on Nitro v3 at about 500 million requests a day. Running ",
+    "title": "arXiv:2612.39040",
+    "url": "https://arxiv.org/abs/2612.39040",
+    "summary": "Artificial Intelligence · arXiv:2612.39040",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-25",
-    "score": 70
-  },
-  {
-    "title": "Building vgpu, a WebGPU library designed by and for agents",
-    "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
-    "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for vercel.com , someone on our team had to run each version locally, take a screenshot, and send it back with notes. We wanted our agents to be able to render and inspect the results themselves, including in sandboxes w",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-25",
-    "score": 69
-  },
-  {
-    "title": "A Sonnet for Another Machine Safety and Alignment Dec 23, 2026",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "summary": "OpenAI News | OpenAI · A Sonnet for Another Machine Safety and Alignment Dec 23, 2026",
-    "tags": [
-      "ai_models",
-      "official",
-      "research",
-      "developer"
-    ],
-    "author": "OpenAI",
-    "source": "openai.com",
-    "date": "2026-12-25",
-    "score": 67
-  },
-  {
-    "title": "Monitor delivery health for Vercel Drains",
-    "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
-    "summary": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours. In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days. Drain statuses are also available via CLI with vercel drains list . You or your agent can see and analyze deliveries across all your drains by querying the same data as the dashboard charts ",
-    "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-25",
-    "score": 66
-  },
-  {
-    "title": "AI is giving people an extreme case of future shock",
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
-    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
-    "tags": [
+      "paper",
       "ai",
-      "research",
-      "society"
-    ],
-    "author": "MIT Technology Review AI",
-    "source": "technologyreview.com",
-    "date": "2026-12-25",
-    "score": 61
-  },
-  {
-    "title": "Session border controller: How it secures voice networks",
-    "url": "https://elevenlabs.io/blog/session-border-controller",
-    "summary": "Learn what a session border controller (SBC) does, how it secures VoIP with TLS/SRTP encryption and NAT traversal, and how to connect one to ElevenLabs.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-25",
-    "score": 59
-  },
-  {
-    "title": "Tue, 22 Dec 2026",
-    "url": "https://arxiv.org/list/cs.CL/recent?skip=200&amp%3Bshow=50",
-    "summary": "Computation and Language · Tue, 22 Dec 2026",
-    "tags": [
-      "paper",
-      "nlp",
       "arxiv"
     ],
-    "author": "arXiv CS CL",
+    "author": "arXiv CS AI",
     "source": "arxiv.org",
-    "date": "2026-12-25",
-    "score": 59
+    "date": "2026-12-26",
+    "score": 60
   },
   {
-    "title": "Mon, 21 Dec 2026",
-    "url": "https://arxiv.org/list/cs.CL/recent?skip=450&amp%3Bshow=50",
-    "summary": "Computation and Language · Mon, 21 Dec 2026",
-    "tags": [
-      "paper",
-      "nlp",
-      "arxiv"
-    ],
-    "author": "arXiv CS CL",
-    "source": "arxiv.org",
-    "date": "2026-12-25",
-    "score": 59
-  },
-  {
-    "title": "arXiv:2612.05410",
-    "url": "https://arxiv.org/abs/2612.05410",
-    "summary": "Computation and Language · arXiv:2612.05410",
-    "tags": [
-      "paper",
-      "nlp",
-      "arxiv"
-    ],
-    "author": "arXiv CS CL",
-    "source": "arxiv.org",
-    "date": "2026-12-25",
-    "score": 59
-  },
-  {
-    "title": "Wed, 23 Dec 2026",
-    "url": "https://arxiv.org/list/cs.LG/recent?skip=200&amp%3Bshow=50",
-    "summary": "Machine Learning · Wed, 23 Dec 2026",
+    "title": "Thu, 24 Dec 2026",
+    "url": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+    "summary": "Machine Learning · Thu, 24 Dec 2026",
     "tags": [
       "paper",
       "machine_learning",
@@ -150,49 +38,7 @@
     ],
     "author": "arXiv CS LG",
     "source": "arxiv.org",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "score": 59
-  },
-  {
-    "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-    "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats",
-    "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-25",
-    "score": 58
-  },
-  {
-    "title": "Winter Break: December 22nd to January 4th",
-    "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th",
-    "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule. The full [&#8230;]",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-25",
-    "score": 56
-  },
-  {
-    "title": "The 2026 Stratechery Year in Review",
-    "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review",
-    "summary": "The most popular and most important posts on Stratechery in 2026.",
-    "tags": [
-      "strategy",
-      "tech",
-      "business"
-    ],
-    "author": "Stratechery",
-    "source": "stratechery.com",
-    "date": "2026-12-25",
-    "score": 56
   }
 ]

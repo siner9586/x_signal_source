@@ -1,0 +1,579 @@
+{
+  "metadata": {
+    "issue_date": "2026-12-26",
+    "generated_at": "2026-12-26T00:56:18.290Z",
+    "timezone": "Asia/Shanghai",
+    "source_mode": "live_fetch_only",
+    "strict_new_only": true,
+    "sources_scanned": 118,
+    "fetch_jobs": 224,
+    "candidates_count": 863,
+    "selected_count": 3,
+    "duplicates_blocked": 860,
+    "stale_candidates_blocked": 0,
+    "fetch_failures": 80,
+    "no_new_content": false,
+    "initial_source_index": false
+  },
+  "summary": {
+    "one_liner": "本期由每日自动流水线生成：仅展示当日 live fetch 抓取、且未在历史期展示过的新内容。",
+    "trends": [
+      "AI Agent",
+      "AI Coding",
+      "AI Infra",
+      "Research",
+      "Startup / Investment"
+    ],
+    "watch_next": [
+      "公开 RSS / Atom / HTML 新条目",
+      "GitHub releases 与技术博客",
+      "人工维护 X Article / Thread seed list",
+      "播客长访谈中的一手判断"
+    ]
+  },
+  "must_read": [],
+  "worth_reading": [
+    {
+      "id": "cand_66e16f8d7d7a2aa1",
+      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-25T00:00:00.000Z",
+      "captured_at": "2026-12-26T00:56:11.198Z",
+      "captured_issue": "2026-12-26",
+      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
+      "excerpt": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 93,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 71,
+      "rank": 23,
+      "cluster_id": "vercel_com_79bdea6f",
+      "dedupe_key": "9ce544be338e7899",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Kimi K3.2 Flash now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-26",
+      "last_seen_issue": "2026-12-26",
+      "used_in_issue": "2026-12-26"
+    }
+  ],
+  "signal_watch": [
+    {
+      "id": "cand_dc103e4057e02b63",
+      "canonical_url": "https://arxiv.org/abs/2612.39040",
+      "source_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS AI",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "arXiv:2612.39040",
+      "subtitle": "",
+      "author": "arXiv CS AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-26T00:56:17.217Z",
+      "captured_issue": "2026-12-26",
+      "summary": "Artificial Intelligence · arXiv:2612.39040",
+      "excerpt": "Artificial Intelligence · arXiv:2612.39040",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "ai",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/abs/2612.39040",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 60,
+      "rank": 820,
+      "cluster_id": "arxiv_org_55987f55",
+      "dedupe_key": "2ca9cce699685292",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：arXiv:2612.39040 来自 arXiv CS AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-26",
+      "last_seen_issue": "2026-12-26",
+      "used_in_issue": "2026-12-26"
+    },
+    {
+      "id": "cand_3715e143befe6f16",
+      "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+      "source_url": "https://arxiv.org/list/cs.LG/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.LG/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS LG",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "Thu, 24 Dec 2026",
+      "subtitle": "",
+      "author": "arXiv CS LG",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS LG",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-26T00:56:17.486Z",
+      "captured_issue": "2026-12-26",
+      "summary": "Machine Learning · Thu, 24 Dec 2026",
+      "excerpt": "Machine Learning · Thu, 24 Dec 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "machine_learning",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS LG"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 59,
+      "rank": 848,
+      "cluster_id": "arxiv_org_e32218c4",
+      "dedupe_key": "93f62ece463f22ab",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Thu, 24 Dec 2026 来自 arXiv CS LG 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-26",
+      "last_seen_issue": "2026-12-26",
+      "used_in_issue": "2026-12-26"
+    }
+  ],
+  "hot_rank": [
+    {
+      "id": "cand_66e16f8d7d7a2aa1",
+      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-25T00:00:00.000Z",
+      "captured_at": "2026-12-26T00:56:11.198Z",
+      "captured_issue": "2026-12-26",
+      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
+      "excerpt": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 93,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 98,
+      "total_score": 71,
+      "rank": 23,
+      "cluster_id": "vercel_com_79bdea6f",
+      "dedupe_key": "9ce544be338e7899",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Kimi K3.2 Flash now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-26",
+      "last_seen_issue": "2026-12-26",
+      "used_in_issue": "2026-12-26"
+    },
+    {
+      "id": "cand_dc103e4057e02b63",
+      "canonical_url": "https://arxiv.org/abs/2612.39040",
+      "source_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS AI",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "arXiv:2612.39040",
+      "subtitle": "",
+      "author": "arXiv CS AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-26T00:56:17.217Z",
+      "captured_issue": "2026-12-26",
+      "summary": "Artificial Intelligence · arXiv:2612.39040",
+      "excerpt": "Artificial Intelligence · arXiv:2612.39040",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "ai",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/abs/2612.39040",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 60,
+      "rank": 820,
+      "cluster_id": "arxiv_org_55987f55",
+      "dedupe_key": "2ca9cce699685292",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：arXiv:2612.39040 来自 arXiv CS AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-26",
+      "last_seen_issue": "2026-12-26",
+      "used_in_issue": "2026-12-26"
+    },
+    {
+      "id": "cand_3715e143befe6f16",
+      "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+      "source_url": "https://arxiv.org/list/cs.LG/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.LG/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS LG",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "Thu, 24 Dec 2026",
+      "subtitle": "",
+      "author": "arXiv CS LG",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS LG",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-26T00:56:17.486Z",
+      "captured_issue": "2026-12-26",
+      "summary": "Machine Learning · Thu, 24 Dec 2026",
+      "excerpt": "Machine Learning · Thu, 24 Dec 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "machine_learning",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS LG"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 59,
+      "rank": 848,
+      "cluster_id": "arxiv_org_e32218c4",
+      "dedupe_key": "93f62ece463f22ab",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Thu, 24 Dec 2026 来自 arXiv CS LG 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-26",
+      "last_seen_issue": "2026-12-26",
+      "used_in_issue": "2026-12-26"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "vercel_com_79bdea6f",
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
+      "primary_source": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "supporting_sources": [
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 71,
+      "selected_item_id": "cand_66e16f8d7d7a2aa1"
+    },
+    {
+      "cluster_id": "arxiv_org_55987f55",
+      "title": "arXiv:2612.39040",
+      "summary": "Artificial Intelligence · arXiv:2612.39040",
+      "primary_source": "https://arxiv.org/abs/2612.39040",
+      "supporting_sources": [
+        "https://arxiv.org/abs/2612.39040",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://arxiv.org/abs/2612.39040",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "entities": [
+        "arXiv CS AI"
+      ],
+      "tags": [
+        "paper",
+        "ai",
+        "arxiv"
+      ],
+      "score": 60,
+      "selected_item_id": "cand_dc103e4057e02b63"
+    },
+    {
+      "cluster_id": "arxiv_org_e32218c4",
+      "title": "Thu, 24 Dec 2026",
+      "summary": "Machine Learning · Thu, 24 Dec 2026",
+      "primary_source": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+      "supporting_sources": [
+        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "entities": [
+        "arXiv CS LG"
+      ],
+      "tags": [
+        "paper",
+        "machine_learning",
+        "arxiv"
+      ],
+      "score": 59,
+      "selected_item_id": "cand_3715e143befe6f16"
+    }
+  ],
+  "sources": [
+    "vercel.com",
+    "arxiv.org"
+  ]
+}
