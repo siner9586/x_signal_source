@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "issue_date": "2026-12-26",
-    "generated_at": "2026-12-26T00:56:18.290Z",
+    "issue_date": "2026-12-27",
+    "generated_at": "2026-12-27T00:23:46.362Z",
     "timezone": "Asia/Shanghai",
     "source_mode": "live_fetch_only",
     "strict_new_only": true,
     "sources_scanned": 118,
     "fetch_jobs": 224,
-    "candidates_count": 863,
-    "selected_count": 3,
-    "duplicates_blocked": 860,
+    "candidates_count": 868,
+    "selected_count": 2,
+    "duplicates_blocked": 866,
     "stale_candidates_blocked": 0,
     "fetch_failures": 80,
     "no_new_content": false,
@@ -32,120 +32,42 @@
     ]
   },
   "must_read": [],
-  "worth_reading": [
-    {
-      "id": "cand_66e16f8d7d7a2aa1",
-      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-      "source_url": "https://vercel.com/blog/feed.xml",
-      "source_fetch_url": "https://vercel.com/blog/feed.xml",
-      "source_platform": "web",
-      "source_domain": "vercel.com",
-      "source_name": "Vercel AI",
-      "source_file": "external_sources.yaml",
-      "source_mode": "live_fetch",
-      "content_type": "company_blog",
-      "title": "Kimi K3.2 Flash now available on AI Gateway",
-      "subtitle": "",
-      "author": "Vercel AI",
-      "author_handle": "",
-      "author_role": "",
-      "organization": "Vercel AI",
-      "language": "unknown",
-      "published_at": "2026-12-25T00:00:00.000Z",
-      "captured_at": "2026-12-26T00:56:11.198Z",
-      "captured_issue": "2026-12-26",
-      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
-      "excerpt": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
-      "raw_text_available": false,
-      "topics": [
-        "AI Signal"
-      ],
-      "tags": [
-        "sdk",
-        "ai_infra",
-        "frontend"
-      ],
-      "entities": [
-        "Vercel AI"
-      ],
-      "mentioned_companies": [],
-      "mentioned_people": [],
-      "mentioned_products": [],
-      "mentioned_papers": [],
-      "mentioned_repos": [],
-      "evidence_links": [
-        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-        "https://vercel.com/blog/feed.xml",
-        "https://vercel.com/ai",
-        "https://vercel.com/blog",
-        "https://x.com/vercel"
-      ],
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 0,
-        "comments": 0,
-        "stars": 0,
-        "score": 0
-      },
-      "source_score": 100,
-      "information_density_score": 42,
-      "originality_score": 38,
-      "trend_score": 93,
-      "evidence_score": 93,
-      "heat_score": 40,
-      "site_fit_score": 98,
-      "total_score": 71,
-      "rank": 23,
-      "cluster_id": "vercel_com_79bdea6f",
-      "dedupe_key": "9ce544be338e7899",
-      "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Kimi K3.2 Flash now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
-      "reason_rejected": "",
-      "fetch_status": "ok",
-      "fetch_error": "",
-      "first_seen_issue": "2026-12-26",
-      "last_seen_issue": "2026-12-26",
-      "used_in_issue": "2026-12-26"
-    }
-  ],
+  "worth_reading": [],
   "signal_watch": [
     {
-      "id": "cand_dc103e4057e02b63",
-      "canonical_url": "https://arxiv.org/abs/2612.39040",
-      "source_url": "https://arxiv.org/list/cs.AI/recent",
-      "source_fetch_url": "https://arxiv.org/list/cs.AI/recent",
+      "id": "cand_466c2ce6d9c882d4",
+      "canonical_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source_url": "https://importai.substack.com/feed.xml",
+      "source_fetch_url": "https://importai.substack.com/feed.xml",
       "source_platform": "web",
-      "source_domain": "arxiv.org",
-      "source_name": "arXiv CS AI",
-      "source_file": "research.yaml",
+      "source_domain": "importai.substack.com",
+      "source_name": "Import AI",
+      "source_file": "media.yaml",
       "source_mode": "live_fetch",
-      "content_type": "paper",
-      "title": "arXiv:2612.39040",
+      "content_type": "external_article",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
       "subtitle": "",
-      "author": "arXiv CS AI",
+      "author": "Import AI",
       "author_handle": "",
       "author_role": "",
-      "organization": "arXiv CS AI",
+      "organization": "Import AI",
       "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-26T00:56:17.217Z",
-      "captured_issue": "2026-12-26",
-      "summary": "Artificial Intelligence · arXiv:2612.39040",
-      "excerpt": "Artificial Intelligence · arXiv:2612.39040",
+      "published_at": "Mon, 07 Dec 2026 14:02:45 GMT",
+      "captured_at": "2026-12-27T00:23:44.769Z",
+      "captured_issue": "2026-12-27",
+      "summary": "Who decides about the moon?",
+      "excerpt": "Who decides about the moon?",
       "raw_text_available": false,
       "topics": [
-        "AI Signal"
+        "Research"
       ],
       "tags": [
-        "paper",
         "ai",
-        "arxiv"
+        "newsletter",
+        "research"
       ],
       "entities": [
-        "arXiv CS AI"
+        "Import AI"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
@@ -153,8 +75,9 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://arxiv.org/abs/2612.39040",
-        "https://arxiv.org/list/cs.AI/recent"
+        "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "engagement": {
         "likes": 0,
@@ -172,54 +95,54 @@
       "trend_score": 45,
       "evidence_score": 75,
       "heat_score": 40,
-      "site_fit_score": 62,
-      "total_score": 60,
-      "rank": 820,
-      "cluster_id": "arxiv_org_55987f55",
-      "dedupe_key": "2ca9cce699685292",
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 735,
+      "cluster_id": "importai_substack_com_caff29bb",
+      "dedupe_key": "5e979f51a4d40841",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：arXiv:2612.39040 来自 arXiv CS AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI 来自 Import AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-26",
-      "last_seen_issue": "2026-12-26",
-      "used_in_issue": "2026-12-26"
+      "first_seen_issue": "2026-12-27",
+      "last_seen_issue": "2026-12-27",
+      "used_in_issue": "2026-12-27"
     },
     {
-      "id": "cand_3715e143befe6f16",
-      "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
-      "source_url": "https://arxiv.org/list/cs.LG/recent",
-      "source_fetch_url": "https://arxiv.org/list/cs.LG/recent",
+      "id": "cand_8f9118d050701dc9",
+      "canonical_url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "source_url": "https://importai.substack.com/feed.xml",
+      "source_fetch_url": "https://importai.substack.com/feed.xml",
       "source_platform": "web",
-      "source_domain": "arxiv.org",
-      "source_name": "arXiv CS LG",
-      "source_file": "research.yaml",
+      "source_domain": "importai.substack.com",
+      "source_name": "Import AI",
+      "source_file": "media.yaml",
       "source_mode": "live_fetch",
-      "content_type": "paper",
-      "title": "Thu, 24 Dec 2026",
+      "content_type": "external_article",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
       "subtitle": "",
-      "author": "arXiv CS LG",
+      "author": "Import AI",
       "author_handle": "",
       "author_role": "",
-      "organization": "arXiv CS LG",
+      "organization": "Import AI",
       "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-26T00:56:17.486Z",
-      "captured_issue": "2026-12-26",
-      "summary": "Machine Learning · Thu, 24 Dec 2026",
-      "excerpt": "Machine Learning · Thu, 24 Dec 2026",
+      "published_at": "Mon, 30 Nov 2026 13:31:36 GMT",
+      "captured_at": "2026-12-27T00:23:44.769Z",
+      "captured_issue": "2026-12-27",
+      "summary": "What else reaches back in time besides AI?",
+      "excerpt": "What else reaches back in time besides AI?",
       "raw_text_available": false,
       "topics": [
-        "AI Signal"
+        "Research"
       ],
       "tags": [
-        "paper",
-        "machine_learning",
-        "arxiv"
+        "ai",
+        "newsletter",
+        "research"
       ],
       "entities": [
-        "arXiv CS LG"
+        "Import AI"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
@@ -227,8 +150,9 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
-        "https://arxiv.org/list/cs.LG/recent"
+        "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "engagement": {
         "likes": 0,
@@ -246,133 +170,56 @@
       "trend_score": 45,
       "evidence_score": 75,
       "heat_score": 40,
-      "site_fit_score": 50,
-      "total_score": 59,
-      "rank": 848,
-      "cluster_id": "arxiv_org_e32218c4",
-      "dedupe_key": "93f62ece463f22ab",
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 736,
+      "cluster_id": "importai_substack_com_3d71068a",
+      "dedupe_key": "ffd210c591980967",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Thu, 24 Dec 2026 来自 arXiv CS LG 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method 来自 Import AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-26",
-      "last_seen_issue": "2026-12-26",
-      "used_in_issue": "2026-12-26"
+      "first_seen_issue": "2026-12-27",
+      "last_seen_issue": "2026-12-27",
+      "used_in_issue": "2026-12-27"
     }
   ],
   "hot_rank": [
     {
-      "id": "cand_66e16f8d7d7a2aa1",
-      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-      "source_url": "https://vercel.com/blog/feed.xml",
-      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "id": "cand_466c2ce6d9c882d4",
+      "canonical_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source_url": "https://importai.substack.com/feed.xml",
+      "source_fetch_url": "https://importai.substack.com/feed.xml",
       "source_platform": "web",
-      "source_domain": "vercel.com",
-      "source_name": "Vercel AI",
-      "source_file": "external_sources.yaml",
+      "source_domain": "importai.substack.com",
+      "source_name": "Import AI",
+      "source_file": "media.yaml",
       "source_mode": "live_fetch",
-      "content_type": "company_blog",
-      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "content_type": "external_article",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
       "subtitle": "",
-      "author": "Vercel AI",
+      "author": "Import AI",
       "author_handle": "",
       "author_role": "",
-      "organization": "Vercel AI",
+      "organization": "Import AI",
       "language": "unknown",
-      "published_at": "2026-12-25T00:00:00.000Z",
-      "captured_at": "2026-12-26T00:56:11.198Z",
-      "captured_issue": "2026-12-26",
-      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
-      "excerpt": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
+      "published_at": "Mon, 07 Dec 2026 14:02:45 GMT",
+      "captured_at": "2026-12-27T00:23:44.769Z",
+      "captured_issue": "2026-12-27",
+      "summary": "Who decides about the moon?",
+      "excerpt": "Who decides about the moon?",
       "raw_text_available": false,
       "topics": [
-        "AI Signal"
+        "Research"
       ],
       "tags": [
-        "sdk",
-        "ai_infra",
-        "frontend"
-      ],
-      "entities": [
-        "Vercel AI"
-      ],
-      "mentioned_companies": [],
-      "mentioned_people": [],
-      "mentioned_products": [],
-      "mentioned_papers": [],
-      "mentioned_repos": [],
-      "evidence_links": [
-        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-        "https://vercel.com/blog/feed.xml",
-        "https://vercel.com/ai",
-        "https://vercel.com/blog",
-        "https://x.com/vercel"
-      ],
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 0,
-        "comments": 0,
-        "stars": 0,
-        "score": 0
-      },
-      "source_score": 100,
-      "information_density_score": 42,
-      "originality_score": 38,
-      "trend_score": 93,
-      "evidence_score": 93,
-      "heat_score": 40,
-      "site_fit_score": 98,
-      "total_score": 71,
-      "rank": 23,
-      "cluster_id": "vercel_com_79bdea6f",
-      "dedupe_key": "9ce544be338e7899",
-      "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Kimi K3.2 Flash now available on AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
-      "reason_rejected": "",
-      "fetch_status": "ok",
-      "fetch_error": "",
-      "first_seen_issue": "2026-12-26",
-      "last_seen_issue": "2026-12-26",
-      "used_in_issue": "2026-12-26"
-    },
-    {
-      "id": "cand_dc103e4057e02b63",
-      "canonical_url": "https://arxiv.org/abs/2612.39040",
-      "source_url": "https://arxiv.org/list/cs.AI/recent",
-      "source_fetch_url": "https://arxiv.org/list/cs.AI/recent",
-      "source_platform": "web",
-      "source_domain": "arxiv.org",
-      "source_name": "arXiv CS AI",
-      "source_file": "research.yaml",
-      "source_mode": "live_fetch",
-      "content_type": "paper",
-      "title": "arXiv:2612.39040",
-      "subtitle": "",
-      "author": "arXiv CS AI",
-      "author_handle": "",
-      "author_role": "",
-      "organization": "arXiv CS AI",
-      "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-26T00:56:17.217Z",
-      "captured_issue": "2026-12-26",
-      "summary": "Artificial Intelligence · arXiv:2612.39040",
-      "excerpt": "Artificial Intelligence · arXiv:2612.39040",
-      "raw_text_available": false,
-      "topics": [
-        "AI Signal"
-      ],
-      "tags": [
-        "paper",
         "ai",
-        "arxiv"
+        "newsletter",
+        "research"
       ],
       "entities": [
-        "arXiv CS AI"
+        "Import AI"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
@@ -380,8 +227,9 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://arxiv.org/abs/2612.39040",
-        "https://arxiv.org/list/cs.AI/recent"
+        "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "engagement": {
         "likes": 0,
@@ -399,54 +247,54 @@
       "trend_score": 45,
       "evidence_score": 75,
       "heat_score": 40,
-      "site_fit_score": 62,
-      "total_score": 60,
-      "rank": 820,
-      "cluster_id": "arxiv_org_55987f55",
-      "dedupe_key": "2ca9cce699685292",
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 735,
+      "cluster_id": "importai_substack_com_caff29bb",
+      "dedupe_key": "5e979f51a4d40841",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：arXiv:2612.39040 来自 arXiv CS AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI 来自 Import AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-26",
-      "last_seen_issue": "2026-12-26",
-      "used_in_issue": "2026-12-26"
+      "first_seen_issue": "2026-12-27",
+      "last_seen_issue": "2026-12-27",
+      "used_in_issue": "2026-12-27"
     },
     {
-      "id": "cand_3715e143befe6f16",
-      "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
-      "source_url": "https://arxiv.org/list/cs.LG/recent",
-      "source_fetch_url": "https://arxiv.org/list/cs.LG/recent",
+      "id": "cand_8f9118d050701dc9",
+      "canonical_url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "source_url": "https://importai.substack.com/feed.xml",
+      "source_fetch_url": "https://importai.substack.com/feed.xml",
       "source_platform": "web",
-      "source_domain": "arxiv.org",
-      "source_name": "arXiv CS LG",
-      "source_file": "research.yaml",
+      "source_domain": "importai.substack.com",
+      "source_name": "Import AI",
+      "source_file": "media.yaml",
       "source_mode": "live_fetch",
-      "content_type": "paper",
-      "title": "Thu, 24 Dec 2026",
+      "content_type": "external_article",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
       "subtitle": "",
-      "author": "arXiv CS LG",
+      "author": "Import AI",
       "author_handle": "",
       "author_role": "",
-      "organization": "arXiv CS LG",
+      "organization": "Import AI",
       "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-26T00:56:17.486Z",
-      "captured_issue": "2026-12-26",
-      "summary": "Machine Learning · Thu, 24 Dec 2026",
-      "excerpt": "Machine Learning · Thu, 24 Dec 2026",
+      "published_at": "Mon, 30 Nov 2026 13:31:36 GMT",
+      "captured_at": "2026-12-27T00:23:44.769Z",
+      "captured_issue": "2026-12-27",
+      "summary": "What else reaches back in time besides AI?",
+      "excerpt": "What else reaches back in time besides AI?",
       "raw_text_available": false,
       "topics": [
-        "AI Signal"
+        "Research"
       ],
       "tags": [
-        "paper",
-        "machine_learning",
-        "arxiv"
+        "ai",
+        "newsletter",
+        "research"
       ],
       "entities": [
-        "arXiv CS LG"
+        "Import AI"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
@@ -454,8 +302,9 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
-        "https://arxiv.org/list/cs.LG/recent"
+        "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "engagement": {
         "likes": 0,
@@ -473,107 +322,78 @@
       "trend_score": 45,
       "evidence_score": 75,
       "heat_score": 40,
-      "site_fit_score": 50,
-      "total_score": 59,
-      "rank": 848,
-      "cluster_id": "arxiv_org_e32218c4",
-      "dedupe_key": "93f62ece463f22ab",
+      "site_fit_score": 74,
+      "total_score": 61,
+      "rank": 736,
+      "cluster_id": "importai_substack_com_3d71068a",
+      "dedupe_key": "ffd210c591980967",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Thu, 24 Dec 2026 来自 arXiv CS LG 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method 来自 Import AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-26",
-      "last_seen_issue": "2026-12-26",
-      "used_in_issue": "2026-12-26"
+      "first_seen_issue": "2026-12-27",
+      "last_seen_issue": "2026-12-27",
+      "used_in_issue": "2026-12-27"
     }
   ],
   "clusters": [
     {
-      "cluster_id": "vercel_com_79bdea6f",
-      "title": "Kimi K3.2 Flash now available on AI Gateway",
-      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
-      "primary_source": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "cluster_id": "importai_substack_com_caff29bb",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "summary": "Who decides about the moon?",
+      "primary_source": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
       "supporting_sources": [
-        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-        "https://vercel.com/blog/feed.xml",
-        "https://vercel.com/ai",
-        "https://vercel.com/blog",
-        "https://x.com/vercel"
-      ],
-      "related_x_posts": [
-        "https://x.com/vercel"
-      ],
-      "related_articles": [
-        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-        "https://vercel.com/blog/feed.xml",
-        "https://vercel.com/ai",
-        "https://vercel.com/blog"
-      ],
-      "entities": [
-        "Vercel AI"
-      ],
-      "tags": [
-        "sdk",
-        "ai_infra",
-        "frontend"
-      ],
-      "score": 71,
-      "selected_item_id": "cand_66e16f8d7d7a2aa1"
-    },
-    {
-      "cluster_id": "arxiv_org_55987f55",
-      "title": "arXiv:2612.39040",
-      "summary": "Artificial Intelligence · arXiv:2612.39040",
-      "primary_source": "https://arxiv.org/abs/2612.39040",
-      "supporting_sources": [
-        "https://arxiv.org/abs/2612.39040",
-        "https://arxiv.org/list/cs.AI/recent"
+        "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "related_x_posts": [],
       "related_articles": [
-        "https://arxiv.org/abs/2612.39040",
-        "https://arxiv.org/list/cs.AI/recent"
+        "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "entities": [
-        "arXiv CS AI"
+        "Import AI"
       ],
       "tags": [
-        "paper",
         "ai",
-        "arxiv"
+        "newsletter",
+        "research"
       ],
-      "score": 60,
-      "selected_item_id": "cand_dc103e4057e02b63"
+      "score": 61,
+      "selected_item_id": "cand_466c2ce6d9c882d4"
     },
     {
-      "cluster_id": "arxiv_org_e32218c4",
-      "title": "Thu, 24 Dec 2026",
-      "summary": "Machine Learning · Thu, 24 Dec 2026",
-      "primary_source": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
+      "cluster_id": "importai_substack_com_3d71068a",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "summary": "What else reaches back in time besides AI?",
+      "primary_source": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
       "supporting_sources": [
-        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
-        "https://arxiv.org/list/cs.LG/recent"
+        "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "related_x_posts": [],
       "related_articles": [
-        "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
-        "https://arxiv.org/list/cs.LG/recent"
+        "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "https://importai.substack.com/feed.xml",
+        "https://importai.substack.com"
       ],
       "entities": [
-        "arXiv CS LG"
+        "Import AI"
       ],
       "tags": [
-        "paper",
-        "machine_learning",
-        "arxiv"
+        "ai",
+        "newsletter",
+        "research"
       ],
-      "score": 59,
-      "selected_item_id": "cand_3715e143befe6f16"
+      "score": 61,
+      "selected_item_id": "cand_8f9118d050701dc9"
     }
   ],
   "sources": [
-    "vercel.com",
-    "arxiv.org"
+    "importai.substack.com"
   ]
 }

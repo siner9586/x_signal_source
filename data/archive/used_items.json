@@ -38166,5 +38166,25 @@
     "cluster_id": "arxiv_org_e32218c4",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_466c2ce6d9c882d4",
+    "canonical_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "dedupe_key": "5e979f51a4d40841",
+    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+    "issue_date": "2026-12-27",
+    "cluster_id": "importai_substack_com_caff29bb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_8f9118d050701dc9",
+    "canonical_url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "dedupe_key": "ffd210c591980967",
+    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "issue_date": "2026-12-27",
+    "cluster_id": "importai_substack_com_3d71068a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

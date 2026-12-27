@@ -1,44 +1,30 @@
 [
   {
-    "title": "Kimi K3.2 Flash now available on AI Gateway",
-    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-    "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-vol",
+    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "summary": "Who decides about the moon?",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
-    ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-26",
-    "score": 71
-  },
-  {
-    "title": "arXiv:2612.39040",
-    "url": "https://arxiv.org/abs/2612.39040",
-    "summary": "Artificial Intelligence · arXiv:2612.39040",
-    "tags": [
-      "paper",
       "ai",
-      "arxiv"
+      "newsletter",
+      "research"
     ],
-    "author": "arXiv CS AI",
-    "source": "arxiv.org",
-    "date": "2026-12-26",
-    "score": 60
+    "author": "Import AI",
+    "source": "importai.substack.com",
+    "date": "2026-12-27",
+    "score": 61
   },
   {
-    "title": "Thu, 24 Dec 2026",
-    "url": "https://arxiv.org/list/cs.LG/recent?skip=150&amp%3Bshow=50",
-    "summary": "Machine Learning · Thu, 24 Dec 2026",
+    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "summary": "What else reaches back in time besides AI?",
     "tags": [
-      "paper",
-      "machine_learning",
-      "arxiv"
+      "ai",
+      "newsletter",
+      "research"
     ],
-    "author": "arXiv CS LG",
-    "source": "arxiv.org",
-    "date": "2026-12-26",
-    "score": 59
+    "author": "Import AI",
+    "source": "importai.substack.com",
+    "date": "2026-12-27",
+    "score": 61
   }
 ]
