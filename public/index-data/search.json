@@ -1,30 +1,31 @@
 [
   {
-    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-    "summary": "Who decides about the moon?",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "summary": "Dedicated cryptanalysis safeguards for Gemini 是 Google DeepMind 当日抓取到的公开新增条目。",
     "tags": [
-      "ai",
-      "newsletter",
-      "research"
+      "research",
+      "multimodal",
+      "science",
+      "official"
     ],
-    "author": "Import AI",
-    "source": "importai.substack.com",
-    "date": "2026-12-27",
-    "score": 61
+    "author": "Google DeepMind",
+    "source": "deepmind.google",
+    "date": "2026-12-28",
+    "score": 66
   },
   {
-    "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-    "summary": "What else reaches back in time besides AI?",
+    "title": "Auto Routing is now available on AI Gateway",
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently. You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the pareto frontier. How it works When you use Auto Routing, AI Gat",
     "tags": [
-      "ai",
-      "newsletter",
-      "research"
+      "sdk",
+      "ai_infra",
+      "frontend"
     ],
-    "author": "Import AI",
-    "source": "importai.substack.com",
-    "date": "2026-12-27",
-    "score": 61
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2026-12-28",
+    "score": 66
   }
 ]

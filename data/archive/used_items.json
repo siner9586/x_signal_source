@@ -38186,5 +38186,25 @@
     "cluster_id": "importai_substack_com_3d71068a",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_cb673a2e835509b4",
+    "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "dedupe_key": "061b4951a97eb3b8",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "issue_date": "2026-12-28",
+    "cluster_id": "deepmind_google_9ae858fb",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_95a66a75c8ba89e7",
+    "canonical_url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "dedupe_key": "814ef4a886ad554d",
+    "title": "Auto Routing is now available on AI Gateway",
+    "issue_date": "2026-12-28",
+    "cluster_id": "vercel_com_7afbbb85",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
