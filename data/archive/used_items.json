@@ -38206,5 +38206,35 @@
     "cluster_id": "vercel_com_7afbbb85",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_7db78571924c449d",
+    "canonical_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+    "dedupe_key": "153f6cd9c2894f00",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "issue_date": "2026-12-29",
+    "cluster_id": "blog_github_com_c4593da0",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_23171581cd0efe49",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+    "dedupe_key": "979a5b2f0d9fd407",
+    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+    "issue_date": "2026-12-29",
+    "cluster_id": "lennysnewsletter_com_b3f62314",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_e00fe13a26698efc",
+    "canonical_url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+    "dedupe_key": "f03506150a4970a1",
+    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+    "issue_date": "2026-12-29",
+    "cluster_id": "lennysnewsletter_com_5691fc1e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

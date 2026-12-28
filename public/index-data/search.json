@@ -1,31 +1,43 @@
 [
   {
-    "title": "Dedicated cryptanalysis safeguards for Gemini",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-    "summary": "Dedicated cryptanalysis safeguards for Gemini 是 Google DeepMind 当日抓取到的公开新增条目。",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
     "tags": [
-      "research",
-      "multimodal",
-      "science",
-      "official"
+      "ai_coding",
+      "developer_tools"
     ],
-    "author": "Google DeepMind",
-    "source": "deepmind.google",
-    "date": "2026-12-28",
-    "score": 66
+    "author": "GitHub Copilot",
+    "source": "blog.github.com",
+    "date": "2026-12-29",
+    "score": 67
   },
   {
-    "title": "Auto Routing is now available on AI Gateway",
-    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
-    "summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently. You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the pareto frontier. How it works When you use Auto Routing, AI Gat",
+    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+    "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
     "tags": [
-      "sdk",
-      "ai_infra",
-      "frontend"
+      "product",
+      "growth",
+      "startup"
     ],
-    "author": "Vercel AI",
-    "source": "vercel.com",
-    "date": "2026-12-28",
-    "score": 66
+    "author": "Lenny's Newsletter",
+    "source": "lennysnewsletter.com",
+    "date": "2026-12-29",
+    "score": 62
+  },
+  {
+    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+    "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+    "summary": "Watch now (27 mins) | &#127897;&#65039; Loom&#8217;s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+    "tags": [
+      "product",
+      "growth",
+      "startup"
+    ],
+    "author": "Lenny's Newsletter",
+    "source": "lennysnewsletter.com",
+    "date": "2026-12-29",
+    "score": 62
   }
 ]
