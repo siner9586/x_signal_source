@@ -38236,5 +38236,45 @@
     "cluster_id": "lennysnewsletter_com_5691fc1e",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a95a03487912d83d",
+    "canonical_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+    "dedupe_key": "beb910cac670524d",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "issue_date": "2026-12-30",
+    "cluster_id": "blog_github_com_e7e460bd",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_a2f03ef2e57aa660",
+    "canonical_url": "https://www.langchain.com/blog/engineering-leaders-roi",
+    "dedupe_key": "8a0d51fa3213e61f",
+    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+    "issue_date": "2026-12-30",
+    "cluster_id": "langchain_com_73bd5de7",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_5c278ae67d7bbb63",
+    "canonical_url": "https://elevenlabs.io/blog/ai-human-handoff",
+    "dedupe_key": "2bff077ad663f446",
+    "title": "How AI agent handoff to human works in ElevenAgents",
+    "issue_date": "2026-12-30",
+    "cluster_id": "elevenlabs_io_bc34039e",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ba5d7aa6beda5e5b",
+    "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=450&amp%3Bshow=50",
+    "dedupe_key": "344a73eca1750cca",
+    "title": "Fri, 25 Dec 2026",
+    "issue_date": "2026-12-30",
+    "cluster_id": "arxiv_org_4ae01f75",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

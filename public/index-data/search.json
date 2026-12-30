@@ -1,43 +1,56 @@
 [
   {
-    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
     "tags": [
       "ai_coding",
       "developer_tools"
     ],
     "author": "GitHub Copilot",
     "source": "blog.github.com",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
+    "score": 74
+  },
+  {
+    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+    "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+    "tags": [
+      "agents",
+      "rag",
+      "framework"
+    ],
+    "author": "LangChain",
+    "source": "langchain.com",
+    "date": "2026-12-30",
     "score": 67
   },
   {
-    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
-    "summary": "Your weekly listens from How I AI, part of the Lenny&#8217;s Podcast Network",
+    "title": "How AI agent handoff to human works in ElevenAgents",
+    "url": "https://elevenlabs.io/blog/ai-human-handoff",
+    "summary": "Make every AI agent handoff to human simple. Set clear transfer rules, brief your team with warm transfers, and track escalations with ElevenAgents.",
     "tags": [
-      "product",
-      "growth",
-      "startup"
+      "voice_ai",
+      "audio"
     ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-29",
-    "score": 62
+    "author": "ElevenLabs",
+    "source": "elevenlabs.io",
+    "date": "2026-12-30",
+    "score": 64
   },
   {
-    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
-    "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-    "summary": "Watch now (27 mins) | &#127897;&#65039; Loom&#8217;s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+    "title": "Fri, 25 Dec 2026",
+    "url": "https://arxiv.org/list/cs.LG/recent?skip=450&amp%3Bshow=50",
+    "summary": "Machine Learning · Fri, 25 Dec 2026",
     "tags": [
-      "product",
-      "growth",
-      "startup"
+      "paper",
+      "machine_learning",
+      "arxiv"
     ],
-    "author": "Lenny's Newsletter",
-    "source": "lennysnewsletter.com",
-    "date": "2026-12-29",
-    "score": 62
+    "author": "arXiv CS LG",
+    "source": "arxiv.org",
+    "date": "2026-12-30",
+    "score": 59
   }
 ]
