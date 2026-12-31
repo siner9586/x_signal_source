@@ -1,56 +1,43 @@
 [
   {
-    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
     "tags": [
       "ai_coding",
       "developer_tools"
     ],
     "author": "GitHub Copilot",
-    "source": "blog.github.com",
-    "date": "2026-12-30",
-    "score": 74
+    "source": "github.blog",
+    "date": "2026-12-31",
+    "score": 70
   },
   {
-    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
-    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
-    "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
-    "tags": [
-      "agents",
-      "rag",
-      "framework"
-    ],
-    "author": "LangChain",
-    "source": "langchain.com",
-    "date": "2026-12-30",
-    "score": 67
-  },
-  {
-    "title": "How AI agent handoff to human works in ElevenAgents",
-    "url": "https://elevenlabs.io/blog/ai-human-handoff",
-    "summary": "Make every AI agent handoff to human simple. Set clear transfer rules, brief your team with warm transfers, and track escalations with ElevenAgents.",
-    "tags": [
-      "voice_ai",
-      "audio"
-    ],
-    "author": "ElevenLabs",
-    "source": "elevenlabs.io",
-    "date": "2026-12-30",
-    "score": 64
-  },
-  {
-    "title": "Fri, 25 Dec 2026",
-    "url": "https://arxiv.org/list/cs.LG/recent?skip=450&amp%3Bshow=50",
-    "summary": "Machine Learning · Fri, 25 Dec 2026",
+    "title": "Tue, 29 Dec 2026",
+    "url": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+    "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
     "tags": [
       "paper",
-      "machine_learning",
+      "vision",
       "arxiv"
     ],
-    "author": "arXiv CS LG",
+    "author": "arXiv CS CV",
     "source": "arxiv.org",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
+    "score": 59
+  },
+  {
+    "title": "arXiv:2612.00453",
+    "url": "https://arxiv.org/abs/2612.00453",
+    "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
+    "tags": [
+      "paper",
+      "vision",
+      "arxiv"
+    ],
+    "author": "arXiv CS CV",
+    "source": "arxiv.org",
+    "date": "2026-12-31",
     "score": 59
   }
 ]

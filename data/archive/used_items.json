@@ -38276,5 +38276,35 @@
     "cluster_id": "arxiv_org_4ae01f75",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_9407ac524a3209bf",
+    "canonical_url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "dedupe_key": "7ec6fe33625b064b",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "issue_date": "2026-12-31",
+    "cluster_id": "github_blog_bdbe6d95",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_ac6e5be2b34264dd",
+    "canonical_url": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+    "dedupe_key": "34fbaa0902350b0c",
+    "title": "Tue, 29 Dec 2026",
+    "issue_date": "2026-12-31",
+    "cluster_id": "arxiv_org_8bbaf7ad",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_17bd028ec364c50d",
+    "canonical_url": "https://arxiv.org/abs/2612.00453",
+    "dedupe_key": "a7fad5997f75d28a",
+    "title": "arXiv:2612.00453",
+    "issue_date": "2026-12-31",
+    "cluster_id": "arxiv_org_7b88bf4a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

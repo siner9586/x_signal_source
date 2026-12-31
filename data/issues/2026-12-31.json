@@ -1,0 +1,576 @@
+{
+  "metadata": {
+    "issue_date": "2026-12-31",
+    "generated_at": "2026-12-31T01:30:36.846Z",
+    "timezone": "Asia/Shanghai",
+    "source_mode": "live_fetch_only",
+    "strict_new_only": true,
+    "sources_scanned": 118,
+    "fetch_jobs": 224,
+    "candidates_count": 863,
+    "selected_count": 3,
+    "duplicates_blocked": 860,
+    "stale_candidates_blocked": 0,
+    "fetch_failures": 80,
+    "no_new_content": false,
+    "initial_source_index": false
+  },
+  "summary": {
+    "one_liner": "本期由每日自动流水线生成：仅展示当日 live fetch 抓取、且未在历史期展示过的新内容。",
+    "trends": [
+      "AI Agent",
+      "AI Coding",
+      "AI Infra",
+      "Research",
+      "Startup / Investment"
+    ],
+    "watch_next": [
+      "公开 RSS / Atom / HTML 新条目",
+      "GitHub releases 与技术博客",
+      "人工维护 X Article / Thread seed list",
+      "播客长访谈中的一手判断"
+    ]
+  },
+  "must_read": [],
+  "worth_reading": [
+    {
+      "id": "cand_9407ac524a3209bf",
+      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "source_url": "https://github.blog",
+      "source_fetch_url": "https://github.blog",
+      "source_platform": "web",
+      "source_domain": "github.blog",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-31T01:30:29.854Z",
+      "captured_issue": "2026-12-31",
+      "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "excerpt": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 70,
+      "rank": 63,
+      "cluster_id": "github_blog_bdbe6d95",
+      "dedupe_key": "7ec6fe33625b064b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Coding agents, automation, and Git under the hood: Top blog posts of 2026 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-31",
+      "last_seen_issue": "2026-12-31",
+      "used_in_issue": "2026-12-31"
+    }
+  ],
+  "signal_watch": [
+    {
+      "id": "cand_ac6e5be2b34264dd",
+      "canonical_url": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+      "source_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS CV",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "Tue, 29 Dec 2026",
+      "subtitle": "",
+      "author": "arXiv CS CV",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS CV",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-31T01:30:36.132Z",
+      "captured_issue": "2026-12-31",
+      "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
+      "excerpt": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "vision",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS CV"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 59,
+      "rank": 852,
+      "cluster_id": "arxiv_org_8bbaf7ad",
+      "dedupe_key": "34fbaa0902350b0c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Tue, 29 Dec 2026 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-31",
+      "last_seen_issue": "2026-12-31",
+      "used_in_issue": "2026-12-31"
+    },
+    {
+      "id": "cand_17bd028ec364c50d",
+      "canonical_url": "https://arxiv.org/abs/2612.00453",
+      "source_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS CV",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "arXiv:2612.00453",
+      "subtitle": "",
+      "author": "arXiv CS CV",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS CV",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-31T01:30:36.132Z",
+      "captured_issue": "2026-12-31",
+      "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
+      "excerpt": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "vision",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS CV"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/abs/2612.00453",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 59,
+      "rank": 856,
+      "cluster_id": "arxiv_org_7b88bf4a",
+      "dedupe_key": "a7fad5997f75d28a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：arXiv:2612.00453 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-31",
+      "last_seen_issue": "2026-12-31",
+      "used_in_issue": "2026-12-31"
+    }
+  ],
+  "hot_rank": [
+    {
+      "id": "cand_9407ac524a3209bf",
+      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "source_url": "https://github.blog",
+      "source_fetch_url": "https://github.blog",
+      "source_platform": "web",
+      "source_domain": "github.blog",
+      "source_name": "GitHub Copilot",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "subtitle": "",
+      "author": "GitHub Copilot",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "GitHub Copilot",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-31T01:30:29.854Z",
+      "captured_issue": "2026-12-31",
+      "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "excerpt": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [
+        "https://github.com/features/copilot"
+      ],
+      "evidence_links": [
+        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 66,
+      "originality_score": 38,
+      "trend_score": 69,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 86,
+      "total_score": 70,
+      "rank": 63,
+      "cluster_id": "github_blog_bdbe6d95",
+      "dedupe_key": "7ec6fe33625b064b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Coding agents, automation, and Git under the hood: Top blog posts of 2026 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-31",
+      "last_seen_issue": "2026-12-31",
+      "used_in_issue": "2026-12-31"
+    },
+    {
+      "id": "cand_ac6e5be2b34264dd",
+      "canonical_url": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+      "source_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS CV",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "Tue, 29 Dec 2026",
+      "subtitle": "",
+      "author": "arXiv CS CV",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS CV",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-31T01:30:36.132Z",
+      "captured_issue": "2026-12-31",
+      "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
+      "excerpt": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "vision",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS CV"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 59,
+      "rank": 852,
+      "cluster_id": "arxiv_org_8bbaf7ad",
+      "dedupe_key": "34fbaa0902350b0c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Tue, 29 Dec 2026 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-31",
+      "last_seen_issue": "2026-12-31",
+      "used_in_issue": "2026-12-31"
+    },
+    {
+      "id": "cand_17bd028ec364c50d",
+      "canonical_url": "https://arxiv.org/abs/2612.00453",
+      "source_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS CV",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "arXiv:2612.00453",
+      "subtitle": "",
+      "author": "arXiv CS CV",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS CV",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2026-12-31T01:30:36.132Z",
+      "captured_issue": "2026-12-31",
+      "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
+      "excerpt": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "vision",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS CV"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/abs/2612.00453",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 50,
+      "total_score": 59,
+      "rank": 856,
+      "cluster_id": "arxiv_org_7b88bf4a",
+      "dedupe_key": "a7fad5997f75d28a",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：arXiv:2612.00453 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2026-12-31",
+      "last_seen_issue": "2026-12-31",
+      "used_in_issue": "2026-12-31"
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "github_blog_bdbe6d95",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "primary_source": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "supporting_sources": [
+        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+        "https://github.blog",
+        "https://github.com/features/copilot",
+        "https://x.com/github"
+      ],
+      "related_x_posts": [
+        "https://x.com/github"
+      ],
+      "related_articles": [
+        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+        "https://github.blog",
+        "https://github.com/features/copilot"
+      ],
+      "entities": [
+        "GitHub Copilot"
+      ],
+      "tags": [
+        "ai_coding",
+        "developer_tools"
+      ],
+      "score": 70,
+      "selected_item_id": "cand_9407ac524a3209bf"
+    },
+    {
+      "cluster_id": "arxiv_org_8bbaf7ad",
+      "title": "Tue, 29 Dec 2026",
+      "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
+      "primary_source": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+      "supporting_sources": [
+        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "entities": [
+        "arXiv CS CV"
+      ],
+      "tags": [
+        "paper",
+        "vision",
+        "arxiv"
+      ],
+      "score": 59,
+      "selected_item_id": "cand_ac6e5be2b34264dd"
+    },
+    {
+      "cluster_id": "arxiv_org_7b88bf4a",
+      "title": "arXiv:2612.00453",
+      "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
+      "primary_source": "https://arxiv.org/abs/2612.00453",
+      "supporting_sources": [
+        "https://arxiv.org/abs/2612.00453",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://arxiv.org/abs/2612.00453",
+        "https://arxiv.org/list/cs.CV/recent"
+      ],
+      "entities": [
+        "arXiv CS CV"
+      ],
+      "tags": [
+        "paper",
+        "vision",
+        "arxiv"
+      ],
+      "score": 59,
+      "selected_item_id": "cand_17bd028ec364c50d"
+    }
+  ],
+  "sources": [
+    "github.blog",
+    "arxiv.org"
+  ]
+}
