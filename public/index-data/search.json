@@ -1,21 +1,63 @@
 [
   {
-    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-    "url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-    "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 是 Hugging Face 当日抓取到的公开新增条目。",
     "tags": [
-      "ai_coding",
-      "developer_tools"
+      "open_source",
+      "papers",
+      "models"
     ],
-    "author": "GitHub Copilot",
-    "source": "github.blog",
-    "date": "2026-12-31",
-    "score": 70
+    "author": "Hugging Face",
+    "source": "huggingface.co",
+    "date": "2027-01-01",
+    "score": 65
   },
   {
-    "title": "Tue, 29 Dec 2026",
-    "url": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
-    "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
+    "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+    "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier. Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints. Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects p",
+    "tags": [
+      "sdk",
+      "ai_infra",
+      "frontend"
+    ],
+    "author": "Vercel AI",
+    "source": "vercel.com",
+    "date": "2027-01-01",
+    "score": 63
+  },
+  {
+    "title": "New Meet Grok 5 Our new model",
+    "url": "https://x.ai/news/grok-5",
+    "summary": "SpaceX Super Intelligence · New Meet Grok 5 Our new model",
+    "tags": [
+      "ai_models",
+      "reasoning"
+    ],
+    "author": "xAI",
+    "source": "x.ai",
+    "date": "2027-01-01",
+    "score": 61
+  },
+  {
+    "title": "Wed, 30 Dec 2026",
+    "url": "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+    "summary": "Artificial Intelligence · Wed, 30 Dec 2026",
+    "tags": [
+      "paper",
+      "ai",
+      "arxiv"
+    ],
+    "author": "arXiv CS AI",
+    "source": "arxiv.org",
+    "date": "2027-01-01",
+    "score": 60
+  },
+  {
+    "title": "arXiv:2611.28265",
+    "url": "https://arxiv.org/abs/2611.28265",
+    "summary": "Computer Vision and Pattern Recognition · arXiv:2611.28265",
     "tags": [
       "paper",
       "vision",
@@ -23,21 +65,7 @@
     ],
     "author": "arXiv CS CV",
     "source": "arxiv.org",
-    "date": "2026-12-31",
-    "score": 59
-  },
-  {
-    "title": "arXiv:2612.00453",
-    "url": "https://arxiv.org/abs/2612.00453",
-    "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
-    "tags": [
-      "paper",
-      "vision",
-      "arxiv"
-    ],
-    "author": "arXiv CS CV",
-    "source": "arxiv.org",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "score": 59
   }
 ]

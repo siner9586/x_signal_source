@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "issue_date": "2026-12-31",
-    "generated_at": "2026-12-31T01:30:36.846Z",
+    "issue_date": "2027-01-01",
+    "generated_at": "2027-01-01T01:48:13.935Z",
     "timezone": "Asia/Shanghai",
     "source_mode": "live_fetch_only",
     "strict_new_only": true,
     "sources_scanned": 118,
     "fetch_jobs": 224,
-    "candidates_count": 863,
-    "selected_count": 3,
-    "duplicates_blocked": 860,
+    "candidates_count": 860,
+    "selected_count": 5,
+    "duplicates_blocked": 855,
     "stale_candidates_blocked": 0,
     "fetch_failures": 80,
     "no_new_content": false,
@@ -32,53 +32,54 @@
     ]
   },
   "must_read": [],
-  "worth_reading": [
+  "worth_reading": [],
+  "signal_watch": [
     {
-      "id": "cand_9407ac524a3209bf",
-      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "source_url": "https://github.blog",
-      "source_fetch_url": "https://github.blog",
+      "id": "cand_d89aac9481f57087",
+      "canonical_url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
       "source_platform": "web",
-      "source_domain": "github.blog",
-      "source_name": "GitHub Copilot",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
       "source_file": "external_sources.yaml",
       "source_mode": "live_fetch",
       "content_type": "company_blog",
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
       "subtitle": "",
-      "author": "GitHub Copilot",
+      "author": "Hugging Face",
       "author_handle": "",
       "author_role": "",
-      "organization": "GitHub Copilot",
+      "organization": "Hugging Face",
       "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-31T01:30:29.854Z",
-      "captured_issue": "2026-12-31",
-      "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "excerpt": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "published_at": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "captured_at": "2027-01-01T01:48:07.689Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 是 Hugging Face 当日抓取到的公开新增条目。",
       "raw_text_available": false,
       "topics": [
         "AI Signal"
       ],
       "tags": [
-        "ai_coding",
-        "developer_tools"
+        "open_source",
+        "papers",
+        "models"
       ],
       "entities": [
-        "GitHub Copilot"
+        "Hugging Face"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
       "mentioned_products": [],
       "mentioned_papers": [],
-      "mentioned_repos": [
-        "https://github.com/features/copilot"
-      ],
+      "mentioned_repos": [],
       "evidence_links": [
-        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-        "https://github.blog",
-        "https://github.com/features/copilot",
-        "https://x.com/github"
+        "https://huggingface.co/blog/agentic-resource-discovery",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
       ],
       "engagement": {
         "likes": 0,
@@ -90,105 +91,254 @@
         "stars": 0,
         "score": 0
       },
-      "source_score": 95,
-      "information_density_score": 66,
+      "source_score": 100,
+      "information_density_score": 54,
       "originality_score": 38,
-      "trend_score": 69,
+      "trend_score": 57,
       "evidence_score": 93,
       "heat_score": 40,
-      "site_fit_score": 86,
-      "total_score": 70,
-      "rank": 63,
-      "cluster_id": "github_blog_bdbe6d95",
-      "dedupe_key": "7ec6fe33625b064b",
+      "site_fit_score": 62,
+      "total_score": 65,
+      "rank": 441,
+      "cluster_id": "huggingface_co_8d582b5d",
+      "dedupe_key": "2862f1f767668aac",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Coding agents, automation, and Git under the hood: Top blog posts of 2026 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-31",
-      "last_seen_issue": "2026-12-31",
-      "used_in_issue": "2026-12-31"
-    }
-  ],
-  "signal_watch": [
-    {
-      "id": "cand_ac6e5be2b34264dd",
-      "canonical_url": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
-      "source_url": "https://arxiv.org/list/cs.CV/recent",
-      "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
-      "source_platform": "web",
-      "source_domain": "arxiv.org",
-      "source_name": "arXiv CS CV",
-      "source_file": "research.yaml",
-      "source_mode": "live_fetch",
-      "content_type": "paper",
-      "title": "Tue, 29 Dec 2026",
-      "subtitle": "",
-      "author": "arXiv CS CV",
-      "author_handle": "",
-      "author_role": "",
-      "organization": "arXiv CS CV",
-      "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-31T01:30:36.132Z",
-      "captured_issue": "2026-12-31",
-      "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
-      "excerpt": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
-      "raw_text_available": false,
-      "topics": [
-        "AI Signal"
-      ],
-      "tags": [
-        "paper",
-        "vision",
-        "arxiv"
-      ],
-      "entities": [
-        "arXiv CS CV"
-      ],
-      "mentioned_companies": [],
-      "mentioned_people": [],
-      "mentioned_products": [],
-      "mentioned_papers": [],
-      "mentioned_repos": [],
-      "evidence_links": [
-        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
-        "https://arxiv.org/list/cs.CV/recent"
-      ],
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 0,
-        "comments": 0,
-        "stars": 0,
-        "score": 0
-      },
-      "source_score": 95,
-      "information_density_score": 54,
-      "originality_score": 38,
-      "trend_score": 45,
-      "evidence_score": 75,
-      "heat_score": 40,
-      "site_fit_score": 50,
-      "total_score": 59,
-      "rank": 852,
-      "cluster_id": "arxiv_org_8bbaf7ad",
-      "dedupe_key": "34fbaa0902350b0c",
-      "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Tue, 29 Dec 2026 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
-      "reason_rejected": "",
-      "fetch_status": "ok",
-      "fetch_error": "",
-      "first_seen_issue": "2026-12-31",
-      "last_seen_issue": "2026-12-31",
-      "used_in_issue": "2026-12-31"
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
     },
     {
-      "id": "cand_17bd028ec364c50d",
-      "canonical_url": "https://arxiv.org/abs/2612.00453",
+      "id": "cand_4e03339eed9dbd5f",
+      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-30T23:23:00.000Z",
+      "captured_at": "2027-01-01T01:48:06.939Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier. Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints. Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects p",
+      "excerpt": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier. Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints. Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects p",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 63,
+      "rank": 578,
+      "cluster_id": "vercel_com_b551cd02",
+      "dedupe_key": "bc42145944801ec8",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Kimi K3.2 Flash now available on Audited ZDR in AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
+    },
+    {
+      "id": "cand_309673595d91c12e",
+      "canonical_url": "https://x.ai/news/grok-5",
+      "source_url": "https://x.ai",
+      "source_fetch_url": "https://x.ai",
+      "source_platform": "web",
+      "source_domain": "x.ai",
+      "source_name": "xAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "New Meet Grok 5 Our new model",
+      "subtitle": "",
+      "author": "xAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "xAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2027-01-01T01:48:03.846Z",
+      "captured_issue": "2027-01-01",
+      "summary": "SpaceX Super Intelligence · New Meet Grok 5 Our new model",
+      "excerpt": "SpaceX Super Intelligence · New Meet Grok 5 Our new model",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_models",
+        "reasoning"
+      ],
+      "entities": [
+        "xAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://x.ai/news/grok-5",
+        "https://x.ai",
+        "https://x.com/xai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 61,
+      "rank": 707,
+      "cluster_id": "x_ai_e681b91c",
+      "dedupe_key": "9ec82e3a2f22d46b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：New Meet Grok 5 Our new model 来自 xAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
+    },
+    {
+      "id": "cand_1dbb2943df6bd6ab",
+      "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+      "source_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS AI",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "Wed, 30 Dec 2026",
+      "subtitle": "",
+      "author": "arXiv CS AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2027-01-01T01:48:12.627Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Artificial Intelligence · Wed, 30 Dec 2026",
+      "excerpt": "Artificial Intelligence · Wed, 30 Dec 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "ai",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 60,
+      "rank": 813,
+      "cluster_id": "arxiv_org_636330d5",
+      "dedupe_key": "fc3ef00e0a8c710c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Wed, 30 Dec 2026 来自 arXiv CS AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
+    },
+    {
+      "id": "cand_99bac2a8c1ae4492",
+      "canonical_url": "https://arxiv.org/abs/2611.28265",
       "source_url": "https://arxiv.org/list/cs.CV/recent",
       "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
       "source_platform": "web",
@@ -197,7 +347,7 @@
       "source_file": "research.yaml",
       "source_mode": "live_fetch",
       "content_type": "paper",
-      "title": "arXiv:2612.00453",
+      "title": "arXiv:2611.28265",
       "subtitle": "",
       "author": "arXiv CS CV",
       "author_handle": "",
@@ -205,10 +355,10 @@
       "organization": "arXiv CS CV",
       "language": "unknown",
       "published_at": "",
-      "captured_at": "2026-12-31T01:30:36.132Z",
-      "captured_issue": "2026-12-31",
-      "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
-      "excerpt": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
+      "captured_at": "2027-01-01T01:48:13.252Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Computer Vision and Pattern Recognition · arXiv:2611.28265",
+      "excerpt": "Computer Vision and Pattern Recognition · arXiv:2611.28265",
       "raw_text_available": false,
       "topics": [
         "AI Signal"
@@ -227,7 +377,7 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://arxiv.org/abs/2612.00453",
+        "https://arxiv.org/abs/2611.28265",
         "https://arxiv.org/list/cs.CV/recent"
       ],
       "engagement": {
@@ -248,66 +398,66 @@
       "heat_score": 40,
       "site_fit_score": 50,
       "total_score": 59,
-      "rank": 856,
-      "cluster_id": "arxiv_org_7b88bf4a",
-      "dedupe_key": "a7fad5997f75d28a",
+      "rank": 853,
+      "cluster_id": "arxiv_org_f0f8fc1b",
+      "dedupe_key": "667a6fc60cd2b133",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：arXiv:2612.00453 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：arXiv:2611.28265 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-31",
-      "last_seen_issue": "2026-12-31",
-      "used_in_issue": "2026-12-31"
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
     }
   ],
   "hot_rank": [
     {
-      "id": "cand_9407ac524a3209bf",
-      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "source_url": "https://github.blog",
-      "source_fetch_url": "https://github.blog",
+      "id": "cand_d89aac9481f57087",
+      "canonical_url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_url": "https://huggingface.co/blog/feed.xml",
+      "source_fetch_url": "https://huggingface.co/blog/feed.xml",
       "source_platform": "web",
-      "source_domain": "github.blog",
-      "source_name": "GitHub Copilot",
+      "source_domain": "huggingface.co",
+      "source_name": "Hugging Face",
       "source_file": "external_sources.yaml",
       "source_mode": "live_fetch",
       "content_type": "company_blog",
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
       "subtitle": "",
-      "author": "GitHub Copilot",
+      "author": "Hugging Face",
       "author_handle": "",
       "author_role": "",
-      "organization": "GitHub Copilot",
+      "organization": "Hugging Face",
       "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-31T01:30:29.854Z",
-      "captured_issue": "2026-12-31",
-      "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "excerpt": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "published_at": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "captured_at": "2027-01-01T01:48:07.689Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 是 Hugging Face 当日抓取到的公开新增条目。",
+      "excerpt": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 是 Hugging Face 当日抓取到的公开新增条目。",
       "raw_text_available": false,
       "topics": [
         "AI Signal"
       ],
       "tags": [
-        "ai_coding",
-        "developer_tools"
+        "open_source",
+        "papers",
+        "models"
       ],
       "entities": [
-        "GitHub Copilot"
+        "Hugging Face"
       ],
       "mentioned_companies": [],
       "mentioned_people": [],
       "mentioned_products": [],
       "mentioned_papers": [],
-      "mentioned_repos": [
-        "https://github.com/features/copilot"
-      ],
+      "mentioned_repos": [],
       "evidence_links": [
-        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-        "https://github.blog",
-        "https://github.com/features/copilot",
-        "https://x.com/github"
+        "https://huggingface.co/blog/agentic-resource-discovery",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
       ],
       "engagement": {
         "likes": 0,
@@ -319,29 +469,254 @@
         "stars": 0,
         "score": 0
       },
-      "source_score": 95,
-      "information_density_score": 66,
+      "source_score": 100,
+      "information_density_score": 54,
       "originality_score": 38,
-      "trend_score": 69,
+      "trend_score": 57,
       "evidence_score": 93,
       "heat_score": 40,
-      "site_fit_score": 86,
-      "total_score": 70,
-      "rank": 63,
-      "cluster_id": "github_blog_bdbe6d95",
-      "dedupe_key": "7ec6fe33625b064b",
+      "site_fit_score": 62,
+      "total_score": 65,
+      "rank": 441,
+      "cluster_id": "huggingface_co_8d582b5d",
+      "dedupe_key": "2862f1f767668aac",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Coding agents, automation, and Git under the hood: Top blog posts of 2026 来自 GitHub Copilot 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 来自 Hugging Face 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-31",
-      "last_seen_issue": "2026-12-31",
-      "used_in_issue": "2026-12-31"
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
     },
     {
-      "id": "cand_ac6e5be2b34264dd",
-      "canonical_url": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+      "id": "cand_4e03339eed9dbd5f",
+      "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "source_url": "https://vercel.com/blog/feed.xml",
+      "source_fetch_url": "https://vercel.com/blog/feed.xml",
+      "source_platform": "web",
+      "source_domain": "vercel.com",
+      "source_name": "Vercel AI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "subtitle": "",
+      "author": "Vercel AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "Vercel AI",
+      "language": "unknown",
+      "published_at": "2026-12-30T23:23:00.000Z",
+      "captured_at": "2027-01-01T01:48:06.939Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier. Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints. Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects p",
+      "excerpt": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier. Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints. Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects p",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 93,
+      "heat_score": 40,
+      "site_fit_score": 74,
+      "total_score": 63,
+      "rank": 578,
+      "cluster_id": "vercel_com_b551cd02",
+      "dedupe_key": "bc42145944801ec8",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Kimi K3.2 Flash now available on Audited ZDR in AI Gateway 来自 Vercel AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
+    },
+    {
+      "id": "cand_309673595d91c12e",
+      "canonical_url": "https://x.ai/news/grok-5",
+      "source_url": "https://x.ai",
+      "source_fetch_url": "https://x.ai",
+      "source_platform": "web",
+      "source_domain": "x.ai",
+      "source_name": "xAI",
+      "source_file": "external_sources.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "company_blog",
+      "title": "New Meet Grok 5 Our new model",
+      "subtitle": "",
+      "author": "xAI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "xAI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2027-01-01T01:48:03.846Z",
+      "captured_issue": "2027-01-01",
+      "summary": "SpaceX Super Intelligence · New Meet Grok 5 Our new model",
+      "excerpt": "SpaceX Super Intelligence · New Meet Grok 5 Our new model",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "ai_models",
+        "reasoning"
+      ],
+      "entities": [
+        "xAI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://x.ai/news/grok-5",
+        "https://x.ai",
+        "https://x.com/xai"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 100,
+      "information_density_score": 42,
+      "originality_score": 38,
+      "trend_score": 57,
+      "evidence_score": 84,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 61,
+      "rank": 707,
+      "cluster_id": "x_ai_e681b91c",
+      "dedupe_key": "9ec82e3a2f22d46b",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：New Meet Grok 5 Our new model 来自 xAI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
+    },
+    {
+      "id": "cand_1dbb2943df6bd6ab",
+      "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+      "source_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_fetch_url": "https://arxiv.org/list/cs.AI/recent",
+      "source_platform": "web",
+      "source_domain": "arxiv.org",
+      "source_name": "arXiv CS AI",
+      "source_file": "research.yaml",
+      "source_mode": "live_fetch",
+      "content_type": "paper",
+      "title": "Wed, 30 Dec 2026",
+      "subtitle": "",
+      "author": "arXiv CS AI",
+      "author_handle": "",
+      "author_role": "",
+      "organization": "arXiv CS AI",
+      "language": "unknown",
+      "published_at": "",
+      "captured_at": "2027-01-01T01:48:12.627Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Artificial Intelligence · Wed, 30 Dec 2026",
+      "excerpt": "Artificial Intelligence · Wed, 30 Dec 2026",
+      "raw_text_available": false,
+      "topics": [
+        "AI Signal"
+      ],
+      "tags": [
+        "paper",
+        "ai",
+        "arxiv"
+      ],
+      "entities": [
+        "arXiv CS AI"
+      ],
+      "mentioned_companies": [],
+      "mentioned_people": [],
+      "mentioned_products": [],
+      "mentioned_papers": [],
+      "mentioned_repos": [],
+      "evidence_links": [
+        "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 0,
+        "comments": 0,
+        "stars": 0,
+        "score": 0
+      },
+      "source_score": 95,
+      "information_density_score": 54,
+      "originality_score": 38,
+      "trend_score": 45,
+      "evidence_score": 75,
+      "heat_score": 40,
+      "site_fit_score": 62,
+      "total_score": 60,
+      "rank": 813,
+      "cluster_id": "arxiv_org_636330d5",
+      "dedupe_key": "fc3ef00e0a8c710c",
+      "status": "selected",
+      "reason_selected": "当日新抓取且未展示过：Wed, 30 Dec 2026 来自 arXiv CS AI 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_rejected": "",
+      "fetch_status": "ok",
+      "fetch_error": "",
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
+    },
+    {
+      "id": "cand_99bac2a8c1ae4492",
+      "canonical_url": "https://arxiv.org/abs/2611.28265",
       "source_url": "https://arxiv.org/list/cs.CV/recent",
       "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
       "source_platform": "web",
@@ -350,7 +725,7 @@
       "source_file": "research.yaml",
       "source_mode": "live_fetch",
       "content_type": "paper",
-      "title": "Tue, 29 Dec 2026",
+      "title": "arXiv:2611.28265",
       "subtitle": "",
       "author": "arXiv CS CV",
       "author_handle": "",
@@ -358,10 +733,10 @@
       "organization": "arXiv CS CV",
       "language": "unknown",
       "published_at": "",
-      "captured_at": "2026-12-31T01:30:36.132Z",
-      "captured_issue": "2026-12-31",
-      "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
-      "excerpt": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
+      "captured_at": "2027-01-01T01:48:13.252Z",
+      "captured_issue": "2027-01-01",
+      "summary": "Computer Vision and Pattern Recognition · arXiv:2611.28265",
+      "excerpt": "Computer Vision and Pattern Recognition · arXiv:2611.28265",
       "raw_text_available": false,
       "topics": [
         "AI Signal"
@@ -380,7 +755,7 @@
       "mentioned_papers": [],
       "mentioned_repos": [],
       "evidence_links": [
-        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/abs/2611.28265",
         "https://arxiv.org/list/cs.CV/recent"
       ],
       "engagement": {
@@ -401,135 +776,148 @@
       "heat_score": 40,
       "site_fit_score": 50,
       "total_score": 59,
-      "rank": 852,
-      "cluster_id": "arxiv_org_8bbaf7ad",
-      "dedupe_key": "34fbaa0902350b0c",
+      "rank": 853,
+      "cluster_id": "arxiv_org_f0f8fc1b",
+      "dedupe_key": "667a6fc60cd2b133",
       "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：Tue, 29 Dec 2026 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
+      "reason_selected": "当日新抓取且未展示过：arXiv:2611.28265 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
       "reason_rejected": "",
       "fetch_status": "ok",
       "fetch_error": "",
-      "first_seen_issue": "2026-12-31",
-      "last_seen_issue": "2026-12-31",
-      "used_in_issue": "2026-12-31"
-    },
-    {
-      "id": "cand_17bd028ec364c50d",
-      "canonical_url": "https://arxiv.org/abs/2612.00453",
-      "source_url": "https://arxiv.org/list/cs.CV/recent",
-      "source_fetch_url": "https://arxiv.org/list/cs.CV/recent",
-      "source_platform": "web",
-      "source_domain": "arxiv.org",
-      "source_name": "arXiv CS CV",
-      "source_file": "research.yaml",
-      "source_mode": "live_fetch",
-      "content_type": "paper",
-      "title": "arXiv:2612.00453",
-      "subtitle": "",
-      "author": "arXiv CS CV",
-      "author_handle": "",
-      "author_role": "",
-      "organization": "arXiv CS CV",
-      "language": "unknown",
-      "published_at": "",
-      "captured_at": "2026-12-31T01:30:36.132Z",
-      "captured_issue": "2026-12-31",
-      "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
-      "excerpt": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
-      "raw_text_available": false,
-      "topics": [
-        "AI Signal"
-      ],
-      "tags": [
-        "paper",
-        "vision",
-        "arxiv"
-      ],
-      "entities": [
-        "arXiv CS CV"
-      ],
-      "mentioned_companies": [],
-      "mentioned_people": [],
-      "mentioned_products": [],
-      "mentioned_papers": [],
-      "mentioned_repos": [],
-      "evidence_links": [
-        "https://arxiv.org/abs/2612.00453",
-        "https://arxiv.org/list/cs.CV/recent"
-      ],
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 0,
-        "comments": 0,
-        "stars": 0,
-        "score": 0
-      },
-      "source_score": 95,
-      "information_density_score": 54,
-      "originality_score": 38,
-      "trend_score": 45,
-      "evidence_score": 75,
-      "heat_score": 40,
-      "site_fit_score": 50,
-      "total_score": 59,
-      "rank": 856,
-      "cluster_id": "arxiv_org_7b88bf4a",
-      "dedupe_key": "a7fad5997f75d28a",
-      "status": "selected",
-      "reason_selected": "当日新抓取且未展示过：arXiv:2612.00453 来自 arXiv CS CV 的公开抓取入口，证据链保留原始链接与抓取来源。",
-      "reason_rejected": "",
-      "fetch_status": "ok",
-      "fetch_error": "",
-      "first_seen_issue": "2026-12-31",
-      "last_seen_issue": "2026-12-31",
-      "used_in_issue": "2026-12-31"
+      "first_seen_issue": "2027-01-01",
+      "last_seen_issue": "2027-01-01",
+      "used_in_issue": "2027-01-01"
     }
   ],
   "clusters": [
     {
-      "cluster_id": "github_blog_bdbe6d95",
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "summary": "Home - The GitHub Blog · Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "primary_source": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "cluster_id": "huggingface_co_8d582b5d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 是 Hugging Face 当日抓取到的公开新增条目。",
+      "primary_source": "https://huggingface.co/blog/agentic-resource-discovery",
       "supporting_sources": [
-        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-        "https://github.blog",
-        "https://github.com/features/copilot",
-        "https://x.com/github"
+        "https://huggingface.co/blog/agentic-resource-discovery",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog",
+        "https://x.com/huggingface"
       ],
       "related_x_posts": [
-        "https://x.com/github"
+        "https://x.com/huggingface"
       ],
       "related_articles": [
-        "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-        "https://github.blog",
-        "https://github.com/features/copilot"
+        "https://huggingface.co/blog/agentic-resource-discovery",
+        "https://huggingface.co/blog/feed.xml",
+        "https://huggingface.co",
+        "https://huggingface.co/blog"
       ],
       "entities": [
-        "GitHub Copilot"
+        "Hugging Face"
       ],
       "tags": [
-        "ai_coding",
-        "developer_tools"
+        "open_source",
+        "papers",
+        "models"
       ],
-      "score": 70,
-      "selected_item_id": "cand_9407ac524a3209bf"
+      "score": 65,
+      "selected_item_id": "cand_d89aac9481f57087"
     },
     {
-      "cluster_id": "arxiv_org_8bbaf7ad",
-      "title": "Tue, 29 Dec 2026",
-      "summary": "Computer Vision and Pattern Recognition · Tue, 29 Dec 2026",
-      "primary_source": "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+      "cluster_id": "vercel_com_b551cd02",
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier. Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints. Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects p",
+      "primary_source": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
       "supporting_sources": [
-        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog",
+        "https://x.com/vercel"
+      ],
+      "related_x_posts": [
+        "https://x.com/vercel"
+      ],
+      "related_articles": [
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+        "https://vercel.com/blog/feed.xml",
+        "https://vercel.com/ai",
+        "https://vercel.com/blog"
+      ],
+      "entities": [
+        "Vercel AI"
+      ],
+      "tags": [
+        "sdk",
+        "ai_infra",
+        "frontend"
+      ],
+      "score": 63,
+      "selected_item_id": "cand_4e03339eed9dbd5f"
+    },
+    {
+      "cluster_id": "x_ai_e681b91c",
+      "title": "New Meet Grok 5 Our new model",
+      "summary": "SpaceX Super Intelligence · New Meet Grok 5 Our new model",
+      "primary_source": "https://x.ai/news/grok-5",
+      "supporting_sources": [
+        "https://x.ai/news/grok-5",
+        "https://x.ai",
+        "https://x.com/xai"
+      ],
+      "related_x_posts": [
+        "https://x.com/xai"
+      ],
+      "related_articles": [
+        "https://x.ai/news/grok-5",
+        "https://x.ai"
+      ],
+      "entities": [
+        "xAI"
+      ],
+      "tags": [
+        "ai_models",
+        "reasoning"
+      ],
+      "score": 61,
+      "selected_item_id": "cand_309673595d91c12e"
+    },
+    {
+      "cluster_id": "arxiv_org_636330d5",
+      "title": "Wed, 30 Dec 2026",
+      "summary": "Artificial Intelligence · Wed, 30 Dec 2026",
+      "primary_source": "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+      "supporting_sources": [
+        "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "related_x_posts": [],
+      "related_articles": [
+        "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/list/cs.AI/recent"
+      ],
+      "entities": [
+        "arXiv CS AI"
+      ],
+      "tags": [
+        "paper",
+        "ai",
+        "arxiv"
+      ],
+      "score": 60,
+      "selected_item_id": "cand_1dbb2943df6bd6ab"
+    },
+    {
+      "cluster_id": "arxiv_org_f0f8fc1b",
+      "title": "arXiv:2611.28265",
+      "summary": "Computer Vision and Pattern Recognition · arXiv:2611.28265",
+      "primary_source": "https://arxiv.org/abs/2611.28265",
+      "supporting_sources": [
+        "https://arxiv.org/abs/2611.28265",
         "https://arxiv.org/list/cs.CV/recent"
       ],
       "related_x_posts": [],
       "related_articles": [
-        "https://arxiv.org/list/cs.CV/recent?skip=150&amp%3Bshow=50",
+        "https://arxiv.org/abs/2611.28265",
         "https://arxiv.org/list/cs.CV/recent"
       ],
       "entities": [
@@ -541,36 +929,13 @@
         "arxiv"
       ],
       "score": 59,
-      "selected_item_id": "cand_ac6e5be2b34264dd"
-    },
-    {
-      "cluster_id": "arxiv_org_7b88bf4a",
-      "title": "arXiv:2612.00453",
-      "summary": "Computer Vision and Pattern Recognition · arXiv:2612.00453",
-      "primary_source": "https://arxiv.org/abs/2612.00453",
-      "supporting_sources": [
-        "https://arxiv.org/abs/2612.00453",
-        "https://arxiv.org/list/cs.CV/recent"
-      ],
-      "related_x_posts": [],
-      "related_articles": [
-        "https://arxiv.org/abs/2612.00453",
-        "https://arxiv.org/list/cs.CV/recent"
-      ],
-      "entities": [
-        "arXiv CS CV"
-      ],
-      "tags": [
-        "paper",
-        "vision",
-        "arxiv"
-      ],
-      "score": 59,
-      "selected_item_id": "cand_17bd028ec364c50d"
+      "selected_item_id": "cand_99bac2a8c1ae4492"
     }
   ],
   "sources": [
-    "github.blog",
+    "huggingface.co",
+    "vercel.com",
+    "x.ai",
     "arxiv.org"
   ]
 }

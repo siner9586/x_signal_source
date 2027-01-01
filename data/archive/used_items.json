@@ -38306,5 +38306,55 @@
     "cluster_id": "arxiv_org_7b88bf4a",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_d89aac9481f57087",
+    "canonical_url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "dedupe_key": "2862f1f767668aac",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+    "issue_date": "2027-01-01",
+    "cluster_id": "huggingface_co_8d582b5d",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_4e03339eed9dbd5f",
+    "canonical_url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+    "dedupe_key": "bc42145944801ec8",
+    "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+    "issue_date": "2027-01-01",
+    "cluster_id": "vercel_com_b551cd02",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_309673595d91c12e",
+    "canonical_url": "https://x.ai/news/grok-5",
+    "dedupe_key": "9ec82e3a2f22d46b",
+    "title": "New Meet Grok 5 Our new model",
+    "issue_date": "2027-01-01",
+    "cluster_id": "x_ai_e681b91c",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_1dbb2943df6bd6ab",
+    "canonical_url": "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
+    "dedupe_key": "fc3ef00e0a8c710c",
+    "title": "Wed, 30 Dec 2026",
+    "issue_date": "2027-01-01",
+    "cluster_id": "arxiv_org_636330d5",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_99bac2a8c1ae4492",
+    "canonical_url": "https://arxiv.org/abs/2611.28265",
+    "dedupe_key": "667a6fc60cd2b133",
+    "title": "arXiv:2611.28265",
+    "issue_date": "2027-01-01",
+    "cluster_id": "arxiv_org_f0f8fc1b",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]
