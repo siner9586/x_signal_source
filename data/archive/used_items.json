@@ -38356,5 +38356,25 @@
     "cluster_id": "arxiv_org_f0f8fc1b",
     "used_as": "selected",
     "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_69c8ab8ddf6a9acc",
+    "canonical_url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+    "dedupe_key": "a6f3508121639736",
+    "title": "River-1-Base now available on AI Gateway",
+    "issue_date": "2027-01-02",
+    "cluster_id": "vercel_com_d5cdc584",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
+  },
+  {
+    "item_id": "cand_89c2830c78823a00",
+    "canonical_url": "https://arxiv.org/list/cs.LG/recent?skip=250&amp%3Bshow=50",
+    "dedupe_key": "b550b4760d79bec4",
+    "title": "Thu, 31 Dec 2026",
+    "issue_date": "2027-01-02",
+    "cluster_id": "arxiv_org_afb5e17a",
+    "used_as": "selected",
+    "source_mode": "live_fetch"
   }
 ]

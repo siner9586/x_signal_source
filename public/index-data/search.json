@@ -1,22 +1,8 @@
 [
   {
-    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
-    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-    "summary": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data 是 Hugging Face 当日抓取到的公开新增条目。",
-    "tags": [
-      "open_source",
-      "papers",
-      "models"
-    ],
-    "author": "Hugging Face",
-    "source": "huggingface.co",
-    "date": "2027-01-01",
-    "score": 65
-  },
-  {
-    "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
-    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
-    "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier. Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints. Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects p",
+    "title": "River-1-Base now available on AI Gateway",
+    "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+    "summary": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it with a focus on code, math, science, and long documents. Sparse mixture of experts: each layer routes a token to 16 of its 1,536 experts, and about 235B parameters sit in Engram lookup tables that improve recall with little",
     "tags": [
       "sdk",
       "ai_infra",
@@ -24,48 +10,21 @@
     ],
     "author": "Vercel AI",
     "source": "vercel.com",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "score": 63
   },
   {
-    "title": "New Meet Grok 5 Our new model",
-    "url": "https://x.ai/news/grok-5",
-    "summary": "SpaceX Super Intelligence · New Meet Grok 5 Our new model",
-    "tags": [
-      "ai_models",
-      "reasoning"
-    ],
-    "author": "xAI",
-    "source": "x.ai",
-    "date": "2027-01-01",
-    "score": 61
-  },
-  {
-    "title": "Wed, 30 Dec 2026",
-    "url": "https://arxiv.org/list/cs.AI/recent?skip=150&amp%3Bshow=50",
-    "summary": "Artificial Intelligence · Wed, 30 Dec 2026",
+    "title": "Thu, 31 Dec 2026",
+    "url": "https://arxiv.org/list/cs.LG/recent?skip=250&amp%3Bshow=50",
+    "summary": "Machine Learning · Thu, 31 Dec 2026",
     "tags": [
       "paper",
-      "ai",
+      "machine_learning",
       "arxiv"
     ],
-    "author": "arXiv CS AI",
+    "author": "arXiv CS LG",
     "source": "arxiv.org",
-    "date": "2027-01-01",
-    "score": 60
-  },
-  {
-    "title": "arXiv:2611.28265",
-    "url": "https://arxiv.org/abs/2611.28265",
-    "summary": "Computer Vision and Pattern Recognition · arXiv:2611.28265",
-    "tags": [
-      "paper",
-      "vision",
-      "arxiv"
-    ],
-    "author": "arXiv CS CV",
-    "source": "arxiv.org",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "score": 59
   }
 ]
